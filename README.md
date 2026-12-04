@@ -26,6 +26,5 @@ Shared styles live in `assets/styles.css`.
 ## Before it goes public
 
 - Replace the `[REVIEWER NAME AND CREDENTIAL]` placeholder on `lesson.html`.
-- Swap the "DM" circle for the real logo.
 - Log in, create account, settings and reset password are visual only. They do not talk to a server yet.
 - `lesson.html` is the only lesson written so far. Every lesson row in the library links to it for now.
