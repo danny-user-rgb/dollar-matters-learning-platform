@@ -4,6 +4,6 @@
    Leave them empty and the site runs in demo mode, saving everything in the
    visitor's own browser only. */
 window.DM_CONFIG = {
-  supabaseUrl: '',
-  supabaseAnonKey: ''
+  supabaseUrl: 'https://hqcdsjqtkeeisfxjgjua.supabase.co/rest/v1/',
+  supabaseAnonKey: 'sb_publishable_F3ZZ6-04iNmz__ZVIsqOWA_G_RfK0Do'
 };
