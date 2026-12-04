@@ -230,9 +230,7 @@
         '<div id="content" style="display:flex;flex-direction:column;gap:20px">' + body + '</div>' + gl + faq +
         '<a class="cta" href="quiz.html?id=' + l.id + '"><span>Practice what you just learned</span><span aria-hidden="true">→</span></a>' +
         '<section class="rating" aria-labelledby="rating-h"><div style="display:flex;flex-direction:column;gap:2px"><span class="t" id="rating-h">Help us improve</span><span class="s" id="rating-s">How useful was this lesson?</span></div><div class="stars" id="stars">' + stars + '</div></section>' +
-        '<div class="pn">' + pn(prev, '← Previous', false) + pn(next, 'Next →', true) + '</div></article>' +
-        '<aside><div><span class="toc-title">On this page</span><nav class="toc" aria-label="On this page">' +
-        st.toc.map(function (t) { return '<a href="#' + t[0] + '">' + DM.esc(t[1]) + '</a>'; }).join('') + '<a href="#glossary">Glossary</a><a href="#faq">Frequently asked</a></nav></div></aside></div>';
+        '<div class="pn">' + pn(prev, '← Previous', false) + pn(next, 'Next →', true) + '</div></article></div>';
       $('lesson-root').innerHTML = main;
       document.title = l.title + ' | Dollar Matters';
 
