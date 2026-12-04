@@ -87,3 +87,7 @@ $$;
 
 revoke all on function public.delete_my_account() from public;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Let signed-in users reach their own rows (row-level security above limits them to their own data).
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.profiles, public.progress, public.activity, public.ratings to authenticated;
