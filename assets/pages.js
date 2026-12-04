@@ -273,11 +273,21 @@
 
   /* ---------- practice quiz ---------- */
   P.quiz = function () {
-    var l = DM.find(qs('id'));
-    if (!l || l.soon || !l.quiz) { location.replace('learn.html'); return; }
-    DM.guard().then(function () {
+    DM.guard().then(function (u) {
+      var key = 'dm_qstate_' + u.id, saved = null;
+      try { saved = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
+      var wanted = qs('id'), pick;
+      if (wanted) pick = Promise.resolve(DM.find(wanted));
+      else if (saved && DM.find(saved.id) && !DM.find(saved.id).soon) pick = Promise.resolve(DM.find(saved.id));
+      else pick = DM.progress().then(function (pr) { var S = DM.summary(pr); return S.resume || S.next; });
+      return pick.then(function (l) { return [u, l, key, saved]; });
+    }).then(function (r) {
+      var l = r[1], key = r[2], saved = r[3];
+      if (!l || l.soon || !l.quiz) { location.replace('learn.html'); return; }
       var Q = l.quiz, L = ['A', 'B', 'C', 'D'], root = $('quiz');
       var st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null };
+      if (saved && saved.id === l.id && saved.q < Q.length) st = { q: saved.q, sel: saved.sel, picked: saved.picked, score: saved.score, done: false, saved: null };
+      function keep() { try { if (st.done) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ id: l.id, q: st.q, sel: st.sel, picked: st.picked, score: st.score })); } catch (e) {} }
       $('q-crumbs').innerHTML = '<a href="learn.html#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson.html?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
       document.title = 'Practice: ' + l.title + ' | Dollar Matters';
 
@@ -290,6 +300,7 @@
         return '<div class="conf" aria-hidden="true">' + h + '</div>';
       }
       function render() {
+        keep();
         if (st.done) {
           var need = Math.ceil(Q.length * 2 / 3), pass = st.score >= need;
           var av = DM.available(), nxt = av[av.indexOf(l) + 1];
