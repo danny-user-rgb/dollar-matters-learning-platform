@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
+<body data-page="settings">
 <div class="page">
 
   <div class="rail-wrap">
@@ -36,51 +36,53 @@
     <section class="set-sec">
       <h2>Profile</h2>
       <div class="fields">
-        <div class="field"><label for="st-first">First name</label><input class="input" id="st-first" type="text" value="Maya"></div>
-        <div class="field"><label for="st-last">Last name</label><input class="input" id="st-last" type="text" value="Torres"></div>
-        <div class="field full"><label for="st-email">Email</label><input class="input" id="st-email" type="email" value="maya.torres@example.com"></div>
+        <div class="field"><label for="st-first">First name</label><input class="input" id="st-first" type="text" autocomplete="given-name"></div>
+        <div class="field"><label for="st-last">Last name</label><input class="input" id="st-last" type="text" autocomplete="family-name"></div>
+        <div class="field full"><label for="st-email">Email</label><input class="input" id="st-email" type="email" autocomplete="email"></div>
       </div>
-      <button class="btn start" type="button">Save changes</button>
+      <p class="msg" id="profile-msg" role="status"></p>
+      <button class="btn start" type="button" id="save-profile">Save changes</button>
     </section>
 
     <section class="set-sec">
       <h2>Password</h2>
       <div class="fields">
-        <div class="field"><label for="st-cur">Current password</label><input class="input" id="st-cur" type="password"></div>
-        <div class="field"><label for="st-new">New password</label><input class="input" id="st-new" type="password" placeholder="At least 8 characters"></div>
+        <div class="field"><label for="st-cur">Current password</label><input class="input" id="st-cur" type="password" autocomplete="current-password"></div>
+        <div class="field"><label for="st-new">New password</label><input class="input" id="st-new" type="password" placeholder="At least 8 characters" autocomplete="new-password"></div>
       </div>
-      <button class="btn ghost start" type="button">Update password</button>
+      <p class="msg" id="pass-msg" role="status"></p>
+      <button class="btn ghost start" type="button" id="save-pass">Update password</button>
     </section>
 
     <section class="set-sec" style="gap:6px">
       <h2 style="margin-bottom:8px">Reminders</h2>
       <div class="pref">
         <div><b>Daily reminder</b><span>A short nudge to finish a lesson each day.</span></div>
-        <button class="sw" type="button" role="switch" aria-checked="true" aria-label="Daily reminder"><i></i></button>
+        <button class="sw" type="button" role="switch" data-k="daily" aria-checked="false" aria-label="Daily reminder"><i></i></button>
       </div>
       <div class="pref">
         <div><b>Weekly progress email</b><span>A summary of what you finished this week.</span></div>
-        <button class="sw" type="button" role="switch" aria-checked="true" aria-label="Weekly progress email"><i></i></button>
+        <button class="sw" type="button" role="switch" data-k="weekly" aria-checked="false" aria-label="Weekly progress email"><i></i></button>
       </div>
       <div class="pref">
         <div><b>New lesson announcements</b><span>Hear when we add new sections.</span></div>
-        <button class="sw" type="button" role="switch" aria-checked="false" aria-label="New lesson announcements"><i></i></button>
+        <button class="sw" type="button" role="switch" data-k="announcements" aria-checked="false" aria-label="New lesson announcements"><i></i></button>
       </div>
+      <p class="msg" id="rem-msg" role="status"></p>
     </section>
 
     <section class="set-sec last">
       <h2>Delete account</h2>
       <p>This removes your progress and can't be undone.</p>
-      <button class="btn danger start" type="button">Delete my account</button>
+      <p class="msg" id="delete-msg" role="status"></p>
+      <button class="btn danger start" type="button" id="delete">Delete my account</button>
     </section>
   </main>
 </div>
-<script>
-document.querySelectorAll('.sw').forEach(function (b) {
-  b.addEventListener('click', function () {
-    b.setAttribute('aria-checked', b.getAttribute('aria-checked') === 'true' ? 'false' : 'true');
-  });
-});
-</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script>
+<script src="assets/lessons.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/pages.js"></script>
 </body>
 </html>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practice: The 50/30/20 starting point</title>
+<title>Practice | Dollar Matters</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
+<body data-page="quiz">
 <div class="page">
 
   <div class="rail-wrap">
@@ -29,80 +29,15 @@
 
   <main class="stack quiz">
     <div class="quiz-in">
-      <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="lesson.html">Budgeting</a>
-        <span aria-hidden="true" style="color:#757575">/</span>
-        <a href="lesson.html">The 50/30/20 starting point</a>
-        <span aria-hidden="true" style="color:#757575">/</span>
-        <span>Practice</span>
-      </nav>
+      <nav class="crumbs" aria-label="Breadcrumb" id="q-crumbs"></nav>
       <div id="quiz"></div>
     </div>
   </main>
 </div>
-<script>
-(function () {
-  var Q = [
-    { p: 'Under the 50/30/20 rule, where does your monthly rent belong?', o: ['Needs (50%)', 'Wants (30%)', 'Savings and debt (20%)', 'It depends on how nice the apartment is'], a: 0, why: 'Housing is a need. If rent is more than your needs share allows, trim wants before you touch savings.' },
-    { p: 'You take home $3,000 a month. How much goes to the savings and debt bucket?', o: ['$300', '$600', '$900', '$1,500'], a: 1, why: '20% of $3,000 is $600. Needs would be $1,500 and wants $900.' },
-    { p: 'Which of these is the best example of a want?', o: ['Your minimum student loan payment', 'Groceries', 'A streaming subscription you rarely watch', 'Renters insurance'], a: 2, why: 'You could cancel a streaming service without real consequences, so it belongs in the 30%.' }
-  ];
-  var L = ['A', 'B', 'C', 'D'];
-  var st = { q: 0, sel: null, picked: null, score: 0, done: false };
-  var root = document.getElementById('quiz');
-
-  function confetti() {
-    var cols = ['#182E71', '#3477D6', '#1B7F4B', '#C5CBDB', '#F2B544'], h = '';
-    for (var i = 0; i < 28; i++) {
-      var dx = ((i * 53) % 640) - 320;
-      var rot = ((i % 2) ? 1 : -1) * (360 + (i * 47) % 360);
-      var size = 6 + (i * 5) % 7;
-      var dur = 1.1 + ((i * 7) % 6) * 0.1;
-      var delay = (i % 7) * 0.03;
-      h += '<span style="position:absolute;left:0;top:0;width:' + size + 'px;height:' + (size + (i % 2) * 4) + 'px;background:' + cols[i % cols.length] + ';border-radius:' + (i % 3 === 0 ? '999px' : '2px') + ';--dx:' + dx + 'px;--rot:' + rot + 'deg;opacity:0;animation:confetti ' + dur + 's ' + delay + 's ease-out forwards"></span>';
-    }
-    return '<div class="conf" aria-hidden="true">' + h + '</div>';
-  }
-
-  function render() {
-    if (st.done) {
-      var pass = st.score >= 2;
-      root.innerHTML = '<div class="result"><span class="score" style="color:' + (pass ? '#1B7F4B' : '#C8305E') + '">' + st.score + ' of ' + Q.length + '</span>' +
-        '<p>' + (pass ? 'Lesson mastered. Next up: Tracking where it goes.' : 'Almost there. Look back over the lesson, then try again whenever you are ready. Getting 2 of 3 marks it as mastered.') + '</p>' +
-        '<div class="row"><a class="btn" href="learn.html">Back to the library</a><button class="btn ghost" type="button" id="again">Practice again</button></div></div>';
-      document.getElementById('again').onclick = function () { st = { q: 0, sel: null, picked: null, score: 0, done: false }; render(); };
-      return;
-    }
-    var cur = Q[st.q], answered = st.picked !== null, right = answered && st.picked === cur.a;
-    var h = '<div class="qprog"><span class="l">Question ' + (st.q + 1) + ' of ' + Q.length + '</span><div class="qbar" role="img" aria-label="Quiz progress"><div style="width:' + (((st.q + (answered ? 1 : 0)) / Q.length) * 100) + '%"></div></div></div>';
-    h += '<div class="qbody" style="margin-top:28px"><h1 class="page-title" style="font-size:34px">' + cur.p + '</h1><div class="opts">' + (right ? confetti() : '');
-    cur.o.forEach(function (t, i) {
-      var c = 'opt';
-      if (answered) { c += i === cur.a ? ' right' : i === st.picked ? ' wrong' : ' dim'; }
-      else if (i === st.sel) { c += ' sel'; }
-      h += '<button class="' + c + '" type="button" data-i="' + i + '"' + (answered ? ' disabled' : '') + '><span class="lt" aria-hidden="true">' + L[i] + '</span><span style="flex:1 1 auto;min-width:0">' + t + '</span></button>';
-    });
-    h += '</div>';
-    if (answered) h += '<div class="fb ' + (right ? 'ok' : 'no') + '"><b>' + (right ? 'Correct.' : 'Not quite.') + '</b><span>' + cur.why + '</span></div>';
-    var label = answered ? (st.q >= Q.length - 1 ? 'See results' : 'Next question') : (st.sel === null ? 'Select an answer' : 'Check answer');
-    h += '<button class="cta-q' + (!answered && st.sel === null ? ' off' : '') + '" type="button" id="go">' + label + '</button></div>';
-    root.innerHTML = h;
-
-    root.querySelectorAll('.opt').forEach(function (b) {
-      b.onclick = function () { if (st.picked === null) { st.sel = +b.getAttribute('data-i'); render(); } };
-    });
-    document.getElementById('go').onclick = function () {
-      if (answered) {
-        if (st.q >= Q.length - 1) st.done = true; else { st.q++; st.sel = null; st.picked = null; }
-      } else if (st.sel !== null) {
-        st.picked = st.sel;
-        if (st.sel === cur.a) st.score++;
-      }
-      render();
-    };
-  }
-  render();
-})();
-</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script>
+<script src="assets/lessons.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/pages.js"></script>
 </body>
 </html>

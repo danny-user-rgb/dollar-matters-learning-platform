@@ -289,3 +289,20 @@ main.stack{display:flex;flex-direction:column}
 .sw i{position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(18,24,40,.25);transition:left .2s ease}
 .sw[aria-checked="true"] i{left:24px}
 @media (max-width:760px){.dash,.learn,.settings{padding:24px 20px 40px}.lessons{padding-left:28px}}
+/* ===== functional additions ===== */
+.msg{font-size:14px;line-height:1.5;min-height:0;margin:0}
+.msg:empty{display:none}
+.msg.err{color:#A3213F}
+.msg.ok{color:#1B7F4B}
+.btn:disabled{opacity:.7;cursor:default;transform:none}
+.review.calm{background:#F5F7FA}
+.review.calm b{color:#121828}
+.review.calm span{color:#657084}
+.lesson.soon{color:#657084;cursor:default}
+.lesson.soon:hover{background:none;border-top-color:rgba(24,46,113,.12);border-radius:0}
+.pn .soonpn{display:flex;flex-direction:column;gap:6px;padding:20px 0 0;border-top:1px solid #E2E6EA;color:#657084}
+.pn .soonpn strong{font-weight:700;font-size:19px}
+.stars button.on{color:#182E71}
+.stars button.on svg{fill:currentColor}
+.stars button:focus-visible,.btn:focus-visible,.sw:focus-visible,.link-btn:focus-visible{outline:3px solid rgba(24,46,113,.35);outline-offset:2px}
+.audio .play:focus-visible{outline:3px solid rgba(24,46,113,.35);outline-offset:2px}

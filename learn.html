@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
+<body data-page="learn">
 <div class="page">
 
   <div class="rail-wrap">
@@ -34,173 +34,16 @@
           <h1 class="page-title">Learn</h1>
           <p>Ten sections that build on each other. Start anywhere, or go in order.</p>
         </div>
-        <p class="tally"><strong style="color:#1B7F4B">6</strong> mastered &nbsp;·&nbsp; <strong style="color:#C8305E">2</strong> to review</p>
+        <p class="tally" id="tally"></p>
       </div>
-      <div class="acc">
-      <section class="sec done" id="sec-1">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-1">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg></span>
-          <span class="tt"><b>Money Foundations</b><span>Complete</span></span>
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Complete" ><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-1">
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">What money is for</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">Income, expenses and net worth</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">Needs, wants and trade-offs</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">Setting a financial goal</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">The order of financial priorities</span><span class="min">7 min</span></a>
-        </div>
-      </section>
-      <section class="sec cur open" id="sec-2">
-        <button class="sec-head" type="button" aria-expanded="true" aria-controls="les-2">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
-          <span class="tt"><b>Budgeting</b><span>1 of 4 lessons mastered</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-2">
-          <a class="lesson" href="lesson.html"><span class="st"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="nm">Why budgets fail</span><span class="min">6 min</span></a>
-          <a class="lesson now" href="lesson.html"><span class="st"><span class="dot" role="img" aria-label="In progress"></span></span><span class="nm">The 50/30/20 starting point</span><span class="pill">Resume</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">Tracking where it goes</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Sinking funds for irregular costs</span><span class="min">7 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-3">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-3">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
-          <span class="tt"><b>Banking</b><span>4 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-3">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">Checking vs savings</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">High-yield savings accounts</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Fees and how to avoid them</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Is my money safe?</span><span class="min">5 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-4">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-4">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2h0V5z"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/><path d="M16 11h.01"/></svg></span>
-          <span class="tt"><b>Saving</b><span>3 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-4">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">The emergency fund</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Saving for short-term goals</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Automating your savings</span><span class="min">5 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-5">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-5">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg></span>
-          <span class="tt"><b>Credit</b><span>5 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-5">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">What a credit score is</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Reading your credit report</span><span class="min">5 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Credit cards without the trap</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Building credit from zero</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Credit utilization</span><span class="min">7 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-6">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-6">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
-          <span class="tt"><b>Debt</b><span>4 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-6">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">How interest works</span><span class="min">5 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Student loans</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Avalanche vs snowball</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Good debt vs bad debt</span><span class="min">7 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-7">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-7">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
-          <span class="tt"><b>Taxes</b><span>4 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-7">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">Reading a paycheck</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">W-2, W-4 and filing</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Tax brackets, explained</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Deductions and credits</span><span class="min">6 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-8">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-8">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-          <span class="tt"><b>Investing</b><span>5 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-8">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">Why invest at all</span><span class="min">8 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Stocks, bonds and funds</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Index funds and diversification</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Compound growth</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Risk and time horizon</span><span class="min">6 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-9">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-9">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
-          <span class="tt"><b>Retirement</b><span>4 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-9">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">The 401(k) and the employer match</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Roth vs traditional IRA</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">How much is enough</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Starting at 20 vs 30</span><span class="min">6 min</span></a>
-        </div>
-      </section>
-      <section class="sec todo" id="sec-10">
-        <button class="sec-head" type="button" aria-expanded="false" aria-controls="les-10">
-          <span class="circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
-          <span class="tt"><b>Insurance</b><span>3 lessons</span></span>
-          
-          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="lessons" id="les-10">
-          <a class="lesson" href="lesson.html"><span class="st"><span class="dot ring" role="img" aria-label="Up next"></span></span><span class="nm">Health insurance basics</span><span class="min">6 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">Renters and auto insurance</span><span class="min">7 min</span></a>
-          <a class="lesson" href="lesson.html"><span class="st"></span><span class="nm">When life insurance matters</span><span class="min">6 min</span></a>
-        </div>
-      </section>
-      </div>
+      <div class="acc" id="acc"></div>
     </div>
   </main>
 </div>
-<script>
-(function () {
-  var secs = document.querySelectorAll('.sec');
-  secs.forEach(function (sec) {
-    var btn = sec.querySelector('.sec-head');
-    btn.addEventListener('click', function () {
-      var open = sec.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  });
-  if (location.hash) {
-    var t = document.querySelector(location.hash);
-    if (t && t.classList.contains('sec')) {
-      t.classList.add('open');
-      t.querySelector('.sec-head').setAttribute('aria-expanded', 'true');
-      t.scrollIntoView();
-    }
-  }
-})();
-</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/config.js"></script>
+<script src="assets/lessons.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/pages.js"></script>
 </body>
 </html>
