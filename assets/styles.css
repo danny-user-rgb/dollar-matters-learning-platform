@@ -306,3 +306,15 @@ main.stack{display:flex;flex-direction:column}
 .stars button.on svg{fill:currentColor}
 .stars button:focus-visible,.btn:focus-visible,.sw:focus-visible,.link-btn:focus-visible{outline:3px solid rgba(24,46,113,.35);outline-offset:2px}
 .audio .play:focus-visible{outline:3px solid rgba(24,46,113,.35);outline-offset:2px}
+
+/* Log in / sign up / reset pages: a more compact size */
+.auth main{max-width:400px;padding:20px;gap:24px}
+.auth .logo{height:34px;width:auto;display:block}
+.auth-card{padding:26px 24px;gap:18px;border-radius:20px}
+.auth .field{gap:6px}
+.auth .field label{font-size:13px}
+.auth .input{min-height:42px;font-size:14px;padding:0 16px}
+.auth .btn{min-height:44px;font-size:15px}
+.auth-card p,.auth .msg{font-size:14px}
+.auth .help,.auth .switch,.auth .forgot,.auth .back,.auth .link-btn{font-size:13px}
+.auth footer{font-size:12px}
