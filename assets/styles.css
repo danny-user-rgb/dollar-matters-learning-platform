@@ -318,3 +318,24 @@ main.stack{display:flex;flex-direction:column}
 .auth-card p,.auth .msg{font-size:14px}
 .auth .help,.auth .switch,.auth .forgot,.auth .back,.auth .link-btn{font-size:13px}
 .auth footer{font-size:12px}
+
+/* Phones */
+html,body{overflow-x:hidden;-webkit-text-size-adjust:100%}
+@media (max-width:760px){
+  /* 16px inputs stop iPhones from zooming the page when a field is tapped */
+  .input,input,select,textarea{font-size:16px !important}
+  .auth .input{min-height:46px}
+  .rail{padding:8px 12px !important;gap:4px}
+  .rail nav{gap:2px}
+  .page-title{font-size:26px !important}
+  h1{font-size:28px;line-height:1.15}
+  h2{font-size:20px}
+  main{padding:20px 16px 36px}
+  .resume h2{font-size:22px}
+  .callout,.example,.faq,.glossary{padding-left:18px;padding-right:18px}
+}
+@media (max-width:760px){
+  article p,#content p,.callout p,.faq p,.term span{font-size:16px !important;line-height:1.6 !important}
+  article{gap:16px}
+  .byline{font-size:14px}
+}
