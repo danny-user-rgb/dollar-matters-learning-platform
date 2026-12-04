@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings | Dollar Matters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="page">
+
+  <div class="rail-wrap">
+    <div class="rail">
+      <a href="dashboard.html" class="brand dm-tip" data-tip="Dollar Matters" aria-label="Dollar Matters home"><span>DM</span></a>
+      <nav aria-label="Main">
+        <a href="dashboard.html" class="nav-link dm-tip" data-tip="Home" aria-label="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a>
+        <a href="learn.html" class="nav-link dm-tip" data-tip="Learn" aria-label="Learn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg></a>
+        <a href="quiz.html" class="nav-link dm-tip" data-tip="Practice" aria-label="Practice"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></a>
+        <a href="dashboard.html#progress" class="nav-link dm-tip" data-tip="Progress" aria-label="Progress"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11"/><path d="M12 20V4"/><path d="M19 20v-7"/></svg></a>
+        <a href="settings.html" class="nav-link on dm-tip" data-tip="Settings" aria-label="Settings" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+      </nav>
+      <div class="logout">
+        <a href="index.html" class="nav-link dm-tip" data-tip="Log out" aria-label="Log out"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <main class="stack settings">
+    <div style="display:flex;flex-direction:column;gap:4px">
+      <h1 class="page-title">Settings</h1>
+      <span class="muted" style="font-size:16px">Manage your account and how Dollar Matters reminds you.</span>
+    </div>
+
+    <section class="set-sec">
+      <h2>Profile</h2>
+      <div class="fields">
+        <div class="field"><label for="st-first">First name</label><input class="input" id="st-first" type="text" value="Maya"></div>
+        <div class="field"><label for="st-last">Last name</label><input class="input" id="st-last" type="text" value="Torres"></div>
+        <div class="field full"><label for="st-email">Email</label><input class="input" id="st-email" type="email" value="maya.torres@example.com"></div>
+      </div>
+      <button class="btn start" type="button">Save changes</button>
+    </section>
+
+    <section class="set-sec">
+      <h2>Password</h2>
+      <div class="fields">
+        <div class="field"><label for="st-cur">Current password</label><input class="input" id="st-cur" type="password"></div>
+        <div class="field"><label for="st-new">New password</label><input class="input" id="st-new" type="password" placeholder="At least 8 characters"></div>
+      </div>
+      <button class="btn ghost start" type="button">Update password</button>
+    </section>
+
+    <section class="set-sec" style="gap:6px">
+      <h2 style="margin-bottom:8px">Reminders</h2>
+      <div class="pref">
+        <div><b>Daily reminder</b><span>A short nudge to finish a lesson each day.</span></div>
+        <button class="sw" type="button" role="switch" aria-checked="true" aria-label="Daily reminder"><i></i></button>
+      </div>
+      <div class="pref">
+        <div><b>Weekly progress email</b><span>A summary of what you finished this week.</span></div>
+        <button class="sw" type="button" role="switch" aria-checked="true" aria-label="Weekly progress email"><i></i></button>
+      </div>
+      <div class="pref">
+        <div><b>New lesson announcements</b><span>Hear when we add new sections.</span></div>
+        <button class="sw" type="button" role="switch" aria-checked="false" aria-label="New lesson announcements"><i></i></button>
+      </div>
+    </section>
+
+    <section class="set-sec last">
+      <h2>Delete account</h2>
+      <p>This removes your progress and can't be undone.</p>
+      <button class="btn danger start" type="button">Delete my account</button>
+    </section>
+  </main>
+</div>
+<script>
+document.querySelectorAll('.sw').forEach(function (b) {
+  b.addEventListener('click', function () {
+    b.setAttribute('aria-checked', b.getAttribute('aria-checked') === 'true' ? 'false' : 'true');
+  });
+});
+</script>
+</body>
+</html>

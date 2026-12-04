@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dollar Matters log in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="auth">
+  <main>
+    <a class="wordmark" href="index.html" aria-label="Dollar Matters"><span>DM</span>Dollar Matters</a>
+
+    <form class="auth-card" id="auth-form" action="dashboard.html">
+      <div class="field" id="name-field" hidden>
+        <label for="dm-name">First name</label>
+        <input class="input" id="dm-name" type="text" placeholder="Your first name" autocomplete="given-name">
+      </div>
+      <div class="field">
+        <label for="dm-email">Email</label>
+        <input class="input" id="dm-email" type="email" placeholder="you@example.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <label for="dm-pass">Password</label>
+          <a class="forgot" id="forgot" href="forgot-password.html">Forgot password?</a>
+        </div>
+        <input class="input" id="dm-pass" type="password" placeholder="At least 8 characters" autocomplete="current-password">
+      </div>
+      <button class="btn" type="submit" id="cta">Log in</button>
+    </form>
+
+    <div class="switch">
+      <span id="prompt">New here?</span>
+      <button class="link-btn" type="button" id="toggle">Create an account</button>
+    </div>
+    <div class="help" style="margin-top:-12px">Questions? Email hello@dollarmatters.org</div>
+  </main>
+  <footer>
+    <a href="#privacy">Privacy</a>
+    <a href="#terms">Terms</a>
+    <a href="#accessibility">Accessibility</a>
+  </footer>
+</div>
+<script>
+(function () {
+  var signup = false;
+  var $ = function (id) { return document.getElementById(id); };
+  function paint() {
+    $('name-field').hidden = !signup;
+    $('forgot').hidden = signup;
+    $('cta').textContent = signup ? 'Create account' : 'Log in';
+    $('prompt').textContent = signup ? 'Already have an account?' : 'New here?';
+    $('toggle').textContent = signup ? 'Log in' : 'Create an account';
+  }
+  $('toggle').addEventListener('click', function () { signup = !signup; paint(); });
+  paint();
+})();
+</script>
+</body>
+</html>
