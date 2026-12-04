@@ -236,3 +236,15 @@
   };
   window.DM = DM;
 })();
+
+/* Show a readable message instead of a blank page if loading data fails. */
+window.addEventListener('unhandledrejection', function (e) {
+  var r = e.reason || {}, msg = r.message || String(r);
+  var host = document.querySelector('main') || document.body;
+  if (host.querySelector('.load-error')) return;
+  var d = document.createElement('p');
+  d.className = 'load-error msg err';
+  d.style.cssText = 'margin:24px 0;padding:16px 20px;background:#FDE8EC;border-radius:16px;font-size:15px;line-height:1.5';
+  d.textContent = 'Something went wrong loading your data: ' + msg + (/relation|schema cache|does not exist|Could not find/i.test(msg) ? ' (The database tables look like they are missing. Run supabase/schema.sql in the Supabase SQL Editor.)' : '');
+  host.insertBefore(d, host.firstChild);
+});
