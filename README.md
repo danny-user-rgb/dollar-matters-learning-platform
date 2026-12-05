@@ -6,7 +6,7 @@ A free, student-led financial literacy platform. It is a plain static site (HTML
 
 - Sign up, log in, log out, forgot password and reset password
 - Lessons you can read, listen to (your browser's built-in voice) and rate
-- Practice quizzes. Getting 2 of 3 right marks a lesson as mastered
+- Practice quizzes. Each lesson has 10 practice questions. Getting 7 of 10 right marks a lesson as mastered
 - Progress, streaks, a "to review" list and a "pick up where you left off" lesson on the dashboard
 - Settings: change your name, email and password, save reminder preferences, delete your account
 

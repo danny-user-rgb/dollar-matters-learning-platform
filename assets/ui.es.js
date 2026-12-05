@@ -45,7 +45,7 @@
     'Review now →': 'Repasar ahora →', 'Your path': 'Tu camino', 'Coming soon': 'Próximamente',
     /* progress */
     'Your progress': 'Tu progreso', 'Lessons practiced': 'Lecciones practicadas', 'How many lessons you have done practice on so far.': 'Cuántas lecciones has practicado hasta ahora.',
-    'Mastered': 'Dominadas', 'Lessons you passed with 2 of 3 on practice, or 4 of 5.': 'Lecciones que aprobaste con 2 de 3 en la práctica, o 4 de 5.',
+    'Mastered': 'Dominadas', 'Lessons you passed with 7 of 10 on practice.': 'Lecciones que aprobaste con 7 de 10 en la práctica.',
     'By category': 'Por categoría', 'Percent correct in each area, weakest first. Expand any topic for the concept-level breakdown.': 'Porcentaje de aciertos en cada área, de la más débil a la más fuerte. Abre cualquier tema para ver el detalle por concepto.',
     'Answer a few practice questions and your results by category will show up here.': 'Responde algunas preguntas de práctica y tus resultados por categoría aparecerán aquí.',
     "Where you'd get caught": 'Dónde podrías tropezar',

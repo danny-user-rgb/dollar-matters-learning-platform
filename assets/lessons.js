@@ -39,7 +39,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which best describes what money is?', o: ['A score for how successful you are', 'A tool for covering needs, enjoying life and preparing for later', 'Something to avoid thinking about', 'Only useful once you earn a lot'], a: 1, why: 'Money is a tool. Its three jobs are covering needs, paying for things you enjoy, and preparing for the future.' },
           { p: 'Which of these is a way of giving your dollars a job?', o: ['Checking your balance once a month', 'Deciding ahead of time what part goes to rent, fun and savings', 'Spending first and seeing what is left', 'Keeping all of it in cash'], a: 1, why: 'Deciding in advance is what gives each dollar a job, instead of finding out afterward where it went.' },
-          { p: 'A friend says budgeting is only for people with lots of money. What is the best reply?', o: ['Right, wait until you earn more', 'The habits matter most when money is tight, because there is less room for surprises', 'It only matters if you have debt', 'Budgeting does not really work'], a: 1, why: 'When money is tight, one surprise can cause real trouble, so having a plan matters even more.' }
+          { p: 'A friend says budgeting is only for people with lots of money. What is the best reply?', o: ['Right, wait until you earn more', 'The habits matter most when money is tight, because there is less room for surprises', 'It only matters if you have debt', 'Budgeting does not really work'], a: 1, why: 'When money is tight, one surprise can cause real trouble, so having a plan matters even more.' },
+          { p: 'Which of these is one of the three jobs money does?', o: ['Impressing other people', 'Keeping you from ever spending', 'Proving how successful you are', 'Protecting and building your future'], a: 3, why: 'Money covers what you need now, pays for things you enjoy, and protects and builds your future.' },
+          { p: 'Most money stress comes mainly from:', o: ['Earning too much', 'Having a savings account', 'Not knowing what comes in and what goes out', 'Being bad at math'], a: 2, why: 'Not knowing what is coming in, what is going out, or whether a surprise bill would sink you is the usual source of stress.' },
+          { p: 'Why does a life with no room for fun usually not work out?', o: ['Fun spending is always free', 'Banks require you to spend on fun', 'Fun is more important than needs', 'It is hard to keep up for long'], a: 3, why: 'A plan with no room to enjoy life is hard to stick to, so enjoying life is one of money\'s three jobs.' },
+          { p: 'You do not need to be good at math to fix money stress. What do you need instead?', o: ['A clear picture of your money', 'A credit card', 'A very high income', 'A financial advisor'], a: 0, why: 'A clear picture of what comes in and goes out is the starting point, and the next lessons help you build it.' },
+          { p: 'Which is the best example of giving a dollar a job on purpose?', o: ['Forgetting about it', 'Leaving it in your pocket', 'Spending it, then seeing what is left', 'Deciding it will go toward a trip you are saving for'], a: 3, why: 'Deciding in advance what a dollar is for is what gives it a job.' },
+          { p: 'When money is tight, habits like budgeting matter:', o: ['Not at all', 'Less, because there is little to manage', 'Only to rich people', 'More, because there is less room for surprises'], a: 3, why: 'When money is tight, a surprise hurts more, so clear habits matter most.' },
+          { p: 'What is a good first step to name your money\'s jobs?', o: ['Take out a loan', 'List what you want your money to do this year, with rough prices', 'Wait until you earn more', 'Open five new accounts'], a: 1, why: 'Listing a few goals with rough prices turns vague worry into a plan.' }
         ]
       },
       {
@@ -69,7 +76,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'You have $4,000 in savings and owe $1,500 on a credit card. What is your net worth?', o: ['$1,500', '$2,500', '$4,000', '$5,500'], a: 1, why: '$4,000 minus $1,500 is $2,500.' },
           { p: 'Which of these is a variable expense?', o: ['Rent', 'A phone plan', 'Groceries', 'A fixed loan payment'], a: 2, why: 'Groceries change from month to month. The others stay about the same.' },
-          { p: 'If your income is smaller than your expenses, what usually happens?', o: ['The gap gets covered by debt or savings', 'Nothing, it balances out', 'Your expenses shrink on their own', 'Your net worth goes up'], a: 0, why: 'A gap has to be covered somehow, and that is usually borrowing or using up savings.' }
+          { p: 'If your income is smaller than your expenses, what usually happens?', o: ['The gap gets covered by debt or savings', 'Nothing, it balances out', 'Your expenses shrink on their own', 'Your net worth goes up'], a: 0, why: 'A gap has to be covered somehow, and that is usually borrowing or using up savings.' },
+          { p: 'Which of these counts as income?', o: ['A paycheck', 'A loan payment', 'A utility bill', 'A grocery receipt'], a: 0, why: 'Income is everything that comes in, such as paychecks, side gigs and gifts you can count on.' },
+          { p: 'Which is a fixed expense?', o: ['Groceries', 'A concert ticket', 'A monthly phone plan', 'Eating out'], a: 2, why: 'Fixed expenses stay about the same each month, like rent or a phone plan.' },
+          { p: 'Which type of expense can you usually change fastest?', o: ['Minimum debt payments', 'Taxes already withheld', 'Fixed expenses', 'Variable expenses'], a: 3, why: 'Variable expenses like groceries and eating out move around, so they are where you can change things fastest.' },
+          { p: 'What is net worth?', o: ['What you own minus what you owe', 'What you earn in a year', 'Your savings balance only', 'What you spend in a month'], a: 0, why: 'Net worth is your assets minus your debts.' },
+          { p: 'You own $6,000 and owe $8,000. What is your net worth?', o: ['-$2,000', '$8,000', '$2,000', '$14,000'], a: 0, why: '$6,000 minus $8,000 is negative $2,000. A negative net worth early on is normal, especially with student loans.' },
+          { p: 'Why is it normal for net worth to be negative early on?', o: ['Student loans and other debts can outweigh what you own', 'Banks hide your assets', 'It is never normal', 'It means you did something wrong'], a: 0, why: 'Early on, debts such as student loans can be bigger than assets. What matters is the direction it moves over time.' },
+          { p: 'How often is a good rhythm to check your net worth?', o: ['Every few months, looking at the trend', 'Only when you are in trouble', 'Once in your life', 'Every day'], a: 0, why: 'One month tells you little. Checking every few months and watching the trend is more useful.' }
         ]
       },
       {
@@ -98,7 +112,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which of these is the best example of a need?', o: ['A streaming subscription', 'Groceries', 'New sneakers', 'Concert tickets'], a: 1, why: 'Food is something you cannot skip. The others could pause without real consequences.' },
           { p: 'A friend\'s phone works fine, but they want the newest model. That is best described as:', o: ['A need', 'A want', 'A debt', 'An emergency'], a: 1, why: 'A working phone covers the need. Upgrading is a want.' },
-          { p: 'What is a trade-off?', o: ['Choosing one use of money means giving up another', 'A fee a bank charges', 'Selling something you own', 'A type of tax'], a: 0, why: 'Because money is limited, spending on one thing means not spending on another.' }
+          { p: 'What is a trade-off?', o: ['Choosing one use of money means giving up another', 'A fee a bank charges', 'Selling something you own', 'A type of tax'], a: 0, why: 'Because money is limited, spending on one thing means not spending on another.' },
+          { p: 'Which of these is most clearly a need?', o: ['A vacation', 'A streaming subscription', 'A new pair of sneakers', 'Rent'], a: 3, why: 'A place to live is something you cannot skip without real consequences.' },
+          { p: 'Which of these is most clearly a want?', o: ['A concert ticket', 'Minimum debt payments', 'Groceries', 'Transportation to work'], a: 0, why: 'A want improves your life but could pause, like concerts, eating out and trips.' },
+          { p: '"You need a phone, but not the newest model" shows that:', o: ['Needs never include technology', 'Phones are always wants', 'Many things sit in between needs and wants', 'Wants are bad'], a: 2, why: 'Many items have a need part and a want part, like food versus delivery fees.' },
+          { p: 'Are wants bad?', o: ['No, they are the part of spending you get to choose', 'Only if they cost over $20', 'Yes, you should cut them all', 'Yes, they cause debt'], a: 0, why: 'Wants are not bad. They are the part of your spending you get to choose.' },
+          { p: 'Skipping two dinners out so you can afford a concert you care about is an example of:', o: ['A fixed expense', 'Net worth', 'A trade-off', 'An emergency fund'], a: 2, why: 'A trade-off is not a loss when you choose it on purpose.' },
+          { p: 'When money gets tight, what is a mistake?', o: ['Calling a want a need', 'Asking what would happen if you skipped it', 'Writing down your spending', 'Checking your balance'], a: 0, why: 'Calling a want a need makes it harder to cut anything. Ask what would really happen if you skipped it for a month.' },
+          { p: 'What does marking last month\'s spending with N and W help you do?', o: ['Avoid all spending', 'Raise your income', 'Pick one want to trim and one to protect', 'Lower your taxes'], a: 2, why: 'Sorting by need and want shows where you can trim and which wants matter most to you.' }
         ]
       },
       {
@@ -128,7 +149,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which of these is a well-formed goal?', o: ['Save more', 'Save $600 for a laptop by August', 'Be rich someday', 'Spend less'], a: 1, why: 'It has an amount, a deadline and a purpose.' },
           { p: 'You want to save $900 in 9 months. How much is that per month?', o: ['$50', '$100', '$150', '$900'], a: 1, why: '$900 divided by 9 months is $100 a month.' },
-          { p: 'What makes saving automatic?', o: ['Checking your balance every day', 'Scheduling a transfer on payday', 'Saving whatever is left at month end', 'Keeping cash at home'], a: 1, why: 'A scheduled transfer moves the money before you have a chance to spend it.' }
+          { p: 'What makes saving automatic?', o: ['Checking your balance every day', 'Scheduling a transfer on payday', 'Saving whatever is left at month end', 'Keeping cash at home'], a: 1, why: 'A scheduled transfer moves the money before you have a chance to spend it.' },
+          { p: 'Which part does a good goal NOT need?', o: ['An amount', 'A promise to never spend', 'A reason you care', 'A deadline'], a: 1, why: 'A good goal has an amount, a deadline and a reason you care about it.' },
+          { p: '"Save more" is best described as:', o: ['A wish', 'A loan', 'A well-formed goal', 'A budget'], a: 0, why: '"Save more" is a wish. "Save $600 for a laptop by August" is a goal.' },
+          { p: 'You want $1,200 in 12 months. What should you save each month?', o: ['$50', '$100', '$120', '$1,200'], a: 1, why: '$1,200 divided by 12 months is $100 per month.' },
+          { p: 'If the monthly number for a goal feels too big, what is a good move?', o: ['Give up on the goal', 'Move the deadline or lower the amount', 'Borrow the money', 'Hide the goal'], a: 1, why: 'Adjust the deadline or the amount before giving up.' },
+          { p: 'Why can a goal you can finish in a few months be helpful?', o: ['It needs no planning', 'It lowers your taxes', 'It builds the habit faster', 'It costs less interest'], a: 2, why: 'A short goal builds the habit faster than a huge goal that feels far away.' },
+          { p: 'When is the best time to move money toward your goal?', o: ['Only on holidays', 'When you feel like it', 'At the end of the month, if anything is left', 'On payday, before you can spend it'], a: 3, why: 'Moving the money on payday makes saving automatic.' },
+          { p: 'What is the mistake in setting a goal with no deadline?', o: ['You cannot tell whether you are on track', 'It costs too much', 'It is illegal', 'It lowers your credit score'], a: 0, why: 'Without a deadline there is no way to tell if you are on track.' }
         ]
       },
       {
@@ -157,7 +185,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which usually comes first?', o: ['Investing for retirement', 'A small starter emergency fund', 'A vacation fund', 'Paying off a low-interest loan early'], a: 1, why: 'A small cushion keeps small surprises from becoming debt.' },
           { p: 'Why does high-interest debt get priority over investing?', o: ['It is always the smallest balance', 'It often costs more than savings or investments earn', 'It is required by law', 'It improves your net worth fastest on paper'], a: 1, why: 'A card charging 25% a year is hard for any investment to beat.' },
-          { p: 'What is an employer match?', o: ['Extra money your employer adds when you contribute to a retirement account', 'A loan from your employer', 'A tax on your paycheck', 'A yearly bonus'], a: 0, why: 'It is extra pay for contributing, which is why many people take at least the full match.' }
+          { p: 'What is an employer match?', o: ['Extra money your employer adds when you contribute to a retirement account', 'A loan from your employer', 'A tax on your paycheck', 'A yearly bonus'], a: 0, why: 'It is extra pay for contributing, which is why many people take at least the full match.' },
+          { p: 'What comes right after covering your needs in the common order of priorities?', o: ['Investing for the long term', 'A small starter emergency fund', 'Paying off all debt', 'Buying wants'], a: 1, why: 'The order is needs, a starter emergency fund, high-interest debt, a fuller emergency fund, then investing.' },
+          { p: 'About how big is a starter emergency fund in this lesson?', o: ['$10', 'One year of income', '$500 to $1,000', '$50,000'], a: 2, why: 'A small cushion, even $500 to $1,000, keeps a small surprise from turning into card debt.' },
+          { p: 'Why build a starter fund before attacking debt?', o: ['Savings accounts pay more than cards charge', 'Surprises are certain, and without a cushion they land back on the card', 'Banks require it', 'Debt is not a problem'], a: 1, why: 'Without a cushion, the next surprise goes straight back onto the credit card.' },
+          { p: 'Which kind of debt gets paid down before long-term investing?', o: ['Groceries', 'High-interest debt, like most card balances', 'Rent', 'A 0% balance with no deadline'], a: 1, why: 'High-interest debt often costs more each year than savings or investments earn.' },
+          { p: 'After the debt is paid, what comes next?', o: ['Close your bank accounts', 'Stop saving', 'Spend the extra', 'Build the fuller emergency fund and start investing'], a: 3, why: 'Once the debt is gone, build the fuller emergency fund and invest for long-term goals such as retirement.' },
+          { p: 'If your employer matches contributions, what do many people do?', o: ['Wait ten years', 'Ignore it', 'Take at least the match, because it is extra pay', 'Pay off their rent first'], a: 2, why: 'A match is extra pay, so many people take at least the match.' },
+          { p: 'The five steps help because:', o: ['Only banks use them', 'They are legal rules', 'The order matters when money is limited', 'They guarantee returns'], a: 2, why: 'When money is limited, the order you use it in matters.' }
         ]
       }
     ]
@@ -192,7 +227,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which is a common reason budgets fail?', o: ['They have too few categories', 'They have so many categories they are tiring to keep up', 'They include money for fun', 'They are written down'], a: 1, why: 'Too much detail makes budgets hard to maintain.' },
           { p: 'Why should a budget leave some slack?', o: ['Real months include surprises', 'It makes the math easier', 'Banks require it', 'It lowers your income'], a: 0, why: 'A budget with no room for surprises breaks the first time something unplanned happens.' },
-          { p: 'You overspend one week. What is the best response?', o: ['Quit budgeting', 'Adjust and keep going', 'Skip the next month', 'Hide the numbers'], a: 1, why: 'One week does not decide the month. Adjust and continue.' }
+          { p: 'You overspend one week. What is the best response?', o: ['Quit budgeting', 'Adjust and keep going', 'Skip the next month', 'Hide the numbers'], a: 1, why: 'One week does not decide the month. Adjust and continue.' },
+          { p: 'A budget with thirty categories fails mainly because:', o: ['It is too accurate', 'It needs thirty decisions every time you spend', 'Banks do not allow it', 'It costs money to run'], a: 1, why: 'Too many categories feel like a second job by week two. A few broad buckets are easier to keep.' },
+          { p: '"A simple budget you follow beats a perfect one you quit." What is the lesson?', o: ['Following a plan matters more than perfection', 'Budgets should have many categories', 'Simple plans are worthless', 'You should never change a budget'], a: 0, why: 'A plan you actually keep is worth more than a perfect one you abandon.' },
+          { p: 'A budget that assumes no birthdays, repairs or busy weeks is built for:', o: ['A savings goal', 'A real month', 'A perfect month', 'A tax year'], a: 2, why: 'Real months have surprises. A budget with no room for them breaks the first time life happens.' },
+          { p: 'What should you do with irregular costs you already know about?', o: ['Plan for them ahead of time', 'Cancel them', 'Put them on a credit card', 'Ignore them until they arrive'], a: 0, why: 'Plan for the irregular costs you already know about so they do not wreck the month.' },
+          { p: 'Why should a good budget include money for fun on purpose?', o: ['Fun is required by law', 'Fun lowers your taxes', 'Fun spending earns interest', 'A plan that feels like punishment gets abandoned'], a: 3, why: 'If a budget leaves no room for anything you enjoy, you will eventually rebel against it.' },
+          { p: 'Spending on fun inside a plan is easier to enjoy because:', o: ['It is free', 'You can spend it without guilt', 'It does not count', 'It is a need'], a: 1, why: 'Money set aside for fun on purpose can be spent without guilt.' },
+          { p: 'After a budget fails, what is the useful thing to do?', o: ['Find which of the three reasons ended it and fix that', 'Add more categories', 'Decide you are bad with money', 'Never budget again'], a: 0, why: 'Failing usually says more about the budget than about you. Name the reason and fix it for the next try.' }
         ]
       },
       {
@@ -225,7 +267,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Under the 50/30/20 rule, where does your monthly rent belong?', o: ['Needs (50%)', 'Wants (30%)', 'Savings and debt (20%)', 'It depends on how nice the apartment is'], a: 0, why: 'Housing is a need. If rent is more than your needs share allows, trim wants before you touch savings.' },
           { p: 'You take home $3,000 a month. How much goes to the savings and debt bucket?', o: ['$300', '$600', '$900', '$1,500'], a: 1, why: '20% of $3,000 is $600. Needs would be $1,500 and wants $900.' },
-          { p: 'Which of these is the best example of a want?', o: ['Your minimum student loan payment', 'Groceries', 'A streaming subscription you rarely watch', 'Renters insurance'], a: 2, why: 'You could cancel a streaming service without real consequences, so it belongs in the 30%.' }
+          { p: 'Which of these is the best example of a want?', o: ['Your minimum student loan payment', 'Groceries', 'A streaming subscription you rarely watch', 'Renters insurance'], a: 2, why: 'You could cancel a streaming service without real consequences, so it belongs in the 30%.' },
+          { p: 'Under 50/30/20, which share goes to wants?', o: ['50%', '30%', '10%', '20%'], a: 1, why: 'Needs get 50%, wants 30%, and savings and debt 20%.' },
+          { p: 'Which pay do you split into the three buckets?', o: ['Your net worth', 'Your salary before taxes', 'Only your bonus', 'Your take-home pay'], a: 3, why: 'Use the money that actually lands in your account after taxes and payroll deductions.' },
+          { p: 'Your income changes from month to month. Which month should you plan around?', o: ['Your lowest recent month', 'An average of all years', 'Next year\'s guess', 'Your best recent month'], a: 0, why: 'Plan around your lowest recent month so the budget never depends on a good one.' },
+          { p: 'You take home $2,000. How much goes to needs?', o: ['$400', '$600', '$1,000', '$1,200'], a: 2, why: '50% of $2,000 is $1,000.' },
+          { p: 'Your rent pushes needs to 60%. What does the lesson suggest first?', o: ['Move savings to wants', 'Ignore the rule', 'Trim wants before touching savings', 'Stop saving'], a: 2, why: 'The rule is a starting point. Trim wants before you touch savings.' },
+          { p: 'What must never drop to zero in your budget?', o: ['The wants bucket', 'The streaming bucket', 'The savings bucket', 'The dining bucket'], a: 2, why: 'All three buckets should exist, and the savings bucket should never drop to zero.' },
+          { p: 'Why decide the split before the money arrives?', o: ['It lowers interest rates', 'It is a legal requirement', 'What remains in wants can be spent without guilt', 'It raises your pay'], a: 2, why: 'When savings leaves your account first, whatever remains in wants is yours to spend without guilt.' }
         ]
       },
       {
@@ -254,7 +303,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is the first step in tracking your spending?', o: ['Cancel everything', 'Look at the last month of statements and group purchases', 'Open a new bank account', 'Buy a budgeting app'], a: 1, why: 'Real data from the past month shows where your money actually goes.' },
           { p: 'Why include small purchases when you track?', o: ['They never matter', 'They can add up to a lot', 'Banks require it', 'They are always needs'], a: 1, why: 'Many small purchases can add up to a meaningful amount over a month.' },
-          { p: 'How often is a quick money check a good habit?', o: ['Once a year', 'Once a week', 'Only when you are stressed', 'Never'], a: 1, why: 'A short weekly check lets you notice problems early.' }
+          { p: 'How often is a quick money check a good habit?', o: ['Once a year', 'Once a week', 'Only when you are stressed', 'Never'], a: 1, why: 'A short weekly check lets you notice problems early.' },
+          { p: 'Where can you find the data to start tracking?', o: ['Your tax return from three years ago', 'Only in a notebook you keep for a year', 'A friend\'s budget', 'Bank and card statements from the last month'], a: 3, why: 'Most banks let you download statements or see them in the app, so you can start with the last month.' },
+          { p: 'How long does the lesson say tracking needs to last to learn a lot?', o: ['A few weeks', 'One hour', 'Ten years', 'Forever, every day'], a: 0, why: 'You do not need to track forever. A few weeks is enough to learn a lot.' },
+          { p: 'Tracking your spending is best described as:', o: ['A tax filing', 'Punishment', 'Judging yourself', 'Collecting information'], a: 3, why: 'You are not judging yourself. You are collecting information, like checking a map before a trip.' },
+          { p: 'What do most people find when they first track their spending?', o: ['They spend exactly what they thought', 'One or two things that cost more than expected', 'They have no subscriptions', 'Nothing changes'], a: 1, why: 'Small purchases and forgotten subscriptions often cost more than expected, which makes them easy places to change.' },
+          { p: 'Twenty $5 purchases in a month add up to:', o: ['$25', '$50', '$100', '$500'], a: 2, why: 'Twenty times $5 is $100. Small purchases are easy to skip when tracking, and they add up.' },
+          { p: 'What is the goal of the weekly money check?', o: ['To prove you are perfect', 'To notice early, not to catch every dollar', 'To pay your bills', 'To lower your taxes'], a: 1, why: 'Ten minutes a week is enough. The goal is to notice early.' },
+          { p: 'How long should the weekly money check take?', o: ['Two hours', 'About ten minutes', 'One minute a year', 'All Sunday'], a: 1, why: 'Ten minutes is enough to glance at the last seven days and ask whether anything surprised you.' }
         ]
       },
       {
@@ -284,7 +340,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is a sinking fund?', o: ['Money set aside gradually for a known future cost', 'A type of loan', 'A fee for overdrawing an account', 'A retirement account'], a: 0, why: 'You save a little at a time so the money is ready when the cost arrives.' },
           { p: 'A cost of $480 is due in 12 months. How much should you set aside each month?', o: ['$20', '$30', '$40', '$48'], a: 2, why: '$480 divided by 12 is $40 a month.' },
-          { p: 'Why keep sinking fund money separate from your everyday account?', o: ['It earns more interest', 'So it does not get spent by accident', 'It is required by law', 'It lowers your taxes'], a: 1, why: 'Money that looks available tends to get spent.' }
+          { p: 'Why keep sinking fund money separate from your everyday account?', o: ['It earns more interest', 'So it does not get spent by accident', 'It is required by law', 'It lowers your taxes'], a: 1, why: 'Money that looks available tends to get spent.' },
+          { p: 'Which of these is a good fit for a sinking fund?', o: ['Your daily coffee', 'A paycheck', 'Weekly groceries', 'Yearly car registration'], a: 3, why: 'Sinking funds cover costs that are irregular but known, like yearly subscriptions and car registration.' },
+          { p: 'Why do irregular costs feel like surprises?', o: ['They are always huge', 'They are not monthly, even though you know they are coming', 'They never appear', 'They are random'], a: 1, why: 'Because they do not show up every month, they feel like surprises even though you know they are coming.' },
+          { p: 'How do you find the monthly amount for a sinking fund?', o: ['Use your whole paycheck', 'Add up the yearly costs and divide by twelve', 'Guess', 'Multiply the costs by twelve'], a: 1, why: 'List the irregular costs, add them up, and divide the total by twelve.' },
+          { p: 'A $600 yearly cost. How much per month?', o: ['$25', '$50', '$60', '$100'], a: 1, why: '$600 divided by 12 is $50 per month.' },
+          { p: 'You have only 6 months left before a $300 bill. How much per month?', o: ['$25', '$50', '$75', '$100'], a: 1, why: 'Divide by the months you have left: $300 divided by 6 is $50.' },
+          { p: 'What does a sinking fund turn a big, scary bill into?', o: ['A tax', 'A small monthly habit', 'A loan', 'A new account fee'], a: 1, why: 'It turns a big bill into a small, boring monthly habit.' },
+          { p: 'Where should sinking fund money be kept?', o: ['In cash in a drawer', 'Mixed into checking', 'On a credit card', 'In a separate savings account or labeled sub-account'], a: 3, why: 'Keeping it apart from everyday spending, so it does not look available, helps it last until the bill comes.' }
         ]
       }
     ]
@@ -321,7 +384,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is a checking account mainly for?', o: ['Everyday spending and bills', 'Long-term investing', 'Borrowing money', 'Building a credit score'], a: 0, why: 'Checking is designed to move money in and out easily.' },
           { p: 'Why do many people prefer a savings account for their cushion?', o: ['It has no rules at all', 'It pays interest and is harder to spend by accident', 'It lowers your taxes', 'It never needs a bank'], a: 1, why: 'Interest helps your money grow, and the small friction protects it from impulse spending.' },
-          { p: 'A large balance has sat in checking for months. What is a sensible move?', o: ['Leave it, since it is safe', 'Move the extra to savings where it can earn interest', 'Withdraw it all in cash', 'Close the account'], a: 1, why: 'Money you will not use soon works harder in savings.' }
+          { p: 'A large balance has sat in checking for months. What is a sensible move?', o: ['Leave it, since it is safe', 'Move the extra to savings where it can earn interest', 'Withdraw it all in cash', 'Close the account'], a: 1, why: 'Money you will not use soon works harder in savings.' },
+          { p: 'Where does your paycheck usually land?', o: ['A brokerage account', 'Checking', 'Savings', 'A credit card'], a: 1, why: 'A checking account is built for spending, so your paycheck, debit card and bill payments usually run through it.' },
+          { p: 'Why does checking usually pay little or no interest?', o: ['It is illegal to pay interest', 'It is not insured', 'It has no balance', 'It is designed to move money easily'], a: 3, why: 'Checking is built to move money easily, so it usually pays little or no interest.' },
+          { p: 'Why is it harder to spend savings by accident?', o: ['Savings accounts have no balance', 'The bank locks it for a year', 'There is usually no debit card attached', 'Savings cannot be used'], a: 2, why: 'The small bit of friction of having no debit card is a feature.' },
+          { p: 'The lesson compares checking and savings to:', o: ['A wallet and a cushion', 'A book and a pen', 'A car and a bike', 'A phone and a charger'], a: 0, why: 'Think of checking as your wallet and savings as your cushion.' },
+          { p: 'About how much should you keep in checking?', o: ['Everything you own', 'Roughly one month of spending plus a small buffer', 'Nothing', 'A year of income'], a: 1, why: 'Keep enough for bills and normal spending until the next paycheck, plus a small buffer so you never overdraw.' },
+          { p: 'You get a $1,800 paycheck, spend $1,300 and move the rest to savings. How much is moved?', o: ['$300', '$400', '$500', '$1,300'], a: 2, why: '$1,800 minus $1,300 is $500, moved to savings in the lesson\'s example.' },
+          { p: 'What is the problem with a large balance sitting in checking for months?', o: ['It is taxed twice', 'It earns almost nothing and is easy to spend without noticing', 'It closes the account', 'It is not safe'], a: 1, why: 'A large checking balance earns almost nothing and is easy to spend by accident.' }
         ]
       },
       {
@@ -352,7 +422,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What does APY tell you?', o: ['How much a bank charges in fees', 'What you would earn in a year, including interest on interest', 'Your credit score', 'The bank\'s total deposits'], a: 1, why: 'APY is the standard number for comparing savings rates.' },
           { p: 'Why can online banks pay higher rates?', o: ['They skip insurance', 'They often have lower costs and pass savings to customers', 'They lend to riskier borrowers only', 'They are not regulated'], a: 1, why: 'Fewer branches means lower costs, which can fund better rates.' },
-          { p: 'Which should you confirm before opening a high-yield account?', o: ['That it is FDIC or NCUA insured', 'That it has a branch nearby', 'That it offers a paper checkbook', 'That the logo looks professional'], a: 0, why: 'Deposit insurance is what protects your money if the institution fails.' }
+          { p: 'Which should you confirm before opening a high-yield account?', o: ['That it is FDIC or NCUA insured', 'That it has a branch nearby', 'That it offers a paper checkbook', 'That the logo looks professional'], a: 0, why: 'Deposit insurance is what protects your money if the institution fails.' },
+          { p: 'What is a high-yield savings account?', o: ['A checking account with a debit card', 'A stock fund', 'A savings account that pays a much better rate', 'A loan'], a: 2, why: 'It is simply a savings account that pays a much better rate.' },
+          { p: 'Which kind of bank often pays more on savings?', o: ['Banks with no insurance', 'Online banks with no branches', 'Banks that charge fees', 'Banks with the most branches'], a: 1, why: 'Many online banks have no branches, so they can pass the savings along as a higher rate.' },
+          { p: 'What does APY include?', o: ['Only the starting balance', 'Taxes', 'Account fees', 'Interest earned on your interest'], a: 3, why: 'APY is the amount you would earn in a year, including interest earned on your interest.' },
+          { p: '$2,000 at 4% APY for one year earns about:', o: ['$8', '$40', '$80', '$400'], a: 2, why: '4% of $2,000 is $80, which is $70 more than 0.5% would earn.' },
+          { p: 'High-yield rates are variable. That means:', o: ['They never change', 'They can rise and fall over time', 'They are fixed for ten years', 'They are always zero'], a: 1, why: 'Compare current rates before opening one, and check back once or twice a year.' },
+          { p: 'What can be a trap when comparing accounts?', o: ['An introductory rate that drops after a few months', 'A link to checking', 'A monthly statement', 'An FDIC logo'], a: 0, why: 'Read whether the rate drops after a few months.' },
+          { p: 'What else should you check before opening one?', o: ['The CEO\'s name', 'Monthly fees and minimum balances', 'How many branches it has', 'The bank\'s logo color'], a: 1, why: 'Look for monthly fees and minimum balances, and make sure it links easily to your checking account.' }
         ]
       },
       {
@@ -383,7 +460,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which fee is charged for spending more than you have?', o: ['Maintenance fee', 'Overdraft fee', 'ATM fee', 'Wire fee'], a: 1, why: 'An overdraft happens when a purchase exceeds your balance.' },
           { p: 'What is a good first step to avoid a monthly maintenance fee?', o: ['Ignore the statement', 'Pick an account with no monthly fee or learn how to waive it', 'Keep your balance at zero', 'Use only cash'], a: 1, why: 'Many accounts have no monthly fee, and others waive it under simple conditions.' },
-          { p: 'You were charged a fee you did not expect. What can you do?', o: ['Nothing, it is final', 'Call and politely ask for a refund', 'Close the account at once', 'Pay it twice'], a: 1, why: 'Banks often reverse a first-time fee when asked.' }
+          { p: 'You were charged a fee you did not expect. What can you do?', o: ['Nothing, it is final', 'Call and politely ask for a refund', 'Close the account at once', 'Pay it twice'], a: 1, why: 'Banks often reverse a first-time fee when asked.' },
+          { p: 'Which fee is charged just for having an account?', o: ['Overdraft fee', 'Wire fee', 'Monthly maintenance fee', 'ATM fee'], a: 2, why: 'Monthly maintenance fees are charged just for having the account, often unless you keep a minimum balance or set up direct deposit.' },
+          { p: 'What triggers an out-of-network ATM fee?', o: ['Using a machine outside your bank\'s network', 'Checking your balance online', 'Opening a savings account', 'Setting up direct deposit'], a: 0, why: 'ATM fees are charged for using a machine outside your bank\'s network.' },
+          { p: 'In the lesson\'s example, two overdrafts at $30 each cost:', o: ['$30', '$60', '$96', '$188'], a: 1, why: 'Two overdrafts at $30 each is $60.' },
+          { p: 'A $8 monthly fee costs how much over a year?', o: ['$8', '$64', '$96', '$120'], a: 2, why: '$8 times 12 months is $96.' },
+          { p: 'Which helps you see a low balance before you overdraw?', o: ['Using more ATMs', 'Closing the account', 'Skipping statements', 'Turning on balance alerts'], a: 3, why: 'Balance alerts show you a low balance before you overdraw.' },
+          { p: 'Which document shows exactly what a bank could charge you?', o: ['Your pay stub', 'The logo', 'A tax return', 'The fee schedule'], a: 3, why: 'Every bank publishes a fee schedule, and it tells you exactly what you could be charged.' },
+          { p: 'If you were charged a first-time fee you did not expect, what often works?', o: ['Closing the account at once', 'Ignoring it', 'Asking politely for a refund', 'Paying twice'], a: 2, why: 'Banks often reverse a first-time fee when you ask politely. It costs nothing to try.' }
         ]
       },
       {
@@ -414,7 +498,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is the standard FDIC coverage limit?', o: ['$25,000', '$100,000', '$250,000', 'Unlimited'], a: 2, why: 'The standard limit is $250,000 per depositor, per bank, per ownership category.' },
           { p: 'Which agency insures credit union deposits?', o: ['FDIC', 'NCUA', 'IRS', 'SEC'], a: 1, why: 'The NCUA insures federally insured credit unions.' },
-          { p: 'Is money you invest in stocks covered by FDIC insurance?', o: ['Yes, up to $250,000', 'Yes, if the bank sold it', 'No, deposit insurance covers deposit accounts only', 'Only on weekdays'], a: 2, why: 'Investments can lose value, and deposit insurance does not cover that.' }
+          { p: 'Is money you invest in stocks covered by FDIC insurance?', o: ['Yes, up to $250,000', 'Yes, if the bank sold it', 'No, deposit insurance covers deposit accounts only', 'Only on weekdays'], a: 2, why: 'Investments can lose value, and deposit insurance does not cover that.' },
+          { p: 'What does FDIC stand for?', o: ['Federal Debt Index Council', 'First Deposit Investment Company', 'Financial Deposit Interest Code', 'Federal Deposit Insurance Corporation'], a: 3, why: 'The Federal Deposit Insurance Corporation insures deposits at member banks.' },
+          { p: 'How is the standard $250,000 limit applied?', o: ['Per account only', 'Per state', 'Per bank branch', 'Per depositor, per insured bank, per ownership category'], a: 3, why: 'Coverage is $250,000 per depositor, per insured bank, for each account ownership category.' },
+          { p: 'You have $300,000 in one single account at one bank. How much is above the limit?', o: ['$0', '$50,000', '$250,000', '$300,000'], a: 1, why: '$300,000 minus $250,000 is $50,000 above the standard limit.' },
+          { p: 'Which of these is covered by deposit insurance?', o: ['A savings account', 'Crypto held at a bank', 'Bonds', 'Stocks bought through a bank'], a: 0, why: 'Deposit insurance covers deposit accounts like checking and savings, not stocks, bonds, mutual funds or crypto.' },
+          { p: 'Which is a way to check that an institution is insured?', o: ['Check the app store rating', 'Ask a friend', 'Look at its ads', 'Look it up on the FDIC or NCUA website'], a: 3, why: 'The FDIC and NCUA both have tools on their websites where you can look up an institution.' },
+          { p: 'A fintech app says it holds your money. What should you check?', o: ['That it is free', 'That the app has a nice design', 'That it is held at an insured bank behind the app', 'That it has many users'], a: 2, why: 'Many apps partner with an insured bank. Check that your money is held at an insured bank, not only at the app.' },
+          { p: 'Credit unions are insured by:', o: ['NCUA', 'No one', 'The IRS', 'FDIC only'], a: 0, why: 'Credit unions are insured by the NCUA with the same $250,000 standard limit.' }
         ]
       }
     ]
@@ -451,7 +542,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which is a true emergency?', o: ['A holiday sale on a TV', 'A car repair you need to get to work', 'A concert ticket', 'A new game release'], a: 1, why: 'Emergencies are unexpected, necessary and urgent.' },
           { p: 'A common long-term target for an emergency fund is…', o: ['One week of spending', 'Three to six months of essential costs', 'One year of all spending', 'Exactly $1,000 forever'], a: 1, why: 'Three to six months of essentials covers most disruptions.' },
-          { p: 'Where is a good place to keep an emergency fund?', o: ['A single risky stock', 'A safe, separate, easy-to-reach savings account', 'Your checking account with your spending money', 'Cryptocurrency'], a: 1, why: 'You want safety and quick access, not growth or risk.' }
+          { p: 'Where is a good place to keep an emergency fund?', o: ['A single risky stock', 'A safe, separate, easy-to-reach savings account', 'Your checking account with your spending money', 'Cryptocurrency'], a: 1, why: 'You want safety and quick access, not growth or risk.' },
+          { p: 'Which of these is NOT an emergency?', o: ['A car repair you need to get to work', 'A sale on a new phone', 'A sudden loss of income', 'An urgent medical bill'], a: 1, why: 'An emergency is unexpected, necessary and urgent. A sale, a trip or a new phone is not, even if it feels urgent.' },
+          { p: 'What are the three marks of a true emergency?', o: ['Unexpected, necessary and urgent', 'Fun, cheap and quick', 'Popular, new and discounted', 'Planned, optional and small'], a: 0, why: 'An emergency is something unexpected, necessary and urgent.' },
+          { p: 'What is a good first target for a beginner?', o: ['Exactly $1 million', 'A starter fund of about one month of essentials, or even a few hundred dollars', 'Zero', 'Six years of income'], a: 1, why: 'Start with a small starter fund, then build toward three to six months of essentials.' },
+          { p: 'Which of these counts as an essential expense?', o: ['Streaming subscriptions', 'Rent', 'New clothes', 'Concert tickets'], a: 1, why: 'Essentials means rent, food, utilities, transportation and minimum debt payments.' },
+          { p: 'Monthly essentials are $1,800. How much is three months?', o: ['$1,800', '$3,600', '$5,400', '$10,800'], a: 2, why: '$1,800 times 3 is $5,400.' },
+          { p: 'Why should an emergency fund not be invested in stocks?', o: ['Savings accounts never lose value', 'Markets may be down exactly when you need the money', 'Stocks are illegal for savers', 'Stocks have no risk'], a: 1, why: 'You may need the money when markets are down, so keep it safe and easy to reach.' },
+          { p: 'You use part of the fund for a real emergency. What next?', o: ['Refill it before starting other goals', 'Close it', 'Spend the rest', 'Never use it again'], a: 0, why: 'If you use it, refill it before you start other goals.' }
         ]
       },
       {
@@ -481,7 +579,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'You want $900 in 6 months. How much should you save each month?', o: ['$100', '$125', '$150', '$180'], a: 2, why: '$900 divided by 6 is $150 a month.' },
           { p: 'Why is the stock market a poor home for money needed in two years?', o: ['It is illegal', 'Prices can drop right before you need the money', 'It pays no returns', 'Banks block it'], a: 1, why: 'Short horizons leave no time to recover from a drop.' },
-          { p: 'What makes a goal easier to reach?', o: ['A vague wish', 'A price, a date and a monthly amount', 'Waiting for extra money', 'Hiding the balance'], a: 1, why: 'Specific numbers turn a wish into a plan.' }
+          { p: 'What makes a goal easier to reach?', o: ['A vague wish', 'A price, a date and a monthly amount', 'Waiting for extra money', 'Hiding the balance'], a: 1, why: 'Specific numbers turn a wish into a plan.' },
+          { p: 'Which is a short-term goal?', o: ['Retirement in 40 years', 'A laptop next year', 'A house in 25 years', 'A pension in 30 years'], a: 1, why: 'A short-term goal is something you want to pay for within the next few years.' },
+          { p: 'What two numbers turn a wish into a plan?', o: ['A color and a brand', 'A name and a place', 'A bank and a card', 'A price and a date'], a: 3, why: 'Together, the cost and the date tell you how much to save each month.' },
+          { p: 'A $1,200 laptop in 8 months. How much per month?', o: ['$100', '$120', '$150', '$200'], a: 2, why: '$1,200 divided by 8 is $150 per month.' },
+          { p: 'The monthly amount feels too high. What is better than giving up?', o: ['Skip the goal', 'Borrow the money', 'Extend the date or lower the goal', 'Use the emergency fund'], a: 2, why: 'Extending the date or lowering the goal is better than giving up.' },
+          { p: 'Why are named goals more motivating than one vague balance?', o: ['You can see progress, like "Laptop: $600 of $1,200"', 'They are required by banks', 'They cost less', 'They earn extra interest'], a: 0, why: 'Seeing progress toward a specific goal is motivating.' },
+          { p: 'Where should money for a goal two years away be kept?', o: ['A credit card', 'A savings account', 'The stock market', 'Cash under the mattress'], a: 1, why: 'Prices can drop right before you need the money, so a savings account is the right home.' },
+          { p: 'Why keep the emergency fund separate from goal savings?', o: ['It earns more', 'It is a rule of law', 'So one does not drain the other', 'It lowers fees'], a: 2, why: 'Using the emergency fund for a planned goal leaves you exposed to real emergencies.' }
         ]
       },
       {
@@ -511,7 +616,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What does "pay yourself first" mean?', o: ['Spend on yourself before bills', 'Save before spending the rest', 'Pay off all debt first', 'Take a loan'], a: 1, why: 'Savings leaves your account first, so it actually happens.' },
           { p: '$50 saved from each of 26 paychecks totals…', o: ['$650', '$1,000', '$1,300', '$2,600'], a: 2, why: '$50 times 26 is $1,300.' },
-          { p: 'Why start with a small automatic amount?', o: ['Small amounts earn more interest', 'You are more likely to keep it going', 'Banks require it', 'It avoids taxes'], a: 1, why: 'A habit you keep beats a big one you cancel.' }
+          { p: 'Why start with a small automatic amount?', o: ['Small amounts earn more interest', 'You are more likely to keep it going', 'Banks require it', 'It avoids taxes'], a: 1, why: 'A habit you keep beats a big one you cancel.' },
+          { p: 'What does paying yourself first change?', o: ['Your bank', 'Your tax bracket', 'The order: savings leaves first, then you spend the rest', 'Your credit score'], a: 2, why: 'Most people save what is left, and often nothing is left. Paying yourself first flips the order.' },
+          { p: 'When is a good time to schedule the automatic transfer?', o: ['The last day of the month', 'Any random day', 'The day after payday', 'Never'], a: 2, why: 'Set up a transfer from checking to savings for the day after payday.' },
+          { p: 'What can many employers do with direct deposit?', o: ['Split it between two accounts', 'Delay it', 'Double it', 'Cancel it'], a: 0, why: 'Many employers split your direct deposit so a set amount goes straight into savings.' },
+          { p: '$25 saved from each of 26 paychecks totals:', o: ['$260', '$500', '$650', '$1,300'], a: 2, why: '$25 times 26 is $650.' },
+          { p: 'Why start with a small automatic transfer?', o: ['It lowers taxes', 'Small amounts earn more', 'It is easier to keep than a big one you cancel in month two', 'Banks require it'], a: 2, why: 'Start small. A transfer you barely notice is easier to keep.' },
+          { p: 'When can you raise the automatic amount?', o: ['After a raise or when you finish paying a bill', 'Only after a loan', 'Never', 'Only in December'], a: 0, why: 'Each time you get a raise or finish paying a bill, increase the automatic amount.' },
+          { p: 'What is the risk of setting the transfer too high?', o: ['Paying fewer taxes', 'A higher credit score', 'Overdrawing your checking account', 'Earning too much interest'], a: 2, why: 'Pick a number that fits your real budget so you do not overdraw checking.' }
         ]
       }
     ]
@@ -548,7 +660,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is the usual range for a credit score?', o: ['0 to 100', '100 to 500', '300 to 850', '500 to 1,000'], a: 2, why: 'Common scoring models run from 300 to 850.' },
           { p: 'Which factor matters most?', o: ['Payment history', 'Your income', 'Your age', 'Your bank balance'], a: 0, why: 'Paying on time is the largest part of the score.' },
-          { p: 'Does checking your own score lower it?', o: ['Yes, a lot', 'Yes, slightly', 'No', 'Only on weekends'], a: 2, why: 'Looking at your own score is a soft check with no effect.' }
+          { p: 'Does checking your own score lower it?', o: ['Yes, a lot', 'Yes, slightly', 'No', 'Only on weekends'], a: 2, why: 'Looking at your own score is a soft check with no effect.' },
+          { p: 'What does a credit score tell lenders?', o: ['Where you live', 'How old you are', 'How likely you are to repay borrowed money', 'How much you earn'], a: 2, why: 'A credit score is a number that tells lenders how likely you are to repay borrowed money.' },
+          { p: 'A higher credit score is:', o: ['Better', 'Worse', 'Only for landlords', 'Irrelevant'], a: 0, why: 'Scores run from 300 to 850, and higher is better.' },
+          { p: 'Which factor has the biggest weight in the example breakdown?', o: ['New credit', 'Payment history', 'Length of history', 'Credit mix'], a: 1, why: 'Payment history is about 35%, the largest piece.' },
+          { p: '"Amounts owed" mainly measures:', o: ['Your tax bill', 'Your salary', 'How much of your available credit you are using', 'Your total savings'], a: 2, why: 'Amounts owed looks at how much of your available credit you are using.' },
+          { p: 'Which of these is NOT part of your credit score?', o: ['Payment history', 'New credit', 'Your income', 'Length of credit history'], a: 2, why: 'Your income, bank balance, age and where you live are not part of your credit score.' },
+          { p: 'Which two habits do most of the work for a good score?', o: ['Check your score daily and avoid credit', 'Open many cards and close them', 'Pay on time and keep balances low compared with limits', 'Carry a large balance'], a: 2, why: 'Pay every bill on time, and keep your balances low compared with your limits.' },
+          { p: '"My score is permanent." Why is that wrong?', o: ['Only banks can change them', 'They reset every month', 'Scores never change', 'Scores change as your habits change'], a: 3, why: 'Scores change as habits change, and they can improve steadily.' }
         ]
       },
       {
@@ -579,7 +698,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which is an official source for free credit reports?', o: ['AnnualCreditReport.com', 'Any site that promises a free score', 'Your phone carrier', 'A social media ad'], a: 0, why: 'AnnualCreditReport.com is the official site for free reports.' },
           { p: 'What is an inquiry?', o: ['A bank fee', 'A record that someone checked your credit', 'A type of loan', 'A tax form'], a: 1, why: 'Inquiries show who has looked at your credit.' },
-          { p: 'You find an account you do not recognize. What should you do?', o: ['Ignore it', 'Dispute it and investigate for possible fraud', 'Pay it anyway', 'Close your bank account'], a: 1, why: 'Unfamiliar accounts can mean fraud, and you should dispute them promptly.' }
+          { p: 'You find an account you do not recognize. What should you do?', o: ['Ignore it', 'Dispute it and investigate for possible fraud', 'Pay it anyway', 'Close your bank account'], a: 1, why: 'Unfamiliar accounts can mean fraud, and you should dispute them promptly.' },
+          { p: 'Which three companies keep credit reports in the United States?', o: ['FDIC, NCUA and IRS', 'Equifax, Experian and TransUnion', 'Visa, Mastercard and Amex', 'Chase, Wells Fargo and Citi'], a: 1, why: 'Equifax, Experian and TransUnion keep credit reports.' },
+          { p: 'Why can your score differ a little between bureaus?', o: ['They use different currencies', 'Scores are random', 'One is always wrong', 'Each may hold slightly different information'], a: 3, why: 'Each bureau may hold slightly different information.' },
+          { p: 'What are inquiries?', o: ['Your loan payments', 'Your late fees', 'Checks of your credit by others', 'Your income records'], a: 2, why: 'A record of who has checked your credit is made up of inquiries.' },
+          { p: 'A late payment appears that you made on time. This is a sign of:', o: ['A normal bank fee', 'A new card', 'A possible error to dispute', 'A good credit mix'], a: 2, why: 'A late payment you made on time is a possible error, and you have the right to dispute it.' },
+          { p: 'You see an account you do not recognize. What might it indicate?', o: ['A tax refund', 'A higher score', 'Possible fraud', 'A savings bonus'], a: 2, why: 'Accounts you do not recognize are a possible sign of fraud.' },
+          { p: 'How do you dispute a mistake?', o: ['Ignore it', 'Call a friend', 'Contact the bureau showing the error, explain it and include proof', 'Close all your cards'], a: 2, why: 'Contact the credit bureau that shows the error, explain what is wrong, and include any proof you have.' },
+          { p: 'What should you do with the documents you send in a dispute?', o: ['Throw them away', 'Send only originals', 'Keep copies of everything', 'Post them online'], a: 2, why: 'Keep copies of everything you send. The bureau must investigate and respond.' }
         ]
       },
       {
@@ -612,7 +738,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'How do you avoid paying interest on a credit card?', o: ['Pay the minimum', 'Pay the full statement balance by the due date', 'Pay once a year', 'Close the card'], a: 1, why: 'Paying the full statement balance on time avoids interest on purchases.' },
           { p: 'What does APR measure?', o: ['Your credit score', 'The yearly cost of borrowing', 'Your credit limit', 'The number of cards you own'], a: 1, why: 'APR is the yearly interest rate on borrowed money.' },
-          { p: 'Why is paying only the minimum risky?', o: ['It is illegal', 'Most of it goes to interest and the balance barely shrinks', 'It closes your account', 'It raises your limit'], a: 1, why: 'Minimum payments can stretch a small balance over years.' }
+          { p: 'Why is paying only the minimum risky?', o: ['It is illegal', 'Most of it goes to interest and the balance barely shrinks', 'It closes your account', 'It raises your limit'], a: 1, why: 'Minimum payments can stretch a small balance over years.' },
+          { p: 'If you pay the full statement balance by the due date, you pay:', o: ['Interest on the minimum', 'A flat fee', 'No interest', 'Double interest'], a: 2, why: 'Paying the full statement balance by the due date means no interest.' },
+          { p: 'Credit card APRs are often above:', o: ['2%', '5%', '10%', '20%'], a: 3, why: 'Credit card APRs are often above 20%, very high compared with most other borrowing.' },
+          { p: 'A $1,000 balance at 24% APR costs about how much interest per year?', o: ['$24', '$120', '$240', '$2,400'], a: 2, why: '24% of $1,000 is about $240 a year, or $20 a month.' },
+          { p: 'Why does paying only the minimum keep you in debt for years?', o: ['It removes interest', 'It raises your limit', 'Most of it goes to interest and the balance barely shrinks', 'It cancels the card'], a: 2, why: 'Most of the minimum goes to interest, so a small purchase can take years to pay off.' },
+          { p: 'What is the simplest rule for card use?', o: ['Charge up to your limit', 'Use it for all wants', 'Pay only the minimum', 'Only charge what you could pay in full from checking this month'], a: 3, why: 'If you only charge what you could pay in full, you avoid interest.' },
+          { p: 'What is a credit limit?', o: ['The most the bank will lend you', 'What you can afford', 'Your extra income', 'Your monthly payment'], a: 0, why: 'A limit is the most the bank will lend you, not what you can afford.' },
+          { p: 'What does autopay for the full statement balance prevent?', o: ['Missed due dates and interest', 'Receiving statements', 'Credit checks', 'Earning rewards'], a: 0, why: 'Autopay for the full statement balance means you never miss a due date or pay interest.' }
         ]
       },
       {
@@ -643,7 +776,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is a secured credit card?', o: ['A card with no limit', 'A card backed by a deposit', 'A card that never charges interest', 'A debit card'], a: 1, why: 'Your deposit acts as your credit limit, lowering the lender\'s risk.' },
           { p: 'What is the best way to use a starter card?', o: ['Max it out', 'Use it lightly and pay in full', 'Never use it', 'Open five at once'], a: 1, why: 'Light use and on-time full payments build strong credit.' },
-          { p: 'Why avoid opening many accounts at once?', o: ['Each application can cause a small dip and tempt you to overspend', 'It is not allowed', 'Banks will close them', 'It lowers your income'], a: 0, why: 'Slow and steady builds a stronger history.' }
+          { p: 'Why avoid opening many accounts at once?', o: ['Each application can cause a small dip and tempt you to overspend', 'It is not allowed', 'Banks will close them', 'It lowers your income'], a: 0, why: 'Slow and steady builds a stronger history.' },
+          { p: 'Why is having no credit history a problem?', o: ['Lenders cannot judge you, so they may decline you or offer worse terms', 'It blocks savings accounts', 'It makes cards free', 'It gives you a perfect score'], a: 0, why: 'With no record, lenders cannot judge you, so they may decline or offer worse terms.' },
+          { p: 'Which option asks for a deposit that becomes your credit limit?', o: ['Authorized user', 'Student card', 'Credit-builder loan', 'Secured credit card'], a: 3, why: 'A secured card asks for a deposit that becomes your limit, which makes approval easier.' },
+          { p: 'What is an authorized user?', o: ['A person who sets your limit', 'A cosigner on a house', 'Someone added to a trusted person\'s card, possibly adding their history to yours', 'The bank owner'], a: 2, why: 'Becoming an authorized user can add their history to yours, if the issuer reports it.' },
+          { p: 'A simple plan with one card is to:', o: ['Put one small bill on it and autopay in full', 'Max it out each month', 'Use it for big purchases', 'Open five cards'], a: 0, why: 'One small bill on autopay for the full balance builds on-time payments.' },
+          { p: 'How long to have a score at all?', o: ['Ten years', 'One purchase', 'One day', 'Several months of activity'], a: 3, why: 'It takes several months of activity to have a score, and a few years to build a strong one.' },
+          { p: 'Why not open several cards quickly?', o: ['Each application can cause a small dip and tempt you to overspend', 'It always raises your score', 'Banks forbid it', 'Cards are illegal in bulk'], a: 0, why: 'Each application can cause a small, temporary dip, and extra cards can tempt you to overspend.' },
+          { p: 'A single, lightly used card paid in full is:', o: ['Useless', 'A tax issue', 'Enough to build a strong score over time', 'Risky for your savings'], a: 2, why: 'A single card, used lightly and paid in full, is enough to build a strong score over time.' }
         ]
       },
       {
@@ -673,7 +813,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'You owe $200 on a $1,000 limit. What is your utilization?', o: ['2%', '10%', '20%', '200%'], a: 2, why: '$200 divided by $1,000 is 20%.' },
           { p: 'Which action can raise your utilization?', o: ['Paying down a balance', 'Closing an old card', 'Paying early in the month', 'Asking for a higher limit'], a: 1, why: 'Closing a card reduces your total available credit.' },
-          { p: 'A common guideline for utilization is…', o: ['Under about 30%', 'Exactly 100%', 'Over 80%', 'It does not matter'], a: 0, why: 'Keeping it lower than about 30% is a common rule of thumb.' }
+          { p: 'A common guideline for utilization is…', o: ['Under about 30%', 'Exactly 100%', 'Over 80%', 'It does not matter'], a: 0, why: 'Keeping it lower than about 30% is a common rule of thumb.' },
+          { p: 'How do you calculate credit utilization?', o: ['Payments divided by months', 'Balance divided by credit limit', 'Limit divided by income', 'Balance times APR'], a: 1, why: 'Divide your balance by your credit limit.' },
+          { p: 'A $500 balance on a $2,000 limit is what utilization?', o: ['10%', '20%', '25%', '40%'], a: 2, why: '$500 divided by $2,000 is 25%.' },
+          { p: 'Which utilization guideline is commonly cited?', o: ['Over 90%', 'At least 50%', 'Exactly 100%', 'Under about 30%'], a: 3, why: 'A commonly cited guideline is under about 30%, and lower is better still.' },
+          { p: 'When do issuers usually report your balance?', o: ['Once a month, often on your statement date', 'Every second', 'Once a decade', 'Only when you apply'], a: 0, why: 'Issuers usually report your balance once a month, often on your statement date.' },
+          { p: 'How can you show lower utilization even if you pay in full later?', o: ['Apply for more debt', 'Close the card', 'Skip the due date', 'Pay down your balance before the statement closes'], a: 3, why: 'You can pay down your balance before the statement closes.' },
+          { p: 'Why not close old cards?', o: ['It is illegal', 'It lowers total available credit and can raise utilization', 'It removes your limit', 'It deletes your history'], a: 1, why: 'Closing old cards lowers your total available credit and can raise your utilization.' },
+          { p: 'Why is maxing out a card and paying it at month end a mistake?', o: ['It lowers your limit', 'It raises your APR', 'The score may be calculated while the balance is high', 'It cancels your card'], a: 2, why: 'If the score is calculated while the balance is high, utilization looks bad.' }
         ]
       }
     ]
@@ -710,7 +857,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is the principal?', o: ['The interest you pay', 'The amount you originally borrowed', 'The monthly payment', 'Your credit limit'], a: 1, why: 'Principal is the original borrowed amount.' },
           { p: 'What makes compound interest different from simple interest?', o: ['It is charged on interest already added', 'It is always lower', 'It only applies to savings', 'It is illegal'], a: 0, why: 'Compounding charges interest on previous interest too.' },
-          { p: 'Why can a lower monthly payment cost more overall?', o: ['It ends the loan sooner', 'The loan lasts longer, so more interest builds up', 'Banks add a penalty', 'It lowers your credit score'], a: 1, why: 'A longer term means more time for interest to accumulate.' }
+          { p: 'Why can a lower monthly payment cost more overall?', o: ['It ends the loan sooner', 'The loan lasts longer, so more interest builds up', 'Banks add a penalty', 'It lowers your credit score'], a: 1, why: 'A longer term means more time for interest to accumulate.' },
+          { p: 'Interest is best described as:', o: ['A bank gift', 'A savings account fee', 'The price of using someone else\'s money', 'A kind of tax'], a: 2, why: 'Interest is the price of using someone else\'s money. You pay it when you borrow and earn it when you save or invest.' },
+          { p: 'The interest rate is usually shown as:', o: ['A credit score', 'A flat dollar amount', 'A yearly percentage', 'A daily fee'], a: 2, why: 'The interest rate is the yearly price, shown as a percentage.' },
+          { p: '$5,000 borrowed at 10% for one year costs how much interest?', o: ['$50', '$250', '$500', '$5,000'], a: 2, why: '10% of $5,000 is $500, so the total to repay is $5,500.' },
+          { p: 'What does compound interest charge interest on?', o: ['Only the principal', 'Nothing', 'Only the payments', 'The principal plus any interest already built up'], a: 3, why: 'Compound interest is charged on the principal plus interest that has already built up.' },
+          { p: 'Why can a card balance grow even if you stop spending?', o: ['The bank adds new charges', 'Credit cards compound', 'The APR resets daily', 'The limit rises'], a: 1, why: 'Credit cards compound, so interest is charged on interest.' },
+          { p: 'Compounding helps you when you:', o: ['Never', 'Always', 'Owe, and hurts you when you save', 'Save, and hurts you when you owe'], a: 3, why: 'The same math works in both directions.' },
+          { p: 'With several debts, which costs you the most each month?', o: ['The oldest one', 'The one with the highest rate', 'The one you picked first', 'The one with the lowest balance'], a: 1, why: 'When you have more than one debt, the one with the highest rate costs you the most each month.' }
         ]
       },
       {
@@ -741,7 +895,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which type of loan usually has more protections?', o: ['Private loans', 'Federal loans', 'Credit card advances', 'Payday loans'], a: 1, why: 'Federal loans come with repayment plans and other protections.' },
           { p: 'What does the FAFSA determine?', o: ['Your credit score', 'Your eligibility for federal aid', 'Your tax bracket', 'Your major'], a: 1, why: 'It is the form that decides federal aid eligibility.' },
-          { p: 'What is a sound borrowing habit?', o: ['Borrow the maximum offered', 'Borrow only what you need', 'Borrow extra to invest', 'Ignore the interest'], a: 1, why: 'Every dollar borrowed must be repaid with interest.' }
+          { p: 'What is a sound borrowing habit?', o: ['Borrow the maximum offered', 'Borrow only what you need', 'Borrow extra to invest', 'Ignore the interest'], a: 1, why: 'Every dollar borrowed must be repaid with interest.' },
+          { p: 'Which loans usually have fixed rates and repayment protections?', o: ['Private loans', 'Payday loans', 'Store credit', 'Federal loans'], a: 3, why: 'Federal loans usually have fixed rates and protections like repayment plans.' },
+          { p: 'Who issues private student loans?', o: ['The government', 'The IRS', 'Colleges only', 'Banks and lenders'], a: 3, why: 'Private loans come from banks and lenders and offer fewer protections.' },
+          { p: 'What is a benefit of filling out the FAFSA?', o: ['It adds interest', 'It can unlock grants and scholarships you never repay', 'It lowers your credit score', 'It guarantees a loan'], a: 1, why: 'The FAFSA determines eligibility for federal aid, including grants you never repay.' },
+          { p: 'Should you fill out the FAFSA if you think you will not qualify?', o: ['Only if you are rich', 'No', 'Only in December', 'Yes, always fill it out'], a: 3, why: 'Always fill it out, even if you think you will not qualify.' },
+          { p: 'Why borrow only what you need?', o: ['It lowers your score', 'Every dollar borrowed is repaid with interest', 'Banks refuse large amounts', 'It is illegal to borrow the max'], a: 1, why: 'Every dollar you borrow is a dollar you repay with interest.' },
+          { p: 'What does RAP base your payment on?', o: ['Your age', 'Your school', 'Your GPA', 'Your income'], a: 3, why: 'The Repayment Assistance Plan bases your payment on your income, generally about 1% to 10%.' },
+          { p: 'What is a good first step after graduating?', o: ['Know your servicer, balance and first due date', 'Wait for a letter', 'Close your bank', 'Ignore the loans'], a: 0, why: 'Ignoring your loans after graduation is a mistake. Know your servicer, balance and first due date.' }
         ]
       },
       {
@@ -771,7 +932,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'The avalanche method targets which debt first?', o: ['The smallest balance', 'The highest interest rate', 'The newest debt', 'The lowest rate'], a: 1, why: 'Highest rate first minimizes total interest.' },
           { p: 'The snowball method targets which debt first?', o: ['The smallest balance', 'The highest rate', 'The oldest debt', 'The largest balance'], a: 0, why: 'Smallest balance first creates quick wins.' },
-          { p: 'What should you do on debts you are not targeting?', o: ['Stop paying them', 'Pay at least the minimum', 'Pay double', 'Close the accounts'], a: 1, why: 'Minimums keep accounts in good standing.' }
+          { p: 'What should you do on debts you are not targeting?', o: ['Stop paying them', 'Pay at least the minimum', 'Pay double', 'Close the accounts'], a: 1, why: 'Minimums keep accounts in good standing.' },
+          { p: 'What do both strategies do first?', o: ['Stop paying all but one', 'Close every account', 'Borrow more', 'Pay the minimum on every debt'], a: 3, why: 'Both start by paying the minimum on every debt so nothing goes late.' },
+          { p: 'Which method is cheapest on paper?', o: ['Snowball', 'Avalanche', 'Skipping payments', 'Neither'], a: 1, why: 'The avalanche targets the highest rate, costing the least interest overall.' },
+          { p: 'Why choose the snowball?', o: ['It ignores balances', 'You clear accounts quickly and each win keeps you motivated', 'It removes interest', 'It costs the least interest'], a: 1, why: 'You may pay slightly more interest, but quick wins keep you motivated.' },
+          { p: 'In the example, which debt does the avalanche target first?', o: ['Loan C: $4,000 at 6%', 'Card A: $300 at 18%', 'Card B: $2,000 at 24%', 'None'], a: 2, why: 'Card B has the highest rate, so the avalanche starts there.' },
+          { p: 'In the example, which debt does the snowball target first?', o: ['Loan C: $4,000 at 6%', 'Card B: $2,000 at 24%', 'None', 'Card A: $300 at 18%'], a: 3, why: 'Card A has the smallest balance, so the snowball starts there.' },
+          { p: 'Which is the best method overall?', o: ['Always the snowball', 'The one you will actually finish', 'The one banks pick', 'Always the avalanche'], a: 1, why: 'A plan you follow beats a perfect plan you abandon.' },
+          { p: 'Why is skipping minimums on other debts a mistake?', o: ['It lowers your balance', 'It raises your limit', 'Late fees and credit damage can cancel your progress', 'It is required'], a: 2, why: 'Late fees and credit damage can cancel out your progress.' }
         ]
       },
       {
@@ -799,7 +967,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is a sound test before borrowing?', o: ['Will it be worth more than it costs, and can I afford it?', 'Does everyone else do it?', 'Is the lender friendly?', 'Is the ad convincing?'], a: 0, why: 'Value and affordability are the two key checks.' },
           { p: 'Which debt is usually the hardest to justify?', o: ['A manageable loan for useful education', 'A high-rate credit card balance for impulse buys', 'A reasonable home loan', 'A small loan for work equipment'], a: 1, why: 'High-rate borrowing for things that lose value rarely pays off.' },
-          { p: 'Can "good" debt still be a problem?', o: ['Never', 'Yes, if the payments are too large for your income', 'Only for businesses', 'Only with private lenders'], a: 1, why: 'Even valuable borrowing must fit your budget.' }
+          { p: 'Can "good" debt still be a problem?', o: ['Never', 'Yes, if the payments are too large for your income', 'Only for businesses', 'Only with private lenders'], a: 1, why: 'Even valuable borrowing must fit your budget.' },
+          { p: 'Debt is best seen as:', o: ['Always good', 'A moral failing', 'Always bad', 'A tool whose value depends on what it buys'], a: 3, why: 'Debt is a tool, and the question is whether the thing is likely to be worth more than it costs.' },
+          { p: 'Which borrowing can make sense?', o: ['Everyday spending', 'A reasonable education', 'A vacation on a card', 'Impulse buys'], a: 1, why: 'Borrowing can make sense for things that build or grow in value, like a reasonable education or an affordable home.' },
+          { p: 'Which borrowing usually costs more than it gives?', o: ['A loan for a tool that earns more', 'High-rate debt for things that are used up', 'A manageable loan for a home', 'A reasonable education'], a: 1, why: 'Borrowing at a high rate for things that lose value or are used up tends to cost more than it gives.' },
+          { p: 'What is the "value test"?', o: ['Will this be worth more than it costs?', 'Can I afford the payment?', 'Does my friend have one?', 'Is it on sale?'], a: 0, why: 'The value test asks whether it will be worth more than it costs.' },
+          { p: 'What is the "budget test"?', o: ['Will this be worth more than it costs?', 'Can I afford the payment comfortably?', 'Does it have a logo?', 'Is it popular?'], a: 1, why: 'The budget test asks whether you can afford the payment comfortably.' },
+          { p: 'The higher the interest rate:', o: ['The easier it is to profit', 'The less it matters', 'The harder the purchase has to work for you to come out ahead', 'The lower your payment'], a: 2, why: 'Interest rate is a good shortcut. The higher the rate, the harder the thing you bought needs to work.' },
+          { p: 'Why can "good" debt still be risky?', o: ['It cancels itself', 'It is always free', 'The loan can be too big for your income', 'It never has payments'], a: 2, why: 'A loan for something valuable can still be too big for your income.' }
         ]
       }
     ]
@@ -834,7 +1009,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is net pay?', o: ['Earnings before deductions', 'Take-home pay after deductions', 'Your yearly salary', 'Your tax refund'], a: 1, why: 'Net pay is what actually reaches your account.' },
           { p: 'What does FICA fund?', o: ['Roads', 'Social Security and Medicare', 'Student loans', 'Credit scores'], a: 1, why: 'FICA taxes support Social Security and Medicare.' },
-          { p: 'What should you budget from?', o: ['Gross pay', 'Net pay', 'Your highest paycheck', 'Your tax refund'], a: 1, why: 'Net pay is the money you can actually spend.' }
+          { p: 'What should you budget from?', o: ['Gross pay', 'Net pay', 'Your highest paycheck', 'Your tax refund'], a: 1, why: 'Net pay is the money you can actually spend.' },
+          { p: 'What is gross pay?', o: ['Only your bonus', 'What lands in your bank account', 'What you earn before anything is taken out', 'Your yearly tax bill'], a: 2, why: 'Gross pay is what you earn before anything is taken out.' },
+          { p: 'The gap between gross pay and net pay is made up of:', o: ['Refunds', 'Interest', 'Deductions', 'Bonuses'], a: 2, why: 'The gap between gross and net pay is deductions.' },
+          { p: 'A $1,000 gross paycheck has $90 federal tax, $77 FICA and $30 state tax. What is net pay?', o: ['$803', '$697', '$893', '$900'], a: 0, why: '$1,000 minus $90, $77 and $30 is $803.' },
+          { p: 'Which of these may come out of your paycheck?', o: ['Health insurance premiums you chose', 'Your phone plan', 'Your rent automatically', 'Your grocery bill'], a: 0, why: 'Benefits you chose, like health insurance or retirement contributions, can come out.' },
+          { p: 'Why are taxes withheld from each paycheck?', o: ['To pay your bills', 'To lower your wages', 'As an advance on what you will owe for the year', 'As a bonus'], a: 2, why: 'Taxes are withheld as an advance on what you will owe for the year, and you settle up at filing time.' },
+          { p: 'Which pay should you plan your budget around?', o: ['Gross pay', 'Your highest paycheck', 'Net pay', 'Next year\'s pay'], a: 2, why: 'Always plan with your net pay, since that is what you can actually spend.' },
+          { p: 'What is a good way to learn to read a pay stub?', o: ['Match each line to a category: pay, taxes, benefits', 'Only look at the date', 'Throw it away', 'Ignore it'], a: 0, why: 'Matching each line to a category explains where the difference went.' }
         ]
       },
       {
@@ -867,7 +1049,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Which form tells your employer how much tax to withhold?', o: ['W-2', 'W-4', '1040', 'FAFSA'], a: 1, why: 'The W-4 sets your withholding.' },
           { p: 'What does a W-2 report?', o: ['Your credit score', 'Your yearly earnings and withholding', 'Your loans', 'Your savings'], a: 1, why: 'Employers send it after year end.' },
-          { p: 'A large refund usually means…', o: ['The government gave you a gift', 'Too much tax was withheld during the year', 'You owe more', 'Your return was rejected'], a: 1, why: 'A refund is your own money coming back.' }
+          { p: 'A large refund usually means…', o: ['The government gave you a gift', 'Too much tax was withheld during the year', 'You owe more', 'Your return was rejected'], a: 1, why: 'A refund is your own money coming back.' },
+          { p: 'When do you fill out a W-4?', o: ['When you file taxes', 'When you leave a job', 'In December', 'When you start a job'], a: 3, why: 'When you start a job, you fill out a W-4.' },
+          { p: 'What can happen if the W-4 is filled out incorrectly?', o: ['You pay no tax ever', 'Nothing', 'You could owe money or get a big refund', 'Your job is canceled'], a: 2, why: 'An incorrect W-4 could leave you owing money or getting a big refund.' },
+          { p: 'By when does your employer send your W-2?', o: ['It never comes', 'By the end of June', 'By Christmas', 'By the end of January'], a: 3, why: 'By the end of January, your employer sends you a W-2.' },
+          { p: 'What does a W-2 report?', o: ['Your bank balance', 'Your credit score', 'What you earned and what was withheld the previous year', 'Your future pay'], a: 2, why: 'The W-2 reports earnings and withholding for the previous year.' },
+          { p: 'Withheld $3,000, owe $2,600. What happens?', o: ['You owe $5,600', 'You get a $400 refund', 'Nothing', 'You owe $400'], a: 1, why: 'Too much was withheld, so you get the $400 difference back.' },
+          { p: 'A big refund usually means:', o: ['You owe more', 'You lent the government your money without interest', 'You paid too little', 'You earned a bonus'], a: 1, why: 'A big refund is not a bonus. It means you lent the government your own money all year without interest.' },
+          { p: 'Where can many people file for free?', o: ['A friend\'s account', 'IRS Free File or free community help programs', 'A random link in a message', 'Any site that asks for a fee up front'], a: 1, why: 'Many people file for free with IRS Free File or free community help programs. Only use trusted, official sources.' }
         ]
       },
       {
@@ -897,7 +1086,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'In a marginal system, the higher rate applies to…', o: ['All of your income', 'Only the income inside the higher bracket', 'Only your savings', 'Only your first dollar'], a: 1, why: 'Each layer of income has its own rate.' },
           { p: 'Your effective rate is…', o: ['Always higher than your marginal rate', 'Total tax divided by total income', 'The same as your state rate', 'Set by your employer'], a: 1, why: 'It shows what share of your income went to tax overall.' },
-          { p: 'Should you turn down a raise to avoid a higher bracket?', o: ['Yes', 'No, you still keep most of the extra money', 'Only in December', 'Only if married'], a: 1, why: 'Higher brackets only tax the additional dollars.' }
+          { p: 'Should you turn down a raise to avoid a higher bracket?', o: ['Yes', 'No, you still keep most of the extra money', 'Only in December', 'Only if married'], a: 1, why: 'Higher brackets only tax the additional dollars.' },
+          { p: 'Is the U.S. income tax system progressive?', o: ['Only for retirees', 'No, one flat rate for everyone', 'Yes, with marginal rates in layers', 'Only for companies'], a: 2, why: 'The U.S. uses a progressive system with marginal rates, where income is split into layers.' },
+          { p: 'In the example, how much tax is due on the first $10,000 at 10%?', o: ['$1,000', '$600', '$10,000', '$100'], a: 0, why: '10% of $10,000 is $1,000.' },
+          { p: 'What is the effective rate in the example ($6,800 on $50,000)?', o: ['6.8%', '13.6%', '22%', '10%'], a: 1, why: '$6,800 divided by $50,000 is 13.6%.' },
+          { p: 'The marginal rate is the rate on:', o: ['Your last dollar', 'Your refund', 'Your savings', 'Your first dollar'], a: 0, why: 'Your marginal rate is the rate on your last dollar.' },
+          { p: 'Why is the effective rate always lower than the marginal rate?', o: ['It is a guess', 'It counts refunds', 'Lower layers are taxed at lower rates', 'It ignores taxes'], a: 2, why: 'Your income is split into layers, and the lower layers are taxed at lower rates, which pulls the average down.' },
+          { p: 'A raise pushes you into a higher bracket. What happens to your take-home pay?', o: ['It doubles', 'It stays the same', 'It drops', 'It still goes up, because only the extra dollars are taxed higher'], a: 3, why: 'A raise can never reduce take-home pay because of brackets.' },
+          { p: 'How often are bracket thresholds adjusted?', o: ['Only when you ask', 'Every 50 years', 'Never', 'Every year for inflation'], a: 3, why: 'The thresholds are adjusted every year for inflation, so check the IRS website for current numbers.' }
         ]
       },
       {
@@ -928,7 +1124,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What does a deduction reduce?', o: ['Your taxable income', 'Your tax directly', 'Your gross pay', 'Your credit score'], a: 0, why: 'Deductions lower the income that gets taxed.' },
           { p: 'A $500 tax credit reduces your tax bill by…', o: ['$50', '$125', '$500', '$1,000'], a: 2, why: 'Credits subtract directly from the tax you owe.' },
-          { p: 'What is the 2026 standard deduction for a single filer?', o: ['$6,000', '$12,000', '$16,100', '$32,200'], a: 2, why: '$16,100 is the 2026 figure for single filers.' }
+          { p: 'What is the 2026 standard deduction for a single filer?', o: ['$6,000', '$12,000', '$16,100', '$32,200'], a: 2, why: '$16,100 is the 2026 figure for single filers.' },
+          { p: 'What does a deduction lower?', o: ['The tax bill dollar for dollar', 'Your paycheck', 'The income you are taxed on', 'Your credit score'], a: 2, why: 'A deduction reduces the income you are taxed on.' },
+          { p: 'What does a tax credit lower?', o: ['The tax you owe, dollar for dollar', 'Only your refund', 'Nothing', 'Only your income'], a: 0, why: 'A tax credit reduces the tax you owe dollar for dollar.' },
+          { p: 'In the example, $40,000 income minus the $16,100 standard deduction leaves:', o: ['$56,100', '$40,000', '$23,900', '$16,100'], a: 2, why: '$40,000 minus $16,100 is $23,900 of taxable income.' },
+          { p: '2026 standard deduction for married couples filing jointly:', o: ['$24,500', '$32,200', '$16,100', '$7,500'], a: 1, why: 'For 2026, the standard deduction is $32,200 for married couples filing jointly.' },
+          { p: 'Why is a $500 credit worth more than a $500 deduction?', o: ['Deductions are bigger', 'They are the same', 'Credits are taxed', 'The credit saves $500 while the deduction saves only a share'], a: 3, why: 'A deduction saves about $50 to $120 depending on your bracket, while a credit saves exactly $500.' },
+          { p: 'Which credit helps with college costs?', o: ['FICA', 'The standard deduction', 'American Opportunity Credit', 'A W-4'], a: 2, why: 'Education credits such as the American Opportunity Credit can help with college costs.' },
+          { p: 'What is the mistake in paying a preparer to find credits?', o: ['You may be able to claim them yourself for free', 'Credits are always denied', 'Preparers are illegal', 'You owe more'], a: 0, why: 'Start with official free filing options instead of paying for credits you could claim yourself.' }
         ]
       }
     ]
@@ -965,7 +1168,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What does inflation do to cash over time?', o: ['Increases what it buys', 'Reduces what it buys', 'Nothing', 'Doubles it'], a: 1, why: 'Rising prices reduce purchasing power.' },
           { p: 'Investing is best suited for money you…', o: ['Need next month', 'Will not need for many years', 'Owe to someone', 'Want to spend this week'], a: 1, why: 'Time helps smooth out ups and downs.' },
-          { p: 'What is a common order of priorities?', o: ['Invest, then build an emergency fund', 'Emergency fund, high-interest debt, then investing', 'Only invest', 'Only save'], a: 1, why: 'A cushion prevents forced selling.' }
+          { p: 'What is a common order of priorities?', o: ['Invest, then build an emergency fund', 'Emergency fund, high-interest debt, then investing', 'Only invest', 'Only save'], a: 1, why: 'A cushion prevents forced selling.' },
+          { p: 'What is inflation?', o: ['A tax on savings', 'A drop in prices', 'The slow rise in prices over time', 'A bank fee'], a: 2, why: 'Inflation is the slow rise in prices over time.' },
+          { p: 'If your money earns less than inflation, what happens?', o: ['Nothing changes', 'It doubles', 'It buys more each year', 'It buys less each year'], a: 3, why: 'It buys less each year, even though the number in your account looks steady.' },
+          { p: 'In the example, $1,000 under 3% inflation buys about how much after 10 years?', o: ['$744 worth', '$1,000 worth', '$500 worth', '$1,300 worth'], a: 0, why: 'In 10 years it buys about $744 worth, losing about $256 to inflation.' },
+          { p: 'When you invest, you:', o: ['Lend money to a friend only', 'Own part of something that can grow', 'Open a checking account', 'Pay a tax'], a: 1, why: 'When you invest, you own part of something that can grow, like a company.' },
+          { p: 'Which statement about investing is accurate?', o: ['It never loses', 'It is guaranteed', 'It always grows every year', 'It does not grow in a straight line and has no guarantee'], a: 3, why: 'Diversified investments have historically grown faster than inflation, though not in a straight line and never with a guarantee.' },
+          { p: 'Money you will need soon belongs in:', o: ['Stocks', 'Crypto', 'A single company', 'Savings'], a: 3, why: 'Investing is for money you will not need for years. Money you need soon belongs in savings.' },
+          { p: 'Why put an emergency fund first?', o: ['It earns more than stocks', 'Investments are illegal', 'Banks require it', 'A surprise will not force you to sell investments at a bad time'], a: 3, why: 'This way, a surprise does not force you to sell investments at a bad time.' }
         ]
       },
       {
@@ -996,7 +1206,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What do you own when you buy a stock?', o: ['A loan to a company', 'A piece of a company', 'A savings account', 'A tax credit'], a: 1, why: 'Stocks represent ownership.' },
           { p: 'What is a bond?', o: ['A loan you make that pays interest', 'A share of ownership', 'A bank fee', 'A type of tax'], a: 0, why: 'Bondholders are lenders.' },
-          { p: 'Why do many beginners prefer funds?', o: ['They guarantee profit', 'They spread money across many holdings', 'They are free of risk', 'They avoid taxes'], a: 1, why: 'Spreading reduces the damage from any single failure.' }
+          { p: 'Why do many beginners prefer funds?', o: ['They guarantee profit', 'They spread money across many holdings', 'They are free of risk', 'They avoid taxes'], a: 1, why: 'Spreading reduces the damage from any single failure.' },
+          { p: 'A stock is:', o: ['A tax', 'A loan to a company', 'A small piece of ownership in a company', 'A bank account'], a: 2, why: 'A stock is a small piece of ownership in a company.' },
+          { p: 'Compared with bonds, stocks generally have:', o: ['Lower returns and no swings', 'No risk', 'Guaranteed returns', 'Higher potential returns and bigger swings'], a: 3, why: 'Stocks have higher potential returns and higher swings.' },
+          { p: 'A bond is:', o: ['A fee', 'A savings account', 'A piece of a company', 'A loan you make to a company or government'], a: 3, why: 'A bond is a loan you make to a company or government.' },
+          { p: 'What do you receive from a bond?', o: ['A free product', 'Interest and your money back at the end of the term', 'Nothing', 'A share of profits only'], a: 1, why: 'You receive interest and get your money back at the end of the term.' },
+          { p: 'What is a fund?', o: ['A pool of many investors\' money buying many holdings', 'A checking account', 'A single loan', 'A single stock'], a: 0, why: 'A fund pools money from many investors to buy many stocks, bonds or both.' },
+          { p: 'Why can one company failing matter less in a fund?', o: ['The fund is guaranteed', 'You own a slice of everything inside', 'The fund has no companies', 'The bank pays you back'], a: 1, why: 'You own a small slice of everything inside it.' },
+          { p: 'Why is liking a brand not a reason to put everything in it?', o: ['Brands are illegal', 'Liking a brand is not the same as it being a good investment', 'Brands never grow', 'Brands have no stock'], a: 1, why: 'Putting everything into one company because you like its products is a mistake.' }
         ]
       },
       {
@@ -1027,7 +1244,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is diversification?', o: ['Buying one great stock', 'Spreading money across many investments', 'Avoiding all risk', 'Selling in a panic'], a: 1, why: 'It reduces the harm from any single failure.' },
           { p: 'What does an index fund try to do?', o: ['Beat every investor', 'Match a market index', 'Guarantee a profit', 'Avoid all fees'], a: 1, why: 'It tracks an index like the S&P 500.' },
-          { p: 'Why do fees matter?', o: ['They do not matter', 'They reduce your returns every year', 'They raise your returns', 'They only apply to bonds'], a: 1, why: 'Small percentages compound into large costs over time.' }
+          { p: 'Why do fees matter?', o: ['They do not matter', 'They reduce your returns every year', 'They raise your returns', 'They only apply to bonds'], a: 1, why: 'Small percentages compound into large costs over time.' },
+          { p: 'What does diversification mean?', o: ['Avoiding all risk', 'Buying one stock', 'Spreading money across many investments', 'Holding only cash'], a: 2, why: 'Diversification means spreading your money so that no single investment can sink you.' },
+          { p: 'What is the S&P 500?', o: ['A type of bond only', 'A single bank', 'An index tracking about 500 large U.S. companies', 'A tax form'], a: 2, why: 'The S&P 500 tracks about 500 large U.S. companies.' },
+          { p: 'What does an expense ratio show?', o: ['Your profit', 'A yearly fee shown as a percentage', 'Your account balance', 'A tax'], a: 1, why: 'Every fund charges an expense ratio, a yearly fee shown as a percentage.' },
+          { p: 'On $10,000, a 1.00% expense ratio costs how much per year?', o: ['$5', '$50', '$100', '$1,000'], a: 2, why: '1.00% of $10,000 is $100, compared with $5 at 0.05%.' },
+          { p: 'What is the difference in fees between 0.05% and 1.00% on $10,000?', o: ['$100', '$5', '$1,000', '$95'], a: 3, why: '$100 minus $5 is $95 each year.' },
+          { p: 'Why are low costs a "sure advantage"?', o: ['You cannot control the market but you can control what you pay', 'Costs never matter', 'Markets always rise', 'Fees are always zero'], a: 0, why: 'You cannot control what the market does, but you can control what you pay.' },
+          { p: 'Two funds hold the same companies. Are you diversified?', o: ['Only if both are index funds', 'No, owning the same companies twice is not diversification', 'Yes, always', 'Yes, twice as much'], a: 1, why: 'Two funds that hold the same companies are not diversified.' }
         ]
       },
       {
@@ -1056,7 +1280,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What makes compound growth powerful?', o: ['Returns earn their own returns', 'It avoids all risk', 'It is free of tax', 'It is guaranteed'], a: 0, why: 'Growth builds on previous growth.' },
           { p: 'Using the Rule of 72, how long to double at 8%?', o: ['About 5 years', 'About 9 years', 'About 14 years', 'About 20 years'], a: 1, why: '72 divided by 8 is 9.' },
-          { p: 'Why does starting early matter?', o: ['Banks reward it', 'More years for compounding to work', 'It lowers fees', 'It avoids inflation'], a: 1, why: 'Most growth arrives in the later years.' }
+          { p: 'Why does starting early matter?', o: ['Banks reward it', 'More years for compounding to work', 'It lowers fees', 'It avoids inflation'], a: 1, why: 'Most growth arrives in the later years.' },
+          { p: '$1,000 earns 7% in a year. How much do you have?', o: ['$1,007', '$1,070', '$1,700', '$7,000'], a: 1, why: '$1,000 plus 7% is $1,070.' },
+          { p: 'Next year you earn 7% on:', o: ['Only $70', '$1,070, not just on $1,000', 'Only $1,000', 'Nothing'], a: 1, why: 'That is compounding: you earn returns on your earlier returns.' },
+          { p: 'In the example, $1,000 at 7% grows to about how much after 20 years?', o: ['$3,870', '$2,400', '$7,612', '$1,967'], a: 0, why: 'After 20 years it is about $3,870.' },
+          { p: 'When does most of the growth come?', o: ['In the first year', 'It does not', 'In the later years', 'Evenly each year'], a: 2, why: 'Most of the growth comes in the later years.' },
+          { p: 'Using the Rule of 72, how long to double at 6%?', o: ['About 72 years', 'About 6 years', 'About 12 years', 'About 20 years'], a: 2, why: '72 divided by 6 is 12 years.' },
+          { p: 'Using the Rule of 72, how long to double at 9%?', o: ['About 8 years', 'About 9 years', 'About 6 years', 'About 12 years'], a: 0, why: '72 divided by 9 is 8 years.' },
+          { p: 'The 7% in the example is:', o: ['A tax rate', 'A bank rate', 'An illustration, not a promise', 'A guarantee'], a: 2, why: 'Real returns vary from year to year, and 7% is only an illustration.' }
         ]
       },
       {
@@ -1087,7 +1318,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Money needed in two years should usually be…', o: ['All in stocks', 'In safer holdings like savings', 'In a single company', 'In crypto'], a: 1, why: 'Short horizons leave no time to recover from a drop.' },
           { p: 'What is time horizon?', o: ['How long until you need the money', 'The stock market\'s opening hours', 'Your age', 'The fund\'s fee'], a: 0, why: 'It guides how much risk to take.' },
-          { p: 'Why can selling in a panic hurt?', o: ['It locks in a loss', 'It raises taxes only', 'It closes your account', 'It guarantees a gain'], a: 0, why: 'A drop only becomes a permanent loss when you sell.' }
+          { p: 'Why can selling in a panic hurt?', o: ['It locks in a loss', 'It raises taxes only', 'It closes your account', 'It guarantees a gain'], a: 0, why: 'A drop only becomes a permanent loss when you sell.' },
+          { p: 'Investing involves risk. What is the goal?', o: ['Take the right amount for your situation', 'Take as much as possible', 'Ignore it', 'Avoid all risk'], a: 0, why: 'The goal is not to avoid risk but to take the right amount for your situation.' },
+          { p: 'What does volatility mean for markets?', o: ['They never move', 'They are fixed', 'They only rise', 'They rise and fall'], a: 3, why: 'Markets rise and fall, and stocks can drop sharply in a single year.' },
+          { p: 'A longer time horizon lets you:', o: ['Hold only cash', 'Avoid investing', 'Hold more stocks, since you have time to recover', 'Pay less tax'], a: 2, why: 'The longer your horizon, the more time you have to recover from a drop.' },
+          { p: 'Money needed in 5 to 10 years fits best in:', o: ['Crypto only', 'Only one stock', 'Only a savings account', 'A mix of stocks and bonds'], a: 3, why: 'In the lesson\'s example, 5 to 10 years suits a mix of stocks and bonds.' },
+          { p: 'What is risk tolerance?', o: ['Your tax bracket', 'How much you earn', 'How you handle seeing your balance fall', 'Your credit score'], a: 2, why: 'Risk tolerance is how you handle seeing your balance fall.' },
+          { p: 'Why is a plan that makes you panic-sell worse than a calmer plan?', o: ['Panic selling is free', 'Calm plans earn guaranteed returns', 'Selling after a drop turns a temporary loss into a permanent one', 'It lowers fees'], a: 2, why: 'Selling after a drop turns a temporary loss into a permanent one.' },
+          { p: 'Why is checking your balance daily a mistake?', o: ['It costs a fee', 'It is illegal', 'It lowers your balance', 'It tends to cause stress and impulsive decisions'], a: 3, why: 'Frequent checking tends to cause stress and impulsive decisions.' }
         ]
       }
     ]
@@ -1124,7 +1362,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is an employer match?', o: ['A tax bill', 'Extra money your employer adds when you contribute', 'A loan', 'A fee'], a: 1, why: 'It is a form of added pay for saving.' },
           { p: 'What is the 2026 employee 401(k) limit?', o: ['$7,500', '$16,100', '$24,500', '$50,000'], a: 2, why: '$24,500 is the 2026 employee limit.' },
-          { p: 'What does vesting mean?', o: ['Withdrawing early', 'Time needed before employer contributions are fully yours', 'A tax credit', 'A type of fund'], a: 1, why: 'Vesting schedules reward staying with the employer.' }
+          { p: 'What does vesting mean?', o: ['Withdrawing early', 'Time needed before employer contributions are fully yours', 'A tax credit', 'A type of fund'], a: 1, why: 'Vesting schedules reward staying with the employer.' },
+          { p: 'What is a 401(k)?', o: ['A checking account', 'A retirement account offered through an employer', 'A tax form', 'A credit card'], a: 1, why: 'A 401(k) is a retirement account offered through an employer.' },
+          { p: 'With a traditional 401(k), when do you pay income tax on the money?', o: ['Only when you contribute', 'When you withdraw in retirement', 'Never', 'Every month'], a: 1, why: 'Contributions come out before income tax now, and you pay tax when you withdraw in retirement.' },
+          { p: 'In the example (100% match up to 4% on $40,000), how much does the employer add?', o: ['$800', '$1,600', '$3,200', '$4,000'], a: 1, why: '4% of $40,000 is $1,600, and the employer matches it with another $1,600.' },
+          { p: 'Why is the match so valuable?', o: ['It is extra compensation for saving', 'It lowers your salary', 'It is a loan', 'It is a fee'], a: 0, why: 'A match is extra compensation for saving, so skipping it leaves part of your pay on the table.' },
+          { p: 'What does it mean that a match may vest over time?', o: ['It is taxed twice', 'You must repay it', 'It disappears each year', 'You may need to stay a certain period to keep it'], a: 3, why: 'Matches often vest over time, meaning you may need to stay a certain period to keep them.' },
+          { p: 'What usually happens if you withdraw before age 59 and a half?', o: ['Nothing', 'A match', 'Taxes and a penalty, with a few exceptions', 'A bonus'], a: 2, why: 'Withdrawing before age 59 and a half usually triggers taxes and a penalty, with a few exceptions.' },
+          { p: 'Why is skipping the 401(k) because retirement feels far away a mistake?', o: ['Employers cancel the match', 'Your early years have the most time to grow', 'Retirement never arrives', 'It is illegal'], a: 1, why: 'Your early years have the most time to grow.' }
         ]
       },
       {
@@ -1155,7 +1400,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'How is a Roth IRA taxed?', o: ['Taxed on withdrawal', 'Contributions are after-tax, and qualified withdrawals are tax-free', 'Never taxed on anything', 'Taxed twice'], a: 1, why: 'You pay tax now and avoid it later.' },
           { p: 'When may a Roth be especially attractive?', o: ['When you expect your income to rise', 'When you have no income', 'When you are retired', 'Never'], a: 0, why: 'Paying tax at a lower rate now can beat paying a higher rate later.' },
-          { p: 'What is the 2026 IRA contribution limit?', o: ['$2,000', '$5,000', '$7,500', '$24,500'], a: 2, why: '$7,500 is the 2026 limit.' }
+          { p: 'What is the 2026 IRA contribution limit?', o: ['$2,000', '$5,000', '$7,500', '$24,500'], a: 2, why: '$7,500 is the 2026 limit.' },
+          { p: 'What is an IRA?', o: ['An employer plan only', 'A credit card', 'A bank loan', 'An individual retirement account you open yourself'], a: 3, why: 'An IRA is an individual retirement account that you open yourself, with no employer needed.' },
+          { p: 'How is a traditional IRA taxed?', o: ['Never taxed', 'Taxed now, tax-free later', 'Taxed every month', 'Tax break now, taxed when you withdraw'], a: 3, why: 'Contributions may be deductible now, and you pay income tax when you withdraw.' },
+          { p: 'How is a Roth IRA taxed?', o: ['Taxed on every trade', 'Never taxed', 'Taxed now, qualified withdrawals tax-free', 'Tax break now, taxed later'], a: 2, why: 'You contribute money you have already paid tax on, and qualified withdrawals are tax-free.' },
+          { p: 'Why might a Roth fit someone who expects to earn more later?', o: ['It has no rules', 'It removes risk', 'It guarantees returns', 'They pay tax at today\'s lower rate'], a: 3, why: 'Paying tax at today\'s lower rate through a Roth often makes sense if you expect to earn more.' },
+          { p: 'What is the 2026 IRA contribution limit?', o: ['$24,500', '$50,000', '$7,500', '$2,500'], a: 2, why: 'For 2026, you can contribute up to $7,500 to an IRA, counting all your IRAs together.' },
+          { p: 'What do you need to contribute to an IRA?', o: ['Earned income at least equal to what you contribute', 'A big balance', 'A partner', 'A college degree'], a: 0, why: 'You also need earned income at least equal to what you contribute.' },
+          { p: 'What is the mistake in opening an IRA and doing nothing else?', o: ['IRAs expire', 'IRAs are free money', 'The account is just a container, so you must choose investments', 'IRAs lose all value'], a: 2, why: 'The account is only a container. You must choose investments inside it.' }
         ]
       },
       {
@@ -1184,7 +1436,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'To estimate a target using the 4% rule, you multiply yearly spending by…', o: ['10', '15', '25', '50'], a: 2, why: 'Dividing by 4% is the same as multiplying by 25.' },
           { p: 'Is the 4% rule guaranteed to work?', o: ['Yes, always', 'No, it is a rule of thumb', 'Only in the U.S.', 'Only for bonds'], a: 1, why: 'It is a guide based on history.' },
-          { p: 'What is a healthy response to a large target?', o: ['Do nothing', 'Start small and raise contributions over time', 'Take on debt', 'Wait for a raise'], a: 1, why: 'Steady contributions and compounding do much of the work.' }
+          { p: 'What is a healthy response to a large target?', o: ['Do nothing', 'Start small and raise contributions over time', 'Take on debt', 'Wait for a raise'], a: 1, why: 'Steady contributions and compounding do much of the work.' },
+          { p: 'About what share of your current spending might you need in retirement?', o: ['Roughly 70% to 80%', '10%', '0%', '200%'], a: 0, why: 'A common guess is roughly 70% to 80% of what you spend now, though it varies widely.' },
+          { p: 'What does the 4% rule suggest?', o: ['Save 4% of your pay forever', 'Pay 4% tax', 'Withdraw about 4% in the first year, then adjust for inflation', 'Earn 4% interest'], a: 2, why: 'You can withdraw about 4% of your savings in the first year, then adjust for inflation.' },
+          { p: 'The 4% rule is meant to last about:', o: ['30 years', '100 years', '5 years', '1 year'], a: 0, why: 'The money should last about 30 years.' },
+          { p: 'Yearly spending of $60,000 times 25 is:', o: ['$600,000', '$1,200,000', '$1,500,000', '$2,400,000'], a: 2, why: '$60,000 times 25 is $1,500,000.' },
+          { p: 'How should you treat Social Security?', o: ['As your whole plan', 'As a bonus on top of your own saving', 'As a loan', 'As taxes only'], a: 1, why: 'Social Security will replace some income, but it is not a complete plan.' },
+          { p: 'The 4% rule is:', o: ['A guide, not a guarantee', 'A tax', 'A law', 'A bank rate'], a: 0, why: 'The 4% rule is a guide, not a guarantee.' },
+          { p: 'Why is a big target not a reason to do nothing?', o: ['Targets do not matter', 'It is impossible', 'Contributions, match and compounding do part of the work', 'You cannot save'], a: 2, why: 'The number looks huge, but it is spread over decades and several things do part of the work.' }
         ]
       },
       {
@@ -1212,7 +1471,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Why does the person who starts at 20 end up with much more?', o: ['They earn more', 'Their money has ten extra years to compound', 'They pay no tax', 'They avoid fees'], a: 1, why: 'Extra time lets growth build on itself.' },
           { p: 'What is a good response to starting late?', o: ['Give up', 'Start now and contribute what you can', 'Wait a few years', 'Take on debt'], a: 1, why: 'Every year of delay costs more.' },
-          { p: 'Are the example figures guaranteed?', o: ['Yes', 'No, returns vary', 'Only for Roth accounts', 'Only for 401(k)s'], a: 1, why: 'The figures are illustrations.' }
+          { p: 'Are the example figures guaranteed?', o: ['Yes', 'No, returns vary', 'Only for Roth accounts', 'Only for 401(k)s'], a: 1, why: 'The figures are illustrations.' },
+          { p: 'What is the only difference between the two savers?', o: ['One has a degree', 'One saves more each month', 'One starts ten years earlier', 'One earns more'], a: 2, why: 'They save the same amount each month, and the only difference is ten years.' },
+          { p: 'About how much does the person who starts at 20 have by 65 in the example?', o: ['$400,000', '$760,000', '$24,000', '$360,000'], a: 1, why: 'Starting at 20 for 45 years grows to about $760,000 in the illustration.' },
+          { p: 'About how much does the person who starts at 30 have by 65?', o: ['$24,000', '$760,000', '$400,000', '$360,000'], a: 3, why: 'Starting at 30 for 35 years grows to about $360,000.' },
+          { p: 'What is the cost of waiting ten years in the example?', o: ['About $0', 'About $400,000', 'About $10,000', 'About $24,000'], a: 1, why: 'The difference between the two is about $400,000.' },
+          { p: 'Why did the person who started at 20 end with more than double?', o: ['They paid fewer taxes', 'They saved twice as much each month', 'They had a higher salary', 'The extra decade of compounding did the work'], a: 3, why: 'They deposited only $24,000 more, but the extra decade of compounding did the work.' },
+          { p: 'What can you do if you start later?', o: ['Contribute more, work longer, or both', 'Give up', 'Skip saving', 'Borrow'], a: 0, why: 'If you start later, you can contribute more, work longer, or both.' },
+          { p: 'Which statement is true?', o: ['A small amount started early can outgrow a large amount started late', 'Only large amounts matter', 'Starting early costs more', 'Time does not matter'], a: 0, why: 'A small amount started early can outgrow a large amount started late.' }
         ]
       }
     ]
@@ -1249,7 +1515,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What is a deductible?', o: ['Your monthly payment', 'What you pay before insurance starts sharing costs', 'A flat visit fee', 'A tax credit'], a: 1, why: 'You cover costs up to the deductible first.' },
           { p: 'What is a premium?', o: ['The monthly price of the plan', 'A visit fee', 'The yearly cap', 'A discount'], a: 0, why: 'You pay premiums whether or not you use care.' },
-          { p: 'Why stay in network?', o: ['It costs less', 'It is required by law', 'It is faster', 'It avoids taxes'], a: 0, why: 'In-network providers charge lower negotiated rates.' }
+          { p: 'Why stay in network?', o: ['It costs less', 'It is required by law', 'It is faster', 'It avoids taxes'], a: 0, why: 'In-network providers charge lower negotiated rates.' },
+          { p: 'A copay is:', o: ['A flat fee for a visit or prescription', 'A percentage after the deductible', 'The monthly plan price', 'The yearly maximum'], a: 0, why: 'A copay is a flat fee for a visit or prescription.' },
+          { p: 'Coinsurance is:', o: ['The percentage you pay after the deductible', 'A tax', 'A flat visit fee', 'The monthly price'], a: 0, why: 'Coinsurance is the percentage you pay after the deductible.' },
+          { p: 'The out-of-pocket maximum is:', o: ['Your first bill', 'A prescription fee', 'Your monthly price', 'The most you pay in a year for covered care'], a: 3, why: 'It is the most you pay in a year for covered care.' },
+          { p: 'In the example ($3,000 bill, $1,000 deductible, 20% coinsurance), you pay in total:', o: ['$1,400', '$600', '$3,000', '$1,000'], a: 0, why: 'You pay the first $1,000, then 20% of the remaining $2,000, which is $400, for $1,400.' },
+          { p: 'A low premium often comes with:', o: ['A high deductible', 'No network', 'A free plan', 'No deductible'], a: 0, why: 'The cheapest plan each month is not always the cheapest if you need care.' },
+          { p: 'Why does staying in network matter?', o: ['It cancels the deductible', 'In-network providers charge lower rates', 'It is required by law', 'It removes the premium'], a: 1, why: 'Staying in network costs you less, while out-of-network care can cost far more or not be covered.' },
+          { p: 'Until what age can you generally stay on a parent\'s plan?', o: ['21', '18', '26', '30'], a: 2, why: 'You can generally stay on a parent\'s plan until age 26.' }
         ]
       },
       {
@@ -1278,7 +1551,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'What does renters insurance mainly cover?', o: ['The building', 'Your belongings and liability', 'Your rent', 'Your car'], a: 1, why: 'The landlord insures the building, not your things.' },
           { p: 'Which auto coverage pays for damage you cause to others?', o: ['Collision', 'Comprehensive', 'Liability', 'Roadside'], a: 2, why: 'Liability covers harm to others.' },
-          { p: 'A good way to save on auto insurance is to…', o: ['Skip coverage', 'Compare quotes from several insurers', 'Buy the first offer', 'Lie on the form'], a: 1, why: 'Prices vary widely between companies.' }
+          { p: 'A good way to save on auto insurance is to…', o: ['Skip coverage', 'Compare quotes from several insurers', 'Buy the first offer', 'Lie on the form'], a: 1, why: 'Prices vary widely between companies.' },
+          { p: 'What does your landlord\'s insurance cover?', o: ['Your health', 'Your belongings', 'The building, not your things', 'Your car'], a: 2, why: 'Your landlord\'s insurance covers the building, not your things.' },
+          { p: 'What does renters liability coverage help with?', o: ['Your rent', 'If someone is hurt in your home', 'Your car repair', 'Your credit score'], a: 1, why: 'Renters insurance includes liability coverage if someone is hurt in your home.' },
+          { p: 'Liability coverage pays for:', o: ['Your doctor visits', 'Theft of your car', 'Your own car damage', 'Damage or injury you cause to others'], a: 3, why: 'Liability pays for damage or injury you cause to others.' },
+          { p: 'Your car is damaged by a fallen tree. Which coverage helps?', o: ['Renters', 'Collision', 'Comprehensive', 'Liability'], a: 2, why: 'Comprehensive covers things like theft, hail or a fallen tree.' },
+          { p: 'You hit a pole. Which coverage pays for your own car?', o: ['Collision', 'Comprehensive', 'Renters', 'Liability'], a: 0, why: 'Collision covers damage to your own car in a crash.' },
+          { p: 'A higher deductible on auto insurance:', o: ['Removes risk', 'Raises your premium', 'Lowers your premium but you must be able to pay it', 'Is free'], a: 2, why: 'A higher deductible lowers your premium, but only choose one you could pay from savings tomorrow.' },
+          { p: 'Why is buying only the minimum liability a mistake?', o: ['It is more expensive', 'A serious accident can exceed minimum limits', 'It covers your car', 'Minimums are illegal'], a: 1, why: 'A serious accident can exceed minimum limits and leave you owing the rest.' }
         ]
       },
       {
@@ -1307,7 +1587,14 @@ window.DM_COURSE = [
         quiz: [
           { p: 'Who is life insurance mainly for?', o: ['You', 'The people who depend on your income', 'The bank', 'Your employer'], a: 1, why: 'It replaces income for those who rely on you.' },
           { p: 'Which is usually cheaper?', o: ['Term life', 'Whole life', 'They cost the same', 'Neither'], a: 0, why: 'Term covers a set period at a lower price.' },
-          { p: 'When can you likely wait to buy it?', o: ['When someone relies on your income', 'When nobody depends on your income', 'When you have children', 'When you co-sign a loan'], a: 1, why: 'The need comes from people depending on you.' }
+          { p: 'When can you likely wait to buy it?', o: ['When someone relies on your income', 'When nobody depends on your income', 'When you have children', 'When you co-sign a loan'], a: 1, why: 'The need comes from people depending on you.' },
+          { p: 'Who is life insurance for?', o: ['You, while you are alive', 'The people who depend on your income', 'Your employer', 'Your bank'], a: 1, why: 'It is not for you. It is for the people who depend on your income.' },
+          { p: 'Who might need life insurance?', o: ['Only the very wealthy', 'A person with children or a co-signed loan', 'Someone with no dependents', 'Everyone automatically'], a: 1, why: 'It matters most when others depend on you: a spouse, children, or someone left with shared debts.' },
+          { p: 'Term life covers you:', o: ['For a set period such as 20 years', 'Forever', 'For one day', 'Only for accidents'], a: 0, why: 'Term life covers you for a set period and is usually much cheaper.' },
+          { p: 'Whole life usually:', o: ['Costs less than term', 'Has no cash value', 'Costs far more and builds cash value', 'Lasts one year'], a: 2, why: 'Whole life lasts your whole life and builds cash value, but costs far more.' },
+          { p: 'Replace $50,000 a year for 10 years. Rough coverage need?', o: ['$500,000', '$50,000', '$60,000', '$5,000,000'], a: 0, why: '$50,000 times 10 years is about $500,000.' },
+          { p: 'Why can buying while young and healthy help?', o: ['It usually locks in lower prices', 'It is free', 'It is required', 'It removes premiums'], a: 0, why: 'Buying while you are young and healthy usually locks in lower prices.' },
+          { p: 'What should you do before buying a complicated policy from a salesperson?', o: ['Skip reading it', 'Compare options and ask what each really costs', 'Sign right away', 'Pay in cash'], a: 1, why: 'Buying a complicated policy from someone who earns a commission is a mistake. Compare options.' }
         ]
       }
     ]

@@ -40,7 +40,14 @@
       quiz: [
         { p: '¿Cuál describe mejor lo que es el dinero?', o: ['Una nota de qué tan exitoso eres', 'Una herramienta para cubrir necesidades, disfrutar la vida y prepararte para después', 'Algo en lo que es mejor no pensar', 'Solo sirve cuando ganas mucho'], a: 1, why: 'El dinero es una herramienta. Sus tres trabajos son cubrir necesidades, pagar lo que disfrutas y prepararte para el futuro.' },
         { p: '¿Cuál de estas es una forma de darle un trabajo a tus dólares?', o: ['Revisar tu saldo una vez al mes', 'Decidir de antemano qué parte va al alquiler, a la diversión y al ahorro', 'Gastar primero y ver qué queda', 'Guardar todo en efectivo'], a: 1, why: 'Decidir por adelantado es lo que le da un trabajo a cada dólar, en vez de descubrir después adónde se fue.' },
-        { p: 'Un amigo dice que hacer un presupuesto es solo para quienes tienen mucho dinero. ¿Cuál es la mejor respuesta?', o: ['Tienes razón, espera a ganar más', 'Los hábitos importan más cuando el dinero escasea, porque hay menos margen para imprevistos', 'Solo importa si tienes deudas', 'Los presupuestos no funcionan'], a: 1, why: 'Cuando el dinero escasea, un imprevisto puede causar problemas serios, así que tener un plan importa todavía más.' }
+        { p: 'Un amigo dice que hacer un presupuesto es solo para quienes tienen mucho dinero. ¿Cuál es la mejor respuesta?', o: ['Tienes razón, espera a ganar más', 'Los hábitos importan más cuando el dinero escasea, porque hay menos margen para imprevistos', 'Solo importa si tienes deudas', 'Los presupuestos no funcionan'], a: 1, why: 'Cuando el dinero escasea, un imprevisto puede causar problemas serios, así que tener un plan importa todavía más.' },
+        { p: '¿Cuál de estos es uno de los tres trabajos del dinero?', o: ['Impresionar a otras personas', 'Evitar que gastes nunca', 'Demostrar qué tan exitoso eres', 'Proteger y construir tu futuro'], a: 3, why: 'El dinero cubre lo que necesitas ahora, paga lo que disfrutas y protege y construye tu futuro.' },
+        { p: 'La mayor parte del estrés por el dinero viene principalmente de:', o: ['Ganar demasiado', 'Tener una cuenta de ahorros', 'No saber qué entra y qué sale', 'Ser malo en matemáticas'], a: 2, why: 'No saber qué entra, qué sale o si una factura inesperada te hundiría es la fuente habitual del estrés.' },
+        { p: '¿Por qué una vida sin espacio para divertirse suele no funcionar?', o: ['Divertirse siempre es gratis', 'Los bancos exigen gastar en diversión', 'Divertirse es más importante que las necesidades', 'Es difícil mantenerla por mucho tiempo'], a: 3, why: 'Un plan sin espacio para disfrutar la vida es difícil de cumplir, por eso disfrutar es uno de los tres trabajos del dinero.' },
+        { p: 'No necesitas ser bueno en matemáticas para resolver el estrés por el dinero. ¿Qué necesitas en cambio?', o: ['Una imagen clara de tu dinero', 'Una tarjeta de crédito', 'Un ingreso muy alto', 'Un asesor financiero'], a: 0, why: 'Una imagen clara de lo que entra y sale es el punto de partida, y las próximas lecciones te ayudan a construirla.' },
+        { p: '¿Cuál es el mejor ejemplo de darle un trabajo a un dólar a propósito?', o: ['Olvidarte de él', 'Dejarlo en el bolsillo', 'Gastarlo y luego ver qué queda', 'Decidir que irá a un viaje para el que estás ahorrando'], a: 3, why: 'Decidir de antemano para qué sirve un dólar es lo que le da un trabajo.' },
+        { p: 'Cuando el dinero está justo, hábitos como el presupuesto importan:', o: ['Para nada', 'Menos, porque hay poco que manejar', 'Solo para los ricos', 'Más, porque hay menos margen para imprevistos'], a: 3, why: 'Cuando el dinero está justo, un imprevisto duele más, así que los hábitos claros importan más.' },
+        { p: '¿Cuál es un buen primer paso para ponerle nombre a los trabajos de tu dinero?', o: ['Pedir un préstamo', 'Enumerar lo que quieres que haga tu dinero este año, con precios aproximados', 'Esperar a ganar más', 'Abrir cinco cuentas nuevas'], a: 1, why: 'Enumerar algunas metas con precios aproximados convierte la preocupación vaga en un plan.' }
       ]
     },
     'foundations-2': {
@@ -70,7 +77,14 @@
       quiz: [
         { p: 'Tienes $4,000 en ahorros y debes $1,500 en una tarjeta de crédito. ¿Cuál es tu patrimonio neto?', o: ['$1,500', '$2,500', '$4,000', '$5,500'], a: 1, why: '$4,000 menos $1,500 son $2,500.' },
         { p: '¿Cuál de estos es un gasto variable?', o: ['El alquiler', 'El plan del teléfono', 'El supermercado', 'El pago fijo de un préstamo'], a: 2, why: 'El supermercado cambia de un mes a otro. Los demás se mantienen más o menos iguales.' },
-        { p: 'Si tu ingreso es menor que tus gastos, ¿qué suele pasar?', o: ['La diferencia se cubre con deudas o ahorros', 'Nada, todo se equilibra solo', 'Tus gastos bajan solos', 'Tu patrimonio neto sube'], a: 0, why: 'La diferencia hay que cubrirla de alguna forma, y normalmente es pidiendo prestado o gastando ahorros.' }
+        { p: 'Si tu ingreso es menor que tus gastos, ¿qué suele pasar?', o: ['La diferencia se cubre con deudas o ahorros', 'Nada, todo se equilibra solo', 'Tus gastos bajan solos', 'Tu patrimonio neto sube'], a: 0, why: 'La diferencia hay que cubrirla de alguna forma, y normalmente es pidiendo prestado o gastando ahorros.' },
+        { p: '¿Cuál de estos cuenta como ingreso?', o: ['Un cheque de pago', 'El pago de un préstamo', 'Una factura de servicios', 'Un recibo del supermercado'], a: 0, why: 'El ingreso es todo lo que entra, como cheques de pago, trabajos extra y regalos con los que puedes contar.' },
+        { p: '¿Cuál es un gasto fijo?', o: ['Los víveres', 'Un boleto de concierto', 'El plan mensual del teléfono', 'Comer fuera'], a: 2, why: 'Los gastos fijos se mantienen casi iguales cada mes, como el alquiler o el plan del teléfono.' },
+        { p: '¿Qué tipo de gasto sueles poder cambiar más rápido?', o: ['Los pagos mínimos de deudas', 'Los impuestos ya retenidos', 'Los gastos fijos', 'Los gastos variables'], a: 3, why: 'Los gastos variables, como los víveres y comer fuera, cambian de un mes a otro, por eso es donde puedes cambiar las cosas más rápido.' },
+        { p: '¿Qué es el patrimonio neto?', o: ['Lo que tienes menos lo que debes', 'Lo que ganas en un año', 'Solo el saldo de tus ahorros', 'Lo que gastas en un mes'], a: 0, why: 'El patrimonio neto es tus activos menos tus deudas.' },
+        { p: 'Tienes $6,000 y debes $8,000. ¿Cuál es tu patrimonio neto?', o: ['-$2,000', '$8,000', '$2,000', '$14,000'], a: 0, why: '$6,000 menos $8,000 da menos $2,000. Un patrimonio neto negativo al principio es normal, sobre todo con préstamos estudiantiles.' },
+        { p: '¿Por qué es normal que el patrimonio neto sea negativo al principio?', o: ['Los préstamos estudiantiles y otras deudas pueden pesar más que lo que tienes', 'Los bancos esconden tus activos', 'Nunca es normal', 'Significa que hiciste algo mal'], a: 0, why: 'Al principio, deudas como los préstamos estudiantiles pueden ser mayores que los activos. Lo que importa es hacia dónde se mueve con el tiempo.' },
+        { p: '¿Cada cuánto conviene revisar tu patrimonio neto?', o: ['Cada pocos meses, mirando la tendencia', 'Solo cuando estás en apuros', 'Una vez en la vida', 'Todos los días'], a: 0, why: 'Un mes dice poco. Revisarlo cada pocos meses y mirar la tendencia es más útil.' }
       ]
     },
     'foundations-3': {
@@ -99,7 +113,14 @@
       quiz: [
         { p: '¿Cuál de estos es el mejor ejemplo de una necesidad?', o: ['Una suscripción de video', 'El supermercado', 'Zapatillas nuevas', 'Boletos para un concierto'], a: 1, why: 'La comida no la puedes dejar de pagar. Lo demás podría pausarse sin consecuencias reales.' },
         { p: 'El teléfono de un amigo funciona bien, pero quiere el modelo más nuevo. Eso se describe mejor como:', o: ['Una necesidad', 'Un deseo', 'Una deuda', 'Una emergencia'], a: 1, why: 'Un teléfono que funciona cubre la necesidad. Mejorarlo es un deseo.' },
-        { p: '¿Qué es una concesión?', o: ['Elegir un uso del dinero significa renunciar a otro', 'Un cargo que cobra un banco', 'Vender algo que tienes', 'Un tipo de impuesto'], a: 0, why: 'Como el dinero es limitado, gastar en una cosa significa no gastar en otra.' }
+        { p: '¿Qué es una concesión?', o: ['Elegir un uso del dinero significa renunciar a otro', 'Un cargo que cobra un banco', 'Vender algo que tienes', 'Un tipo de impuesto'], a: 0, why: 'Como el dinero es limitado, gastar en una cosa significa no gastar en otra.' },
+        { p: '¿Cuál de estas es claramente una necesidad?', o: ['Unas vacaciones', 'Una suscripción de streaming', 'Un par de zapatillas nuevas', 'El alquiler'], a: 3, why: 'Un lugar donde vivir es algo que no puedes omitir sin consecuencias reales.' },
+        { p: '¿Cuál de estas es claramente un deseo?', o: ['Un boleto de concierto', 'Los pagos mínimos de deudas', 'Los víveres', 'El transporte al trabajo'], a: 0, why: 'Un deseo mejora tu vida pero puede pausarse, como los conciertos, comer fuera y los viajes.' },
+        { p: '"Necesitas un teléfono, pero no el modelo más nuevo" muestra que:', o: ['Las necesidades nunca incluyen tecnología', 'Los teléfonos siempre son deseos', 'Muchas cosas están entre necesidad y deseo', 'Los deseos son malos'], a: 2, why: 'Muchas cosas tienen una parte de necesidad y otra de deseo, como la comida frente al costo de envío.' },
+        { p: '¿Los deseos son malos?', o: ['No, son la parte del gasto que tú eliges', 'Solo si cuestan más de $20', 'Sí, deberías eliminarlos todos', 'Sí, causan deudas'], a: 0, why: 'Los deseos no son malos. Son la parte de tus gastos que tú puedes elegir.' },
+        { p: 'Saltarte dos cenas fuera para poder pagar un concierto que te importa es un ejemplo de:', o: ['Un gasto fijo', 'Patrimonio neto', 'Un intercambio', 'Un fondo de emergencia'], a: 2, why: 'Un intercambio no es una pérdida cuando lo eliges a propósito.' },
+        { p: 'Cuando el dinero se pone justo, ¿qué es un error?', o: ['Llamar necesidad a un deseo', 'Preguntarte qué pasaría si lo omites', 'Anotar tus gastos', 'Revisar tu saldo'], a: 0, why: 'Llamar necesidad a un deseo hace más difícil recortar algo. Pregúntate qué pasaría realmente si lo omitieras un mes.' },
+        { p: '¿Para qué te sirve marcar con N y D los gastos del mes pasado?', o: ['Para evitar todo gasto', 'Para subir tus ingresos', 'Para elegir un deseo que recortar y uno que proteger', 'Para bajar tus impuestos'], a: 2, why: 'Clasificar entre necesidad y deseo te muestra dónde puedes recortar y qué deseos te importan más.' }
       ]
     },
     'foundations-4': {
@@ -129,7 +150,14 @@
       quiz: [
         { p: '¿Cuál de estas es una meta bien formulada?', o: ['Ahorrar más', 'Ahorrar $600 para una computadora antes de agosto', 'Ser rico algún día', 'Gastar menos'], a: 1, why: 'Tiene una cantidad, una fecha límite y un propósito.' },
         { p: 'Quieres ahorrar $900 en 9 meses. ¿Cuánto es por mes?', o: ['$50', '$100', '$150', '$900'], a: 1, why: '$900 divididos entre 9 meses son $100 al mes.' },
-        { p: '¿Qué hace que ahorrar sea automático?', o: ['Revisar tu saldo todos los días', 'Programar una transferencia el día de pago', 'Ahorrar lo que sobre a fin de mes', 'Guardar efectivo en casa'], a: 1, why: 'Una transferencia programada mueve el dinero antes de que tengas oportunidad de gastarlo.' }
+        { p: '¿Qué hace que ahorrar sea automático?', o: ['Revisar tu saldo todos los días', 'Programar una transferencia el día de pago', 'Ahorrar lo que sobre a fin de mes', 'Guardar efectivo en casa'], a: 1, why: 'Una transferencia programada mueve el dinero antes de que tengas oportunidad de gastarlo.' },
+        { p: '¿Qué parte NO necesita una buena meta?', o: ['Una cantidad', 'Una promesa de nunca gastar', 'Una razón que te importe', 'Una fecha límite'], a: 1, why: 'Una buena meta tiene una cantidad, una fecha límite y una razón que te importa.' },
+        { p: '"Ahorrar más" se describe mejor como:', o: ['Un deseo', 'Un préstamo', 'Una meta bien formulada', 'Un presupuesto'], a: 0, why: '"Ahorrar más" es un deseo. "Ahorrar $600 para una laptop antes de agosto" es una meta.' },
+        { p: 'Quieres $1,200 en 12 meses. ¿Cuánto debes ahorrar cada mes?', o: ['$50', '$100', '$120', '$1,200'], a: 1, why: '$1,200 dividido entre 12 meses son $100 por mes.' },
+        { p: 'Si la cifra mensual de una meta parece demasiado grande, ¿qué conviene hacer?', o: ['Renunciar a la meta', 'Mover la fecha límite o bajar la cantidad', 'Pedir prestado el dinero', 'Esconder la meta'], a: 1, why: 'Ajusta la fecha límite o la cantidad antes de rendirte.' },
+        { p: '¿Por qué puede ayudar una meta que puedes terminar en pocos meses?', o: ['No necesita planificación', 'Baja tus impuestos', 'Construye el hábito más rápido', 'Cuesta menos interés'], a: 2, why: 'Una meta corta construye el hábito más rápido que una meta enorme que se siente lejana.' },
+        { p: '¿Cuál es el mejor momento para mover dinero hacia tu meta?', o: ['Solo en días festivos', 'Cuando tengas ganas', 'A fin de mes, si sobra algo', 'El día de pago, antes de poder gastarlo'], a: 3, why: 'Mover el dinero el día de pago hace que ahorrar sea automático.' },
+        { p: '¿Cuál es el error de fijar una meta sin fecha límite?', o: ['No puedes saber si vas por buen camino', 'Cuesta demasiado', 'Es ilegal', 'Baja tu puntaje de crédito'], a: 0, why: 'Sin una fecha límite no hay forma de saber si vas por buen camino.' }
       ]
     },
     'foundations-5': {
@@ -158,7 +186,14 @@
       quiz: [
         { p: '¿Qué suele ir primero?', o: ['Invertir para la jubilación', 'Un pequeño fondo de emergencia inicial', 'Un fondo para vacaciones', 'Pagar antes de tiempo un préstamo con interés bajo'], a: 1, why: 'Un colchón pequeño evita que los imprevistos chicos se vuelvan deuda.' },
         { p: '¿Por qué la deuda con intereses altos tiene prioridad sobre invertir?', o: ['Siempre es el saldo más pequeño', 'Suele costar más de lo que ganan los ahorros o las inversiones', 'Lo exige la ley', 'Es lo que más sube tu patrimonio neto en papel'], a: 1, why: 'Una tarjeta que cobra 25% al año es muy difícil de superar con cualquier inversión.' },
-        { p: '¿Qué es la igualación del empleador?', o: ['Dinero extra que tu empleador agrega cuando aportas a una cuenta de jubilación', 'Un préstamo de tu empleador', 'Un impuesto sobre tu pago', 'Un bono anual'], a: 0, why: 'Es pago extra por aportar, y por eso mucha gente aprovecha al menos la igualación completa.' }
+        { p: '¿Qué es la igualación del empleador?', o: ['Dinero extra que tu empleador agrega cuando aportas a una cuenta de jubilación', 'Un préstamo de tu empleador', 'Un impuesto sobre tu pago', 'Un bono anual'], a: 0, why: 'Es pago extra por aportar, y por eso mucha gente aprovecha al menos la igualación completa.' },
+        { p: '¿Qué viene justo después de cubrir tus necesidades en el orden común de prioridades?', o: ['Invertir a largo plazo', 'Un pequeño fondo de emergencia inicial', 'Pagar toda la deuda', 'Comprar deseos'], a: 1, why: 'El orden es necesidades, un fondo de emergencia inicial, deuda de alto interés, un fondo de emergencia más completo y luego invertir.' },
+        { p: '¿De qué tamaño es más o menos un fondo de emergencia inicial en esta lección?', o: ['$10', 'Un año de ingresos', '$500 a $1,000', '$50,000'], a: 2, why: 'Un colchón pequeño, aunque sean $500 a $1,000, evita que un imprevisto se convierta en deuda de tarjeta.' },
+        { p: '¿Por qué formar un fondo inicial antes de atacar la deuda?', o: ['Las cuentas de ahorro pagan más de lo que cobran las tarjetas', 'Los imprevistos son seguros, y sin colchón vuelven a caer en la tarjeta', 'Los bancos lo exigen', 'La deuda no es un problema'], a: 1, why: 'Sin un colchón, el siguiente imprevisto vuelve directo a la tarjeta de crédito.' },
+        { p: '¿Qué tipo de deuda se paga antes de invertir a largo plazo?', o: ['Los víveres', 'Deuda de alto interés, como la mayoría de los saldos de tarjeta', 'El alquiler', 'Un saldo al 0% sin fecha límite'], a: 1, why: 'La deuda de alto interés suele costar más cada año de lo que ganan los ahorros o las inversiones.' },
+        { p: 'Una vez pagada la deuda, ¿qué sigue?', o: ['Cerrar tus cuentas bancarias', 'Dejar de ahorrar', 'Gastar el dinero extra', 'Formar el fondo de emergencia más completo y empezar a invertir'], a: 3, why: 'Cuando la deuda desaparece, forma el fondo de emergencia más completo e invierte para metas a largo plazo como el retiro.' },
+        { p: 'Si tu empleador iguala tus aportes, ¿qué hacen muchas personas?', o: ['Esperan diez años', 'Lo ignoran', 'Aportan al menos lo que iguala, porque es pago extra', 'Pagan primero el alquiler'], a: 2, why: 'La contribución del empleador es pago extra, por eso muchas personas aportan al menos lo necesario para recibirla.' },
+        { p: 'Los cinco pasos ayudan porque:', o: ['Solo los bancos los usan', 'Son reglas legales', 'El orden importa cuando el dinero es limitado', 'Garantizan ganancias'], a: 2, why: 'Cuando el dinero es limitado, el orden en que lo usas importa.' }
       ]
     },
     'budgeting-1': {
@@ -187,7 +222,14 @@
       quiz: [
         { p: '¿Cuál es una razón común por la que fallan los presupuestos?', o: ['Tienen muy pocas categorías', 'Tienen tantas categorías que cansa mantenerlos', 'Incluyen dinero para diversión', 'Están escritos'], a: 1, why: 'Demasiado detalle hace que el presupuesto sea difícil de mantener.' },
         { p: '¿Por qué un presupuesto debe dejar algo de margen?', o: ['Los meses reales traen imprevistos', 'Hace las cuentas más fáciles', 'Los bancos lo exigen', 'Baja tu ingreso'], a: 0, why: 'Un presupuesto sin espacio para imprevistos se rompe la primera vez que pasa algo no planeado.' },
-        { p: 'Gastas de más una semana. ¿Cuál es la mejor respuesta?', o: ['Dejar de hacer presupuestos', 'Ajustar y seguir', 'Saltarte el mes siguiente', 'Esconder los números'], a: 1, why: 'Una semana no decide el mes. Ajusta y continúa.' }
+        { p: 'Gastas de más una semana. ¿Cuál es la mejor respuesta?', o: ['Dejar de hacer presupuestos', 'Ajustar y seguir', 'Saltarte el mes siguiente', 'Esconder los números'], a: 1, why: 'Una semana no decide el mes. Ajusta y continúa.' },
+        { p: 'Un presupuesto con treinta categorías falla principalmente porque:', o: ['Es demasiado exacto', 'Exige treinta decisiones cada vez que gastas', 'Los bancos no lo permiten', 'Cuesta dinero mantenerlo'], a: 1, why: 'Demasiadas categorías se sienten como un segundo trabajo en la segunda semana. Pocos grupos amplios son más fáciles de mantener.' },
+        { p: '"Un presupuesto simple que sigues vale más que uno perfecto que abandonas." ¿Cuál es la lección?', o: ['Seguir un plan importa más que la perfección', 'Los presupuestos deben tener muchas categorías', 'Los planes simples no sirven', 'Nunca debes cambiar un presupuesto'], a: 0, why: 'Un plan que de verdad cumples vale más que uno perfecto que abandonas.' },
+        { p: 'Un presupuesto que supone que no habrá cumpleaños, reparaciones ni semanas ocupadas está hecho para:', o: ['Una meta de ahorro', 'Un mes real', 'Un mes perfecto', 'Un año fiscal'], a: 2, why: 'Los meses reales traen imprevistos. Un presupuesto sin espacio para ellos se rompe la primera vez que pasa algo.' },
+        { p: '¿Qué debes hacer con los gastos irregulares que ya conoces?', o: ['Planificarlos con tiempo', 'Cancelarlos', 'Ponerlos en una tarjeta de crédito', 'Ignorarlos hasta que lleguen'], a: 0, why: 'Planifica los gastos irregulares que ya conoces para que no te arruinen el mes.' },
+        { p: '¿Por qué un buen presupuesto debe incluir dinero para diversión a propósito?', o: ['La diversión es obligatoria por ley', 'La diversión baja tus impuestos', 'El gasto en diversión gana intereses', 'Un plan que se siente como castigo se abandona'], a: 3, why: 'Si un presupuesto no deja espacio para nada que disfrutes, tarde o temprano te rebelarás contra él.' },
+        { p: 'Gastar en diversión dentro de un plan es más fácil de disfrutar porque:', o: ['Es gratis', 'Puedes gastarlo sin culpa', 'No cuenta', 'Es una necesidad'], a: 1, why: 'El dinero reservado para diversión a propósito se puede gastar sin culpa.' },
+        { p: 'Cuando un presupuesto falla, ¿qué es lo útil?', o: ['Encontrar cuál de las tres razones lo terminó y corregirla', 'Agregar más categorías', 'Decidir que eres malo con el dinero', 'No volver a hacer un presupuesto'], a: 0, why: 'Fallar suele decir más sobre el presupuesto que sobre ti. Identifica la razón y corrígela para el próximo intento.' }
       ]
     },
     'budgeting-2': {
@@ -220,7 +262,14 @@
       quiz: [
         { p: 'Según la regla 50/30/20, ¿dónde va tu alquiler mensual?', o: ['Necesidades (50%)', 'Deseos (30%)', 'Ahorros y deudas (20%)', 'Depende de qué tan bonito sea el apartamento'], a: 0, why: 'La vivienda es una necesidad. Si el alquiler es más de lo que permite tu parte de necesidades, recorta deseos antes de tocar los ahorros.' },
         { p: 'Recibes $3,000 al mes. ¿Cuánto va al grupo de ahorros y deudas?', o: ['$300', '$600', '$900', '$1,500'], a: 1, why: 'El 20% de $3,000 son $600. Las necesidades serían $1,500 y los deseos $900.' },
-        { p: '¿Cuál de estos es el mejor ejemplo de un deseo?', o: ['El pago mínimo de tu préstamo estudiantil', 'El supermercado', 'Una suscripción de video que casi no ves', 'El seguro de inquilino'], a: 2, why: 'Podrías cancelar un servicio de video sin consecuencias reales, así que pertenece al 30%.' }
+        { p: '¿Cuál de estos es el mejor ejemplo de un deseo?', o: ['El pago mínimo de tu préstamo estudiantil', 'El supermercado', 'Una suscripción de video que casi no ves', 'El seguro de inquilino'], a: 2, why: 'Podrías cancelar un servicio de video sin consecuencias reales, así que pertenece al 30%.' },
+        { p: 'Según 50/30/20, ¿qué porcentaje va a los deseos?', o: ['50%', '30%', '10%', '20%'], a: 1, why: 'Las necesidades reciben 50%, los deseos 30% y los ahorros y la deuda 20%.' },
+        { p: '¿Qué pago divides entre los tres grupos?', o: ['Tu patrimonio neto', 'Tu salario antes de impuestos', 'Solo tu bono', 'Tu pago neto'], a: 3, why: 'Usa el dinero que realmente llega a tu cuenta después de impuestos y deducciones de nómina.' },
+        { p: 'Tus ingresos cambian de un mes a otro. ¿En qué mes debes basar el plan?', o: ['Tu mes más bajo reciente', 'Un promedio de todos los años', 'Una suposición del próximo año', 'Tu mejor mes reciente'], a: 0, why: 'Planifica con tu mes más bajo reciente para que el presupuesto nunca dependa de un buen mes.' },
+        { p: 'Recibes $2,000 netos. ¿Cuánto va a necesidades?', o: ['$400', '$600', '$1,000', '$1,200'], a: 2, why: 'El 50% de $2,000 es $1,000.' },
+        { p: 'Tu alquiler lleva las necesidades al 60%. ¿Qué sugiere la lección primero?', o: ['Mover los ahorros a deseos', 'Ignorar la regla', 'Recortar deseos antes de tocar los ahorros', 'Dejar de ahorrar'], a: 2, why: 'La regla es un punto de partida. Recorta deseos antes de tocar tus ahorros.' },
+        { p: '¿Qué grupo nunca debe llegar a cero en tu presupuesto?', o: ['El de deseos', 'El de streaming', 'El de ahorros', 'El de comer fuera'], a: 2, why: 'Los tres grupos deben existir, y el de ahorros nunca debe llegar a cero.' },
+        { p: '¿Por qué decidir la división antes de que llegue el dinero?', o: ['Baja las tasas de interés', 'Es un requisito legal', 'Lo que queda en deseos se puede gastar sin culpa', 'Sube tu sueldo'], a: 2, why: 'Cuando los ahorros salen primero de tu cuenta, lo que queda en deseos es tuyo para gastarlo sin culpa.' }
       ]
     },
     'budgeting-3': {
@@ -249,7 +298,14 @@
       quiz: [
         { p: '¿Cuál es el primer paso para registrar tus gastos?', o: ['Cancelar todo', 'Mirar el último mes de estados de cuenta y agrupar las compras', 'Abrir una cuenta bancaria nueva', 'Comprar una app de presupuesto'], a: 1, why: 'Los datos reales del mes pasado muestran adónde va realmente tu dinero.' },
         { p: '¿Por qué incluir las compras pequeñas al llevar el registro?', o: ['Nunca importan', 'Pueden sumar mucho', 'Los bancos lo exigen', 'Siempre son necesidades'], a: 1, why: 'Muchas compras pequeñas pueden sumar una cantidad importante en un mes.' },
-        { p: '¿Con qué frecuencia es un buen hábito una revisión rápida del dinero?', o: ['Una vez al año', 'Una vez por semana', 'Solo cuando estás estresado', 'Nunca'], a: 1, why: 'Una revisión semanal corta te permite notar los problemas a tiempo.' }
+        { p: '¿Con qué frecuencia es un buen hábito una revisión rápida del dinero?', o: ['Una vez al año', 'Una vez por semana', 'Solo cuando estás estresado', 'Nunca'], a: 1, why: 'Una revisión semanal corta te permite notar los problemas a tiempo.' },
+        { p: '¿Dónde puedes encontrar los datos para empezar a registrar?', o: ['En tu declaración de impuestos de hace tres años', 'Solo en un cuaderno que llevas un año', 'En el presupuesto de un amigo', 'En los estados de cuenta del banco y de las tarjetas del último mes'], a: 3, why: 'La mayoría de los bancos permiten descargar los estados de cuenta o verlos en la app, así que puedes empezar con el último mes.' },
+        { p: '¿Cuánto tiempo dice la lección que basta registrar para aprender mucho?', o: ['Unas pocas semanas', 'Una hora', 'Diez años', 'Para siempre, todos los días'], a: 0, why: 'No necesitas registrar para siempre. Unas pocas semanas bastan para aprender mucho.' },
+        { p: 'Registrar tus gastos se describe mejor como:', o: ['Una declaración de impuestos', 'Un castigo', 'Juzgarte', 'Reunir información'], a: 3, why: 'No te estás juzgando. Estás reuniendo información, como mirar un mapa antes de un viaje.' },
+        { p: '¿Qué suelen encontrar la mayoría de las personas al registrar sus gastos por primera vez?', o: ['Gastan exactamente lo que pensaban', 'Una o dos cosas que cuestan más de lo esperado', 'No tienen suscripciones', 'Nada cambia'], a: 1, why: 'Las compras pequeñas y las suscripciones olvidadas suelen costar más de lo esperado, y por eso son lugares fáciles para cambiar.' },
+        { p: 'Veinte compras de $5 en un mes suman:', o: ['$25', '$50', '$100', '$500'], a: 2, why: 'Veinte veces $5 son $100. Las compras pequeñas son fáciles de omitir al registrar, y se acumulan.' },
+        { p: '¿Cuál es el objetivo de la revisión semanal del dinero?', o: ['Demostrar que eres perfecto', 'Notar a tiempo, no atrapar cada dólar', 'Pagar tus facturas', 'Bajar tus impuestos'], a: 1, why: 'Diez minutos a la semana bastan. El objetivo es notar a tiempo.' },
+        { p: '¿Cuánto debe durar la revisión semanal?', o: ['Dos horas', 'Unos diez minutos', 'Un minuto al año', 'Todo el domingo'], a: 1, why: 'Diez minutos bastan para echar un vistazo a los últimos siete días y preguntarte si algo te sorprendió.' }
       ]
     },
     'budgeting-4': {
@@ -279,7 +335,14 @@
       quiz: [
         { p: '¿Qué es un fondo para gastos irregulares?', o: ['Dinero que apartas poco a poco para un costo futuro conocido', 'Un tipo de préstamo', 'Un cargo por sobregirar una cuenta', 'Una cuenta de jubilación'], a: 0, why: 'Ahorras un poco a la vez para que el dinero esté listo cuando llegue el costo.' },
         { p: 'Un costo de $480 vence en 12 meses. ¿Cuánto debes apartar cada mes?', o: ['$20', '$30', '$40', '$48'], a: 2, why: '$480 divididos entre 12 son $40 al mes.' },
-        { p: '¿Por qué guardar este dinero aparte de tu cuenta diaria?', o: ['Gana más intereses', 'Para que no se gaste por accidente', 'Lo exige la ley', 'Baja tus impuestos'], a: 1, why: 'El dinero que parece disponible tiende a gastarse.' }
+        { p: '¿Por qué guardar este dinero aparte de tu cuenta diaria?', o: ['Gana más intereses', 'Para que no se gaste por accidente', 'Lo exige la ley', 'Baja tus impuestos'], a: 1, why: 'El dinero que parece disponible tiende a gastarse.' },
+        { p: '¿Cuál de estos encaja bien en un fondo para gastos irregulares?', o: ['Tu café diario', 'Un cheque de pago', 'Los víveres semanales', 'El registro anual del carro'], a: 3, why: 'Los fondos de reserva cubren gastos irregulares pero conocidos, como suscripciones anuales y el registro del carro.' },
+        { p: '¿Por qué los gastos irregulares se sienten como sorpresas?', o: ['Siempre son enormes', 'No son mensuales, aunque sabes que vienen', 'Nunca aparecen', 'Son aleatorios'], a: 1, why: 'Como no llegan cada mes, se sienten como sorpresas aunque sepas que vienen.' },
+        { p: '¿Cómo encuentras la cantidad mensual de un fondo para gastos irregulares?', o: ['Usas todo tu cheque', 'Sumas los gastos anuales y divides entre doce', 'Adivinas', 'Multiplicas los gastos por doce'], a: 1, why: 'Enumera los gastos irregulares, súmalos y divide el total entre doce.' },
+        { p: 'Un gasto anual de $600. ¿Cuánto por mes?', o: ['$25', '$50', '$60', '$100'], a: 1, why: '$600 entre 12 son $50 por mes.' },
+        { p: 'Solo te quedan 6 meses antes de una factura de $300. ¿Cuánto por mes?', o: ['$25', '$50', '$75', '$100'], a: 1, why: 'Divide entre los meses que te quedan: $300 entre 6 son $50.' },
+        { p: '¿En qué convierte un fondo para gastos irregulares una factura grande y aterradora?', o: ['En un impuesto', 'En un hábito mensual pequeño', 'En un préstamo', 'En una comisión de cuenta nueva'], a: 1, why: 'Convierte una factura grande en un hábito mensual pequeño y aburrido.' },
+        { p: '¿Dónde debe guardarse el dinero de un fondo para gastos irregulares?', o: ['En efectivo en un cajón', 'Mezclado con la cuenta corriente', 'En una tarjeta de crédito', 'En una cuenta de ahorros aparte o una subcuenta con nombre'], a: 3, why: 'Mantenerlo aparte de los gastos diarios, para que no parezca disponible, ayuda a que dure hasta que llegue la factura.' }
       ]
     },
     'banking-1': {
@@ -310,7 +373,14 @@
       quiz: [
         { p: '¿Para qué sirve principalmente una cuenta de cheques?', o: ['Gastos diarios y cuentas por pagar', 'Inversiones a largo plazo', 'Pedir dinero prestado', 'Construir un puntaje de crédito'], a: 0, why: 'Cheques está diseñada para mover dinero adentro y afuera con facilidad.' },
         { p: '¿Por qué mucha gente prefiere una cuenta de ahorros para su colchón?', o: ['No tiene ninguna regla', 'Paga intereses y es más difícil gastarlo por accidente', 'Reduce tus impuestos', 'Nunca necesita un banco'], a: 1, why: 'Los intereses ayudan a que tu dinero crezca, y la pequeña fricción lo protege de las compras impulsivas.' },
-        { p: 'Un saldo grande lleva meses en la cuenta de cheques. ¿Qué es lo sensato?', o: ['Dejarlo, porque está seguro', 'Mover el exceso a ahorros, donde puede ganar intereses', 'Retirarlo todo en efectivo', 'Cerrar la cuenta'], a: 1, why: 'El dinero que no vas a usar pronto trabaja más en ahorros.' }
+        { p: 'Un saldo grande lleva meses en la cuenta de cheques. ¿Qué es lo sensato?', o: ['Dejarlo, porque está seguro', 'Mover el exceso a ahorros, donde puede ganar intereses', 'Retirarlo todo en efectivo', 'Cerrar la cuenta'], a: 1, why: 'El dinero que no vas a usar pronto trabaja más en ahorros.' },
+        { p: '¿Dónde suele llegar tu cheque de pago?', o: ['A una cuenta de corretaje', 'A la cuenta de cheques', 'A ahorros', 'A una tarjeta de crédito'], a: 1, why: 'Una cuenta de cheques está hecha para gastar, así que tu pago, tu tarjeta de débito y el pago de facturas suelen pasar por ella.' },
+        { p: '¿Por qué una cuenta de cheques suele pagar poco o nada de interés?', o: ['Es ilegal pagar interés', 'No está asegurada', 'No tiene saldo', 'Está diseñada para mover dinero con facilidad'], a: 3, why: 'La cuenta de cheques está hecha para mover dinero con facilidad, por eso suele pagar poco o nada de interés.' },
+        { p: '¿Por qué es más difícil gastar por accidente el dinero de ahorros?', o: ['Las cuentas de ahorro no tienen saldo', 'El banco lo bloquea un año', 'Normalmente no tiene tarjeta de débito', 'El ahorro no se puede usar'], a: 2, why: 'La pequeña fricción de no tener tarjeta de débito es una ventaja.' },
+        { p: 'La lección compara la cuenta de cheques y la de ahorros con:', o: ['Una cartera y un colchón', 'Un libro y un lápiz', 'Un carro y una bicicleta', 'Un teléfono y un cargador'], a: 0, why: 'Piensa en la cuenta de cheques como tu cartera y en la de ahorros como tu colchón.' },
+        { p: '¿Cuánto conviene mantener en la cuenta de cheques?', o: ['Todo lo que tienes', 'Más o menos un mes de gastos más un pequeño margen', 'Nada', 'Un año de ingresos'], a: 1, why: 'Mantén lo suficiente para facturas y gastos normales hasta el siguiente pago, más un pequeño margen para no sobregirarte.' },
+        { p: 'Recibes un pago de $1,800, gastas $1,300 y mueves el resto a ahorros. ¿Cuánto mueves?', o: ['$300', '$400', '$500', '$1,300'], a: 2, why: '$1,800 menos $1,300 son $500, que pasan a ahorros en el ejemplo de la lección.' },
+        { p: '¿Cuál es el problema de dejar un saldo grande en la cuenta de cheques durante meses?', o: ['Se grava dos veces', 'Casi no gana nada y es fácil gastarlo sin darte cuenta', 'Cierra la cuenta', 'No es seguro'], a: 1, why: 'Un saldo grande en la cuenta de cheques casi no gana nada y es fácil gastarlo por accidente.' }
       ]
     },
     'banking-2': {
@@ -341,7 +411,14 @@
       quiz: [
         { p: '¿Qué te dice el APY?', o: ['Cuánto cobra un banco en cargos', 'Lo que ganarías en un año, incluyendo intereses sobre intereses', 'Tu puntaje de crédito', 'Los depósitos totales del banco'], a: 1, why: 'El APY es el número estándar para comparar tasas de ahorro.' },
         { p: '¿Por qué los bancos en línea pueden pagar tasas más altas?', o: ['No tienen seguro', 'Suelen tener costos más bajos y los trasladan a los clientes', 'Solo prestan a los deudores más riesgosos', 'No están regulados'], a: 1, why: 'Menos sucursales significa costos más bajos, que pueden financiar mejores tasas.' },
-        { p: '¿Qué debes confirmar antes de abrir una cuenta de alto rendimiento?', o: ['Que esté asegurada por la FDIC o la NCUA', 'Que tenga una sucursal cerca', 'Que ofrezca talonario de cheques en papel', 'Que el logotipo se vea profesional'], a: 0, why: 'El seguro de depósitos es lo que protege tu dinero si la institución quiebra.' }
+        { p: '¿Qué debes confirmar antes de abrir una cuenta de alto rendimiento?', o: ['Que esté asegurada por la FDIC o la NCUA', 'Que tenga una sucursal cerca', 'Que ofrezca talonario de cheques en papel', 'Que el logotipo se vea profesional'], a: 0, why: 'El seguro de depósitos es lo que protege tu dinero si la institución quiebra.' },
+        { p: '¿Qué es una cuenta de ahorros de alto rendimiento?', o: ['Una cuenta de cheques con tarjeta de débito', 'Un fondo de acciones', 'Una cuenta de ahorros que paga una tasa mucho mejor', 'Un préstamo'], a: 2, why: 'Es simplemente una cuenta de ahorros que paga una tasa mucho mejor.' },
+        { p: '¿Qué tipo de banco suele pagar más por los ahorros?', o: ['Los bancos sin seguro', 'Los bancos en línea sin sucursales', 'Los bancos que cobran cargos', 'Los bancos con más sucursales'], a: 1, why: 'Muchos bancos en línea no tienen sucursales, por lo que pueden trasladar el ahorro como una tasa más alta.' },
+        { p: '¿Qué incluye el APY?', o: ['Solo el saldo inicial', 'Los impuestos', 'Los cargos de la cuenta', 'Los intereses ganados sobre tus intereses'], a: 3, why: 'El APY es lo que ganarías en un año, incluidos los intereses ganados sobre tus intereses.' },
+        { p: '$2,000 al 4% de APY durante un año ganan aproximadamente:', o: ['$8', '$40', '$80', '$400'], a: 2, why: 'El 4% de $2,000 son $80, que son $70 más de lo que ganaría el 0.5%.' },
+        { p: 'Las tasas de alto rendimiento son variables. Eso significa que:', o: ['Nunca cambian', 'Pueden subir y bajar con el tiempo', 'Son fijas por diez años', 'Siempre son cero'], a: 1, why: 'Compara las tasas actuales antes de abrir una y revísalas una o dos veces al año.' },
+        { p: '¿Qué puede ser una trampa al comparar cuentas?', o: ['Una tasa de introducción que baja después de unos meses', 'Un enlace a la cuenta de cheques', 'Un estado de cuenta mensual', 'Un logotipo de la FDIC'], a: 0, why: 'Lee si la tasa baja después de unos meses.' },
+        { p: '¿Qué más debes revisar antes de abrir una?', o: ['El nombre del director', 'Cargos mensuales y saldos mínimos', 'Cuántas sucursales tiene', 'El color del logotipo del banco'], a: 1, why: 'Busca cargos mensuales y saldos mínimos, y asegúrate de que se vincule fácilmente con tu cuenta de cheques.' }
       ]
     },
     'banking-3': {
@@ -372,7 +449,14 @@
       quiz: [
         { p: '¿Qué cargo se cobra por gastar más de lo que tienes?', o: ['Cargo de mantenimiento', 'Cargo por sobregiro', 'Cargo de cajero', 'Cargo por transferencia electrónica'], a: 1, why: 'Un sobregiro ocurre cuando una compra supera tu saldo.' },
         { p: '¿Cuál es un buen primer paso para evitar un cargo mensual de mantenimiento?', o: ['Ignorar el estado de cuenta', 'Elegir una cuenta sin cargo mensual o aprender cómo eliminarlo', 'Mantener tu saldo en cero', 'Usar solo efectivo'], a: 1, why: 'Muchas cuentas no tienen cargo mensual, y otras lo eliminan con condiciones sencillas.' },
-        { p: 'Te cobraron un cargo que no esperabas. ¿Qué puedes hacer?', o: ['Nada, es definitivo', 'Llamar y pedir amablemente un reembolso', 'Cerrar la cuenta de inmediato', 'Pagarlo dos veces'], a: 1, why: 'Los bancos suelen revertir un cargo la primera vez cuando se les pide.' }
+        { p: 'Te cobraron un cargo que no esperabas. ¿Qué puedes hacer?', o: ['Nada, es definitivo', 'Llamar y pedir amablemente un reembolso', 'Cerrar la cuenta de inmediato', 'Pagarlo dos veces'], a: 1, why: 'Los bancos suelen revertir un cargo la primera vez cuando se les pide.' },
+        { p: '¿Qué cargo se cobra solo por tener una cuenta?', o: ['Cargo por sobregiro', 'Cargo por transferencia bancaria', 'Cargo mensual por mantenimiento', 'Cargo de cajero automático'], a: 2, why: 'Los cargos mensuales por mantenimiento se cobran solo por tener la cuenta, a menudo salvo que mantengas un saldo mínimo o configures depósito directo.' },
+        { p: '¿Qué provoca un cargo de cajero automático fuera de la red?', o: ['Usar una máquina fuera de la red de tu banco', 'Revisar tu saldo en línea', 'Abrir una cuenta de ahorros', 'Configurar depósito directo'], a: 0, why: 'Los cargos de cajero se cobran por usar una máquina fuera de la red de tu banco.' },
+        { p: 'En el ejemplo de la lección, dos sobregiros de $30 cada uno cuestan:', o: ['$30', '$60', '$96', '$188'], a: 1, why: 'Dos sobregiros de $30 cada uno son $60.' },
+        { p: 'Un cargo mensual de $8 cuesta en un año:', o: ['$8', '$64', '$96', '$120'], a: 2, why: '$8 por 12 meses son $96.' },
+        { p: '¿Qué te ayuda a ver un saldo bajo antes de sobregirarte?', o: ['Usar más cajeros', 'Cerrar la cuenta', 'Saltarte los estados de cuenta', 'Activar alertas de saldo'], a: 3, why: 'Las alertas de saldo te muestran un saldo bajo antes de que te sobregires.' },
+        { p: '¿Qué documento muestra exactamente lo que un banco podría cobrarte?', o: ['Tu talón de pago', 'El logotipo', 'Una declaración de impuestos', 'La lista de cargos'], a: 3, why: 'Todos los bancos publican una lista de cargos, y te dice exactamente lo que podrían cobrarte.' },
+        { p: 'Si te cobraron un cargo inesperado por primera vez, ¿qué suele funcionar?', o: ['Cerrar la cuenta de inmediato', 'Ignorarla', 'Pedir amablemente un reembolso', 'Pagar dos veces'], a: 2, why: 'Los bancos suelen revertir un cargo de primera vez si lo pides con amabilidad. No cuesta nada intentarlo.' }
       ]
     },
     'banking-4': {
@@ -403,7 +487,14 @@
       quiz: [
         { p: '¿Cuál es el límite estándar de cobertura de la FDIC?', o: ['$25,000', '$100,000', '$250,000', 'Ilimitado'], a: 2, why: 'El límite estándar es de $250,000 por depositante, por banco, por categoría de titularidad.' },
         { p: '¿Qué agencia asegura los depósitos de las cooperativas de crédito?', o: ['FDIC', 'NCUA', 'IRS', 'SEC'], a: 1, why: 'La NCUA asegura las cooperativas de crédito con seguro federal.' },
-        { p: '¿El dinero que inviertes en acciones está cubierto por el seguro de la FDIC?', o: ['Sí, hasta $250,000', 'Sí, si lo vendió el banco', 'No, el seguro de depósitos cubre solo cuentas de depósito', 'Solo los días de semana'], a: 2, why: 'Las inversiones pueden perder valor, y el seguro de depósitos no cubre eso.' }
+        { p: '¿El dinero que inviertes en acciones está cubierto por el seguro de la FDIC?', o: ['Sí, hasta $250,000', 'Sí, si lo vendió el banco', 'No, el seguro de depósitos cubre solo cuentas de depósito', 'Solo los días de semana'], a: 2, why: 'Las inversiones pueden perder valor, y el seguro de depósitos no cubre eso.' },
+        { p: '¿Qué significa FDIC?', o: ['Consejo Federal del Índice de Deuda', 'Primera Compañía de Inversión de Depósitos', 'Código de Intereses de Depósitos Financieros', 'Corporación Federal de Seguro de Depósitos'], a: 3, why: 'La Corporación Federal de Seguro de Depósitos (FDIC) asegura los depósitos en los bancos miembros.' },
+        { p: '¿Cómo se aplica el límite estándar de $250,000?', o: ['Solo por cuenta', 'Por estado', 'Por sucursal del banco', 'Por depositante, por banco asegurado, por categoría de titularidad'], a: 3, why: 'La cobertura es de $250,000 por depositante, por banco asegurado, por cada categoría de titularidad de cuenta.' },
+        { p: 'Tienes $300,000 en una sola cuenta de un banco. ¿Cuánto excede el límite?', o: ['$0', '$50,000', '$250,000', '$300,000'], a: 1, why: '$300,000 menos $250,000 son $50,000 por encima del límite estándar.' },
+        { p: '¿Cuál de estos está cubierto por el seguro de depósitos?', o: ['Una cuenta de ahorros', 'Cripto guardada en un banco', 'Bonos', 'Acciones compradas a través de un banco'], a: 0, why: 'El seguro de depósitos cubre cuentas de depósito como cheques y ahorros, no acciones, bonos, fondos mutuos ni cripto.' },
+        { p: '¿Cuál es una forma de comprobar que una institución está asegurada?', o: ['Revisar su calificación en la tienda de apps', 'Preguntarle a un amigo', 'Mirar sus anuncios', 'Buscarla en el sitio web de la FDIC o la NCUA'], a: 3, why: 'La FDIC y la NCUA tienen herramientas en sus sitios web para buscar una institución.' },
+        { p: 'Una app fintech dice que guarda tu dinero. ¿Qué debes verificar?', o: ['Que sea gratis', 'Que la app tenga buen diseño', 'Que el dinero esté en un banco asegurado detrás de la app', 'Que tenga muchos usuarios'], a: 2, why: 'Muchas apps se asocian con un banco asegurado. Verifica que tu dinero esté en un banco asegurado, no solo en la app.' },
+        { p: 'Las cooperativas de crédito están aseguradas por:', o: ['La NCUA', 'Nadie', 'El IRS', 'Solo la FDIC'], a: 0, why: 'Las cooperativas de crédito están aseguradas por la NCUA, con el mismo límite estándar de $250,000.' }
       ]
     },
     'saving-1': {
@@ -434,7 +525,14 @@
       quiz: [
         { p: '¿Cuál es una emergencia de verdad?', o: ['Una oferta de televisores en días festivos', 'Una reparación del carro que necesitas para llegar al trabajo', 'Un boleto de concierto', 'El lanzamiento de un videojuego'], a: 1, why: 'Las emergencias son inesperadas, necesarias y urgentes.' },
         { p: 'Una meta común a largo plazo para un fondo de emergencia es…', o: ['Una semana de gastos', 'De tres a seis meses de gastos esenciales', 'Un año de todos los gastos', 'Exactamente $1,000 para siempre'], a: 1, why: 'Tres a seis meses de gastos esenciales cubren la mayoría de los trastornos.' },
-        { p: '¿Dónde es buen lugar para guardar un fondo de emergencia?', o: ['Una sola acción riesgosa', 'Una cuenta de ahorros segura, separada y de fácil acceso', 'Tu cuenta de cheques con tu dinero de gastos', 'Criptomonedas'], a: 1, why: 'Quieres seguridad y acceso rápido, no crecimiento ni riesgo.' }
+        { p: '¿Dónde es buen lugar para guardar un fondo de emergencia?', o: ['Una sola acción riesgosa', 'Una cuenta de ahorros segura, separada y de fácil acceso', 'Tu cuenta de cheques con tu dinero de gastos', 'Criptomonedas'], a: 1, why: 'Quieres seguridad y acceso rápido, no crecimiento ni riesgo.' },
+        { p: '¿Cuál de estos NO es una emergencia?', o: ['Una reparación del carro que necesitas para llegar al trabajo', 'Una oferta de un teléfono nuevo', 'Una pérdida repentina de ingresos', 'Una factura médica urgente'], a: 1, why: 'Una emergencia es inesperada, necesaria y urgente. Una oferta, un viaje o un teléfono nuevo no lo son, aunque se sientan urgentes.' },
+        { p: '¿Cuáles son las tres características de una verdadera emergencia?', o: ['Inesperada, necesaria y urgente', 'Divertida, barata y rápida', 'Popular, nueva y con descuento', 'Planeada, opcional y pequeña'], a: 0, why: 'Una emergencia es algo inesperado, necesario y urgente.' },
+        { p: '¿Cuál es una buena primera meta para un principiante?', o: ['Exactamente $1 millón', 'Un fondo inicial de cerca de un mes de gastos esenciales, o incluso unos cientos de dólares', 'Cero', 'Seis años de ingresos'], a: 1, why: 'Empieza con un pequeño fondo inicial y luego avanza hacia de tres a seis meses de gastos esenciales.' },
+        { p: '¿Cuál de estos cuenta como gasto esencial?', o: ['Las suscripciones de streaming', 'El alquiler', 'La ropa nueva', 'Los boletos de concierto'], a: 1, why: 'Los gastos esenciales son alquiler, comida, servicios, transporte y pagos mínimos de deudas.' },
+        { p: 'Los gastos esenciales mensuales son $1,800. ¿Cuánto son tres meses?', o: ['$1,800', '$3,600', '$5,400', '$10,800'], a: 2, why: '$1,800 por 3 son $5,400.' },
+        { p: '¿Por qué un fondo de emergencia no debe invertirse en acciones?', o: ['Las cuentas de ahorro nunca pierden valor', 'Los mercados pueden estar en baja justo cuando necesites el dinero', 'Las acciones son ilegales para quienes ahorran', 'Las acciones no tienen riesgo'], a: 1, why: 'Puede que necesites el dinero cuando los mercados estén bajos, así que guárdalo seguro y fácil de alcanzar.' },
+        { p: 'Usas parte del fondo en una emergencia real. ¿Qué sigue?', o: ['Volver a llenarlo antes de empezar otras metas', 'Cerrarlo', 'Gastar el resto', 'No volver a usarlo nunca'], a: 0, why: 'Si lo usas, vuelve a llenarlo antes de empezar otras metas.' }
       ]
     },
     'saving-2': {
@@ -464,7 +562,14 @@
       quiz: [
         { p: 'Quieres $900 en 6 meses. ¿Cuánto debes ahorrar cada mes?', o: ['$100', '$125', '$150', '$180'], a: 2, why: '$900 divididos entre 6 son $150 al mes.' },
         { p: '¿Por qué el mercado de valores es mal lugar para dinero que necesitas en dos años?', o: ['Es ilegal', 'Los precios pueden caer justo antes de que necesites el dinero', 'No paga rendimientos', 'Los bancos lo bloquean'], a: 1, why: 'Los plazos cortos no dejan tiempo para recuperarse de una caída.' },
-        { p: '¿Qué hace que una meta sea más fácil de alcanzar?', o: ['Un deseo vago', 'Un precio, una fecha y un monto mensual', 'Esperar a tener dinero extra', 'Esconder el saldo'], a: 1, why: 'Los números concretos convierten un deseo en un plan.' }
+        { p: '¿Qué hace que una meta sea más fácil de alcanzar?', o: ['Un deseo vago', 'Un precio, una fecha y un monto mensual', 'Esperar a tener dinero extra', 'Esconder el saldo'], a: 1, why: 'Los números concretos convierten un deseo en un plan.' },
+        { p: '¿Cuál es una meta a corto plazo?', o: ['El retiro en 40 años', 'Una laptop el próximo año', 'Una casa en 25 años', 'Una pensión en 30 años'], a: 1, why: 'Una meta a corto plazo es algo que quieres pagar en los próximos años.' },
+        { p: '¿Qué dos números convierten un deseo en un plan?', o: ['Un color y una marca', 'Un nombre y un lugar', 'Un banco y una tarjeta', 'Un precio y una fecha'], a: 3, why: 'Juntos, el costo y la fecha te dicen cuánto ahorrar cada mes.' },
+        { p: 'Una laptop de $1,200 en 8 meses. ¿Cuánto por mes?', o: ['$100', '$120', '$150', '$200'], a: 2, why: '$1,200 entre 8 son $150 por mes.' },
+        { p: 'La cantidad mensual parece demasiado alta. ¿Qué es mejor que rendirse?', o: ['Saltarte la meta', 'Pedir prestado el dinero', 'Alargar la fecha o bajar la meta', 'Usar el fondo de emergencia'], a: 2, why: 'Alargar la fecha o bajar la meta es mejor que rendirse.' },
+        { p: '¿Por qué las metas con nombre motivan más que un saldo vago?', o: ['Ves el progreso, como "Laptop: $600 de $1,200"', 'Los bancos las exigen', 'Cuestan menos', 'Ganan intereses extra'], a: 0, why: 'Ver el progreso hacia una meta específica motiva.' },
+        { p: '¿Dónde debe guardarse el dinero de una meta que llegará en dos años?', o: ['Una tarjeta de crédito', 'Una cuenta de ahorros', 'El mercado de valores', 'Efectivo bajo el colchón'], a: 1, why: 'Los precios pueden bajar justo antes de que necesites el dinero, por eso una cuenta de ahorros es el lugar adecuado.' },
+        { p: '¿Por qué mantener el fondo de emergencia separado de los ahorros para metas?', o: ['Gana más', 'Es una regla legal', 'Para que uno no vacíe al otro', 'Baja los cargos'], a: 2, why: 'Usar el fondo de emergencia para una meta planeada te deja expuesto a emergencias reales.' }
       ]
     },
     'saving-3': {
@@ -494,7 +599,14 @@
       quiz: [
         { p: '¿Qué significa “págate a ti primero”?', o: ['Gastar en ti antes que en las cuentas', 'Ahorrar antes de gastar el resto', 'Pagar primero todas las deudas', 'Pedir un préstamo'], a: 1, why: 'Los ahorros salen primero de tu cuenta, así que de verdad ocurren.' },
         { p: '$50 ahorrados de cada uno de 26 pagos suman…', o: ['$650', '$1,000', '$1,300', '$2,600'], a: 2, why: '$50 por 26 son $1,300.' },
-        { p: '¿Por qué empezar con un monto automático pequeño?', o: ['Los montos pequeños ganan más intereses', 'Es más probable que lo mantengas', 'Los bancos lo exigen', 'Evita impuestos'], a: 1, why: 'Un hábito que mantienes vale más que uno grande que cancelas.' }
+        { p: '¿Por qué empezar con un monto automático pequeño?', o: ['Los montos pequeños ganan más intereses', 'Es más probable que lo mantengas', 'Los bancos lo exigen', 'Evita impuestos'], a: 1, why: 'Un hábito que mantienes vale más que uno grande que cancelas.' },
+        { p: '¿Qué cambia pagarte primero a ti mismo?', o: ['Tu banco', 'Tu tramo de impuestos', 'El orden: primero salen los ahorros, luego gastas el resto', 'Tu puntaje de crédito'], a: 2, why: 'La mayoría ahorra lo que sobra, y a menudo no sobra nada. Pagarte primero invierte el orden.' },
+        { p: '¿Cuándo conviene programar la transferencia automática?', o: ['El último día del mes', 'Cualquier día al azar', 'El día siguiente al de pago', 'Nunca'], a: 2, why: 'Programa una transferencia de la cuenta de cheques a ahorros para el día siguiente al de pago.' },
+        { p: '¿Qué pueden hacer muchos empleadores con el depósito directo?', o: ['Dividirlo entre dos cuentas', 'Retrasarlo', 'Duplicarlo', 'Cancelarlo'], a: 0, why: 'Muchos empleadores dividen tu depósito directo para que una cantidad fija vaya directo a ahorros.' },
+        { p: '$25 ahorrados de cada uno de 26 cheques suman:', o: ['$260', '$500', '$650', '$1,300'], a: 2, why: '$25 por 26 son $650.' },
+        { p: '¿Por qué empezar con una transferencia automática pequeña?', o: ['Baja los impuestos', 'Las cantidades pequeñas ganan más', 'Es más fácil de mantener que una grande que cancelas en el segundo mes', 'Los bancos lo exigen'], a: 2, why: 'Empieza con poco. Una transferencia que casi no notas es más fácil de mantener.' },
+        { p: '¿Cuándo puedes aumentar la cantidad automática?', o: ['Después de un aumento o al terminar de pagar una cuenta', 'Solo después de un préstamo', 'Nunca', 'Solo en diciembre'], a: 0, why: 'Cada vez que recibas un aumento o termines de pagar una cuenta, sube la cantidad automática.' },
+        { p: '¿Cuál es el riesgo de poner la transferencia demasiado alta?', o: ['Pagar menos impuestos', 'Un puntaje de crédito más alto', 'Sobregirar tu cuenta de cheques', 'Ganar demasiados intereses'], a: 2, why: 'Elige una cantidad que encaje con tu presupuesto real para no sobregirar la cuenta de cheques.' }
       ]
     },
     'credit-1': {
@@ -525,7 +637,14 @@
       quiz: [
         { p: '¿Cuál es el rango habitual de un puntaje de crédito?', o: ['0 a 100', '100 a 500', '300 a 850', '500 a 1,000'], a: 2, why: 'Los modelos de puntaje comunes van de 300 a 850.' },
         { p: '¿Qué factor importa más?', o: ['El historial de pagos', 'Tus ingresos', 'Tu edad', 'El saldo de tu banco'], a: 0, why: 'Pagar a tiempo es la parte más grande del puntaje.' },
-        { p: '¿Consultar tu propio puntaje lo baja?', o: ['Sí, mucho', 'Sí, un poco', 'No', 'Solo los fines de semana'], a: 2, why: 'Mirar tu propio puntaje es una revisión suave sin efecto.' }
+        { p: '¿Consultar tu propio puntaje lo baja?', o: ['Sí, mucho', 'Sí, un poco', 'No', 'Solo los fines de semana'], a: 2, why: 'Mirar tu propio puntaje es una revisión suave sin efecto.' },
+        { p: '¿Qué le dice un puntaje de crédito a los prestamistas?', o: ['Dónde vives', 'Qué edad tienes', 'Qué tan probable es que pagues el dinero prestado', 'Cuánto ganas'], a: 2, why: 'Un puntaje de crédito es un número que indica a los prestamistas qué tan probable es que pagues el dinero prestado.' },
+        { p: 'Un puntaje de crédito más alto es:', o: ['Mejor', 'Peor', 'Solo para propietarios', 'Irrelevante'], a: 0, why: 'Los puntajes van de 300 a 850, y más alto es mejor.' },
+        { p: '¿Qué factor tiene el mayor peso en el desglose del ejemplo?', o: ['El crédito nuevo', 'El historial de pagos', 'La antigüedad del historial', 'La mezcla de crédito'], a: 1, why: 'El historial de pagos pesa cerca de 35%, la parte más grande.' },
+        { p: '"Montos adeudados" mide principalmente:', o: ['Tu factura de impuestos', 'Tu salario', 'Cuánto de tu crédito disponible estás usando', 'Tus ahorros totales'], a: 2, why: 'Los montos adeudados miran cuánto de tu crédito disponible estás usando.' },
+        { p: '¿Cuál de estos NO forma parte de tu puntaje de crédito?', o: ['El historial de pagos', 'El crédito nuevo', 'Tus ingresos', 'La antigüedad del historial de crédito'], a: 2, why: 'Tus ingresos, saldo bancario, edad y lugar de residencia no forman parte de tu puntaje de crédito.' },
+        { p: '¿Qué dos hábitos hacen la mayor parte del trabajo para un buen puntaje?', o: ['Revisar tu puntaje a diario y evitar el crédito', 'Abrir muchas tarjetas y cerrarlas', 'Pagar a tiempo y mantener saldos bajos en comparación con los límites', 'Mantener un saldo grande'], a: 2, why: 'Paga todas tus cuentas a tiempo y mantén tus saldos bajos en comparación con tus límites.' },
+        { p: '"Mi puntaje es permanente." ¿Por qué es incorrecto?', o: ['Solo los bancos pueden cambiarlos', 'Se reinician cada mes', 'Los puntajes nunca cambian', 'Los puntajes cambian cuando cambian tus hábitos'], a: 3, why: 'Los puntajes cambian cuando cambian los hábitos, y pueden mejorar de forma constante.' }
       ]
     },
     'credit-2': {
@@ -556,7 +675,14 @@
       quiz: [
         { p: '¿Cuál es una fuente oficial de informes de crédito gratuitos?', o: ['AnnualCreditReport.com', 'Cualquier sitio que prometa un puntaje gratis', 'Tu compañía de teléfono', 'Un anuncio en redes sociales'], a: 0, why: 'AnnualCreditReport.com es el sitio oficial para informes gratuitos.' },
         { p: '¿Qué es una consulta de crédito?', o: ['Un cargo bancario', 'Un registro de que alguien revisó tu crédito', 'Un tipo de préstamo', 'Un formulario de impuestos'], a: 1, why: 'Las consultas muestran quién ha mirado tu crédito.' },
-        { p: 'Encuentras una cuenta que no reconoces. ¿Qué debes hacer?', o: ['Ignorarla', 'Disputarla e investigar un posible fraude', 'Pagarla de todos modos', 'Cerrar tu cuenta bancaria'], a: 1, why: 'Las cuentas desconocidas pueden significar fraude, y debes disputarlas pronto.' }
+        { p: 'Encuentras una cuenta que no reconoces. ¿Qué debes hacer?', o: ['Ignorarla', 'Disputarla e investigar un posible fraude', 'Pagarla de todos modos', 'Cerrar tu cuenta bancaria'], a: 1, why: 'Las cuentas desconocidas pueden significar fraude, y debes disputarlas pronto.' },
+        { p: '¿Qué tres empresas mantienen informes de crédito en Estados Unidos?', o: ['FDIC, NCUA e IRS', 'Equifax, Experian y TransUnion', 'Visa, Mastercard y Amex', 'Chase, Wells Fargo y Citi'], a: 1, why: 'Equifax, Experian y TransUnion mantienen los informes de crédito.' },
+        { p: '¿Por qué tu puntaje puede variar un poco entre agencias?', o: ['Usan monedas distintas', 'Los puntajes son aleatorios', 'Una siempre está equivocada', 'Cada una puede tener información ligeramente distinta'], a: 3, why: 'Cada agencia puede tener información ligeramente distinta.' },
+        { p: '¿Qué son las consultas?', o: ['Tus pagos de préstamos', 'Tus cargos por pagos tardíos', 'Revisiones de tu crédito hechas por otros', 'Tus registros de ingresos'], a: 2, why: 'El registro de quién ha revisado tu crédito está formado por consultas.' },
+        { p: 'Aparece un pago tardío que hiciste a tiempo. Esto es señal de:', o: ['Un cargo bancario normal', 'Una tarjeta nueva', 'Un posible error que disputar', 'Una buena mezcla de crédito'], a: 2, why: 'Un pago tardío que hiciste a tiempo es un posible error, y tienes derecho a disputarlo.' },
+        { p: 'Ves una cuenta que no reconoces. ¿Qué puede indicar?', o: ['Un reembolso de impuestos', 'Un puntaje más alto', 'Un posible fraude', 'Un bono de ahorro'], a: 2, why: 'Las cuentas que no reconoces son una posible señal de fraude.' },
+        { p: '¿Cómo disputas un error?', o: ['Lo ignoras', 'Llamas a un amigo', 'Contactas a la agencia que muestra el error, lo explicas y adjuntas pruebas', 'Cierras todas tus tarjetas'], a: 2, why: 'Contacta a la agencia de crédito que muestra el error, explica qué está mal e incluye las pruebas que tengas.' },
+        { p: '¿Qué debes hacer con los documentos que envías en una disputa?', o: ['Tirarlos', 'Enviar solo originales', 'Guardar copias de todo', 'Publicarlos en línea'], a: 2, why: 'Guarda copias de todo lo que envíes. La agencia debe investigar y responder.' }
       ]
     },
     'credit-3': {
@@ -589,7 +715,14 @@
       quiz: [
         { p: '¿Cómo evitas pagar intereses en una tarjeta de crédito?', o: ['Pagar el mínimo', 'Pagar el saldo total del estado de cuenta antes de la fecha de vencimiento', 'Pagar una vez al año', 'Cerrar la tarjeta'], a: 1, why: 'Pagar a tiempo el saldo total del estado de cuenta evita los intereses sobre las compras.' },
         { p: '¿Qué mide el APR?', o: ['Tu puntaje de crédito', 'El costo anual de pedir prestado', 'Tu límite de crédito', 'La cantidad de tarjetas que tienes'], a: 1, why: 'El APR es la tasa de interés anual sobre el dinero prestado.' },
-        { p: '¿Por qué es arriesgado pagar solo el mínimo?', o: ['Es ilegal', 'La mayor parte se va en intereses y el saldo casi no baja', 'Cierra tu cuenta', 'Sube tu límite'], a: 1, why: 'Los pagos mínimos pueden alargar un saldo pequeño durante años.' }
+        { p: '¿Por qué es arriesgado pagar solo el mínimo?', o: ['Es ilegal', 'La mayor parte se va en intereses y el saldo casi no baja', 'Cierra tu cuenta', 'Sube tu límite'], a: 1, why: 'Los pagos mínimos pueden alargar un saldo pequeño durante años.' },
+        { p: 'Si pagas el saldo completo del estado de cuenta antes de la fecha de vencimiento, pagas:', o: ['Interés sobre el mínimo', 'Un cargo fijo', 'Ningún interés', 'El doble de interés'], a: 2, why: 'Pagar el saldo completo del estado de cuenta antes de la fecha de vencimiento significa cero intereses.' },
+        { p: 'Las tasas APR de las tarjetas de crédito suelen superar:', o: ['2%', '5%', '10%', '20%'], a: 3, why: 'Las tasas APR de las tarjetas suelen superar el 20%, muy altas en comparación con la mayoría de los otros préstamos.' },
+        { p: 'Un saldo de $1,000 con APR de 24% cuesta aproximadamente cuánto interés por año?', o: ['$24', '$120', '$240', '$2,400'], a: 2, why: 'El 24% de $1,000 son unos $240 al año, o $20 al mes.' },
+        { p: '¿Por qué pagar solo el mínimo te mantiene en deuda durante años?', o: ['Elimina el interés', 'Sube tu límite', 'La mayor parte va a intereses y el saldo casi no baja', 'Cancela la tarjeta'], a: 2, why: 'La mayor parte del pago mínimo va a intereses, por eso una compra pequeña puede tardar años en pagarse.' },
+        { p: '¿Cuál es la regla más sencilla para usar la tarjeta?', o: ['Cargar hasta tu límite', 'Usarla para todos los deseos', 'Pagar solo el mínimo', 'Cargar solo lo que podrías pagar completo desde la cuenta de cheques este mes'], a: 3, why: 'Si solo cargas lo que podrías pagar completo, evitas el interés.' },
+        { p: '¿Qué es un límite de crédito?', o: ['Lo máximo que el banco te prestará', 'Lo que puedes costear', 'Tu ingreso extra', 'Tu pago mensual'], a: 0, why: 'Un límite es lo máximo que el banco te prestará, no lo que puedes costear.' },
+        { p: '¿Qué evita el pago automático del saldo completo del estado de cuenta?', o: ['Fechas de vencimiento perdidas e intereses', 'Recibir estados de cuenta', 'Revisiones de crédito', 'Ganar recompensas'], a: 0, why: 'El pago automático del saldo completo significa que nunca pierdes una fecha de vencimiento ni pagas intereses.' }
       ]
     },
     'credit-4': {
@@ -620,7 +753,14 @@
       quiz: [
         { p: '¿Qué es una tarjeta garantizada?', o: ['Una tarjeta sin límite', 'Una tarjeta respaldada por un depósito', 'Una tarjeta que nunca cobra intereses', 'Una tarjeta de débito'], a: 1, why: 'Tu depósito funciona como tu límite de crédito y reduce el riesgo del prestamista.' },
         { p: '¿Cuál es la mejor manera de usar una tarjeta de inicio?', o: ['Llevarla al límite', 'Usarla poco y pagar el total', 'No usarla nunca', 'Abrir cinco a la vez'], a: 1, why: 'El uso ligero y los pagos completos a tiempo construyen un crédito sólido.' },
-        { p: '¿Por qué evitar abrir muchas cuentas a la vez?', o: ['Cada solicitud puede causar una pequeña baja y tentarte a gastar de más', 'No está permitido', 'Los bancos las cerrarán', 'Baja tus ingresos'], a: 0, why: 'Despacio y con constancia se construye un historial más sólido.' }
+        { p: '¿Por qué evitar abrir muchas cuentas a la vez?', o: ['Cada solicitud puede causar una pequeña baja y tentarte a gastar de más', 'No está permitido', 'Los bancos las cerrarán', 'Baja tus ingresos'], a: 0, why: 'Despacio y con constancia se construye un historial más sólido.' },
+        { p: '¿Por qué es un problema no tener historial de crédito?', o: ['Los prestamistas no pueden evaluarte, así que pueden rechazarte u ofrecerte peores condiciones', 'Bloquea las cuentas de ahorros', 'Hace gratis las tarjetas', 'Te da un puntaje perfecto'], a: 0, why: 'Sin historial, los prestamistas no pueden evaluarte, así que pueden rechazarte u ofrecerte peores condiciones.' },
+        { p: '¿Qué opción pide un depósito que se convierte en tu límite de crédito?', o: ['Usuario autorizado', 'Tarjeta para estudiantes', 'Préstamo para construir crédito', 'Tarjeta de crédito garantizada'], a: 3, why: 'Una tarjeta garantizada pide un depósito que se convierte en tu límite, lo que facilita la aprobación.' },
+        { p: '¿Qué es un usuario autorizado?', o: ['La persona que fija tu límite', 'Un cofirmante de una casa', 'Alguien agregado a la tarjeta de una persona de confianza, lo que puede sumar su historial al tuyo', 'El dueño del banco'], a: 2, why: 'Ser usuario autorizado puede sumar su historial al tuyo, si el emisor lo reporta.' },
+        { p: 'Un plan sencillo con una tarjeta es:', o: ['Poner una cuenta pequeña y pagar el saldo completo con pago automático', 'Llevarla al límite cada mes', 'Usarla para compras grandes', 'Abrir cinco tarjetas'], a: 0, why: 'Una cuenta pequeña con pago automático del saldo completo construye pagos puntuales.' },
+        { p: '¿Cuánto tarda en existir un puntaje?', o: ['Diez años', 'Una compra', 'Un día', 'Varios meses de actividad'], a: 3, why: 'Se necesitan varios meses de actividad para tener un puntaje, y unos años para construir uno sólido.' },
+        { p: '¿Por qué no abrir varias tarjetas rápidamente?', o: ['Cada solicitud puede causar una pequeña baja y tentarte a gastar de más', 'Siempre sube tu puntaje', 'Los bancos lo prohíben', 'Las tarjetas son ilegales en cantidad'], a: 0, why: 'Cada solicitud puede causar una pequeña baja temporal, y más tarjetas pueden tentarte a gastar de más.' },
+        { p: 'Una sola tarjeta, poco usada y pagada completa, es:', o: ['Inútil', 'Un problema de impuestos', 'Suficiente para construir un puntaje sólido con el tiempo', 'Arriesgada para tus ahorros'], a: 2, why: 'Una sola tarjeta, usada con moderación y pagada completa, basta para construir un puntaje sólido con el tiempo.' }
       ]
     },
     'credit-5': {
@@ -650,7 +790,14 @@
       quiz: [
         { p: 'Debes $200 con un límite de $1,000. ¿Cuál es tu utilización?', o: ['2%', '10%', '20%', '200%'], a: 2, why: '$200 divididos entre $1,000 es 20%.' },
         { p: '¿Qué acción puede subir tu utilización?', o: ['Pagar parte de un saldo', 'Cerrar una tarjeta antigua', 'Pagar a principios de mes', 'Pedir un límite más alto'], a: 1, why: 'Cerrar una tarjeta reduce tu crédito total disponible.' },
-        { p: 'Una guía común para la utilización es…', o: ['Por debajo de aproximadamente 30%', 'Exactamente 100%', 'Más de 80%', 'No importa'], a: 0, why: 'Mantenerla por debajo de 30% es una regla práctica común.' }
+        { p: 'Una guía común para la utilización es…', o: ['Por debajo de aproximadamente 30%', 'Exactamente 100%', 'Más de 80%', 'No importa'], a: 0, why: 'Mantenerla por debajo de 30% es una regla práctica común.' },
+        { p: '¿Cómo se calcula la utilización del crédito?', o: ['Pagos divididos entre meses', 'Saldo dividido entre límite de crédito', 'Límite dividido entre ingresos', 'Saldo por APR'], a: 1, why: 'Divide tu saldo entre tu límite de crédito.' },
+        { p: 'Un saldo de $500 con un límite de $2,000 es qué utilización?', o: ['10%', '20%', '25%', '40%'], a: 2, why: '$500 entre $2,000 es 25%.' },
+        { p: '¿Qué pauta de utilización se cita comúnmente?', o: ['Más del 90%', 'Al menos 50%', 'Exactamente 100%', 'Menos de alrededor del 30%'], a: 3, why: 'Una pauta comúnmente citada es menos de alrededor del 30%, y menos es todavía mejor.' },
+        { p: '¿Cuándo suelen reportar tu saldo los emisores?', o: ['Una vez al mes, a menudo en la fecha de tu estado de cuenta', 'Cada segundo', 'Una vez por década', 'Solo cuando solicitas crédito'], a: 0, why: 'Los emisores suelen reportar tu saldo una vez al mes, a menudo en la fecha de tu estado de cuenta.' },
+        { p: '¿Cómo puedes mostrar menor utilización aunque pagues completo más tarde?', o: ['Solicitando más deuda', 'Cerrando la tarjeta', 'Saltándote la fecha de vencimiento', 'Pagando parte del saldo antes de que cierre el estado de cuenta'], a: 3, why: 'Puedes reducir tu saldo antes de que cierre el estado de cuenta.' },
+        { p: '¿Por qué no cerrar tarjetas antiguas?', o: ['Es ilegal', 'Baja el crédito total disponible y puede subir la utilización', 'Elimina tu límite', 'Borra tu historial'], a: 1, why: 'Cerrar tarjetas antiguas reduce tu crédito total disponible y puede aumentar tu utilización.' },
+        { p: '¿Por qué es un error llevar una tarjeta al límite y pagarla a fin de mes?', o: ['Baja tu límite', 'Sube tu APR', 'El puntaje puede calcularse mientras el saldo está alto', 'Cancela tu tarjeta'], a: 2, why: 'Si el puntaje se calcula con el saldo alto, la utilización se ve mal.' }
       ]
     },
     'debt-1': {
@@ -681,7 +828,14 @@
       quiz: [
         { p: '¿Qué es el capital?', o: ['Los intereses que pagas', 'La cantidad que pediste prestada originalmente', 'El pago mensual', 'Tu límite de crédito'], a: 1, why: 'El capital es la cantidad original prestada.' },
         { p: '¿Qué hace diferente al interés compuesto del simple?', o: ['Se cobra sobre intereses ya agregados', 'Siempre es más bajo', 'Solo se aplica a los ahorros', 'Es ilegal'], a: 0, why: 'La capitalización cobra intereses también sobre los intereses anteriores.' },
-        { p: '¿Por qué un pago mensual más bajo puede costar más en total?', o: ['Termina el préstamo antes', 'El préstamo dura más, así que se acumulan más intereses', 'Los bancos agregan una multa', 'Baja tu puntaje de crédito'], a: 1, why: 'Un plazo más largo da más tiempo para que se acumulen los intereses.' }
+        { p: '¿Por qué un pago mensual más bajo puede costar más en total?', o: ['Termina el préstamo antes', 'El préstamo dura más, así que se acumulan más intereses', 'Los bancos agregan una multa', 'Baja tu puntaje de crédito'], a: 1, why: 'Un plazo más largo da más tiempo para que se acumulen los intereses.' },
+        { p: 'El interés se describe mejor como:', o: ['Un regalo del banco', 'Un cargo de la cuenta de ahorros', 'El precio de usar el dinero de otra persona', 'Un tipo de impuesto'], a: 2, why: 'El interés es el precio de usar el dinero de otra persona. Lo pagas cuando pides prestado y lo ganas cuando ahorras o inviertes.' },
+        { p: 'La tasa de interés suele mostrarse como:', o: ['Un puntaje de crédito', 'Una cantidad fija en dólares', 'Un porcentaje anual', 'Un cargo diario'], a: 2, why: 'La tasa de interés es el precio anual, mostrado como un porcentaje.' },
+        { p: '$5,000 prestados al 10% por un año cuestan cuánto en intereses?', o: ['$50', '$250', '$500', '$5,000'], a: 2, why: 'El 10% de $5,000 son $500, así que el total a pagar es $5,500.' },
+        { p: '¿Sobre qué cobra interés el interés compuesto?', o: ['Solo sobre el capital', 'Sobre nada', 'Solo sobre los pagos', 'Sobre el capital más los intereses ya acumulados'], a: 3, why: 'El interés compuesto se cobra sobre el capital más el interés que ya se ha acumulado.' },
+        { p: '¿Por qué un saldo de tarjeta puede crecer aunque dejes de gastar?', o: ['El banco agrega cargos nuevos', 'Las tarjetas de crédito capitalizan', 'El APR se reinicia a diario', 'El límite sube'], a: 1, why: 'Las tarjetas de crédito capitalizan, por lo que se cobra interés sobre el interés.' },
+        { p: 'La capitalización te ayuda cuando:', o: ['Nunca', 'Siempre', 'Debes, y te perjudica cuando ahorras', 'Ahorras, y te perjudica cuando debes'], a: 3, why: 'La misma matemática funciona en ambas direcciones.' },
+        { p: 'Con varias deudas, ¿cuál te cuesta más cada mes?', o: ['La más antigua', 'La que tiene la tasa más alta', 'La que elegiste primero', 'La que tiene el saldo más bajo'], a: 1, why: 'Cuando tienes más de una deuda, la de tasa más alta es la que más te cuesta cada mes.' }
       ]
     },
     'debt-2': {
@@ -712,7 +866,14 @@
       quiz: [
         { p: '¿Qué tipo de préstamo suele tener más protecciones?', o: ['Los privados', 'Los federales', 'Los adelantos de tarjeta de crédito', 'Los préstamos de día de pago'], a: 1, why: 'Los préstamos federales vienen con planes de pago y otras protecciones.' },
         { p: '¿Qué determina el FAFSA?', o: ['Tu puntaje de crédito', 'Si calificas para ayuda federal', 'Tu tramo de impuestos', 'Tu carrera'], a: 1, why: 'Es el formulario que decide si calificas para ayuda federal.' },
-        { p: '¿Cuál es un buen hábito al pedir prestado?', o: ['Pedir el máximo que ofrecen', 'Pedir solo lo que necesitas', 'Pedir extra para invertir', 'Ignorar los intereses'], a: 1, why: 'Cada dólar prestado debe devolverse con intereses.' }
+        { p: '¿Cuál es un buen hábito al pedir prestado?', o: ['Pedir el máximo que ofrecen', 'Pedir solo lo que necesitas', 'Pedir extra para invertir', 'Ignorar los intereses'], a: 1, why: 'Cada dólar prestado debe devolverse con intereses.' },
+        { p: '¿Qué préstamos suelen tener tasas fijas y protecciones de pago?', o: ['Los préstamos privados', 'Los préstamos de día de pago', 'El crédito de tiendas', 'Los préstamos federales'], a: 3, why: 'Los préstamos federales suelen tener tasas fijas y protecciones como planes de pago.' },
+        { p: '¿Quién emite los préstamos estudiantiles privados?', o: ['El gobierno', 'El IRS', 'Solo las universidades', 'Bancos y prestamistas'], a: 3, why: 'Los préstamos privados vienen de bancos y prestamistas y ofrecen menos protecciones.' },
+        { p: '¿Qué beneficio tiene completar la FAFSA?', o: ['Agrega intereses', 'Puede abrir la puerta a becas y subvenciones que no devuelves', 'Baja tu puntaje de crédito', 'Garantiza un préstamo'], a: 1, why: 'La FAFSA determina la elegibilidad para ayuda federal, incluidas subvenciones que nunca se devuelven.' },
+        { p: '¿Debes completar la FAFSA si crees que no calificarás?', o: ['Solo si eres rico', 'No', 'Solo en diciembre', 'Sí, siempre'], a: 3, why: 'Complétala siempre, aunque creas que no calificarás.' },
+        { p: '¿Por qué pedir prestado solo lo que necesitas?', o: ['Baja tu puntaje', 'Cada dólar prestado se devuelve con intereses', 'Los bancos rechazan cantidades grandes', 'Es ilegal pedir el máximo'], a: 1, why: 'Cada dólar que pides prestado es un dólar que devuelves con intereses.' },
+        { p: '¿En qué basa el RAP tu pago?', o: ['En tu edad', 'En tu escuela', 'En tu promedio de notas', 'En tus ingresos'], a: 3, why: 'El Plan de Asistencia de Pago (RAP) basa tu pago en tus ingresos, generalmente entre el 1% y el 10%.' },
+        { p: '¿Cuál es un buen primer paso al graduarte?', o: ['Conocer tu administrador, saldo y primera fecha de pago', 'Esperar una carta', 'Cerrar tu banco', 'Ignorar los préstamos'], a: 0, why: 'Ignorar tus préstamos después de graduarte es un error. Conoce tu administrador, tu saldo y tu primera fecha de pago.' }
       ]
     },
     'debt-3': {
@@ -742,7 +903,14 @@
       quiz: [
         { p: '¿Qué deuda ataca primero el método avalancha?', o: ['La de saldo más pequeño', 'La de tasa de interés más alta', 'La deuda más nueva', 'La de tasa más baja'], a: 1, why: 'Primero la tasa más alta reduce al mínimo el total de intereses.' },
         { p: '¿Qué deuda ataca primero el método bola de nieve?', o: ['La de saldo más pequeño', 'La de tasa más alta', 'La deuda más antigua', 'La de saldo más grande'], a: 0, why: 'El saldo más pequeño primero crea triunfos rápidos.' },
-        { p: '¿Qué debes hacer con las deudas que no son tu objetivo?', o: ['Dejar de pagarlas', 'Pagar al menos el mínimo', 'Pagar el doble', 'Cerrar las cuentas'], a: 1, why: 'Los mínimos mantienen las cuentas al día.' }
+        { p: '¿Qué debes hacer con las deudas que no son tu objetivo?', o: ['Dejar de pagarlas', 'Pagar al menos el mínimo', 'Pagar el doble', 'Cerrar las cuentas'], a: 1, why: 'Los mínimos mantienen las cuentas al día.' },
+        { p: '¿Qué hacen primero ambas estrategias?', o: ['Dejan de pagar todas menos una', 'Cierran cada cuenta', 'Piden más prestado', 'Pagan el mínimo de cada deuda'], a: 3, why: 'Ambas empiezan pagando el mínimo de cada deuda para que nada se atrase.' },
+        { p: '¿Qué método es el más barato en papel?', o: ['Bola de nieve', 'Avalancha', 'Saltarse pagos', 'Ninguno'], a: 1, why: 'La avalancha ataca la tasa más alta y cuesta menos interés en total.' },
+        { p: '¿Por qué elegir la bola de nieve?', o: ['Ignora los saldos', 'Liquidas cuentas rápido y cada logro te mantiene motivado', 'Elimina el interés', 'Cuesta menos interés'], a: 1, why: 'Puede que pagues un poco más de interés, pero los logros rápidos te mantienen motivado.' },
+        { p: 'En el ejemplo, ¿qué deuda ataca primero la avalancha?', o: ['Préstamo C: $4,000 al 6%', 'Tarjeta A: $300 al 18%', 'Tarjeta B: $2,000 al 24%', 'Ninguna'], a: 2, why: 'La Tarjeta B tiene la tasa más alta, así que la avalancha empieza ahí.' },
+        { p: 'En el ejemplo, ¿qué deuda ataca primero la bola de nieve?', o: ['Préstamo C: $4,000 al 6%', 'Tarjeta B: $2,000 al 24%', 'Ninguna', 'Tarjeta A: $300 al 18%'], a: 3, why: 'La Tarjeta A tiene el saldo más pequeño, así que la bola de nieve empieza ahí.' },
+        { p: '¿Cuál es el mejor método en general?', o: ['Siempre la bola de nieve', 'El que de verdad vas a terminar', 'El que elijan los bancos', 'Siempre la avalancha'], a: 1, why: 'Un plan que sigues vale más que uno perfecto que abandonas.' },
+        { p: '¿Por qué es un error saltarse los mínimos de las otras deudas?', o: ['Baja tu saldo', 'Sube tu límite', 'Los cargos por mora y el daño al crédito pueden anular tu progreso', 'Es obligatorio'], a: 2, why: 'Los cargos por mora y el daño al crédito pueden anular tu progreso.' }
       ]
     },
     'debt-4': {
@@ -770,7 +938,14 @@
       quiz: [
         { p: '¿Cuál es una buena prueba antes de pedir prestado?', o: ['¿Valdrá más de lo que cuesta y puedo pagarlo?', '¿Lo hace todo el mundo?', '¿Es amable el prestamista?', '¿Es convincente el anuncio?'], a: 0, why: 'El valor y la capacidad de pago son las dos revisiones clave.' },
         { p: '¿Qué deuda suele ser la más difícil de justificar?', o: ['Un préstamo manejable para educación útil', 'Un saldo de tarjeta con tasa alta para compras por impulso', 'Un préstamo hipotecario razonable', 'Un préstamo pequeño para equipo de trabajo'], a: 1, why: 'Pedir prestado con tasa alta para cosas que pierden valor rara vez rinde.' },
-        { p: '¿Puede la deuda “buena” seguir siendo un problema?', o: ['Nunca', 'Sí, si los pagos son demasiado grandes para tus ingresos', 'Solo para negocios', 'Solo con prestamistas privados'], a: 1, why: 'Incluso un préstamo valioso debe caber en tu presupuesto.' }
+        { p: '¿Puede la deuda “buena” seguir siendo un problema?', o: ['Nunca', 'Sí, si los pagos son demasiado grandes para tus ingresos', 'Solo para negocios', 'Solo con prestamistas privados'], a: 1, why: 'Incluso un préstamo valioso debe caber en tu presupuesto.' },
+        { p: 'La deuda se ve mejor como:', o: ['Siempre buena', 'Una falla moral', 'Siempre mala', 'Una herramienta cuyo valor depende de lo que compra'], a: 3, why: 'La deuda es una herramienta, y la pregunta es si lo que compras probablemente valga más de lo que cuesta.' },
+        { p: '¿Qué préstamo puede tener sentido?', o: ['Gastos del día a día', 'Una educación razonable', 'Unas vacaciones con tarjeta', 'Compras impulsivas'], a: 1, why: 'Pedir prestado puede tener sentido para cosas que construyen o ganan valor, como una educación razonable o una casa que puedes pagar.' },
+        { p: '¿Qué deuda suele costar más de lo que da?', o: ['Un préstamo para una herramienta que te hace ganar más', 'Deuda de tasa alta para cosas que se consumen', 'Un préstamo manejable para una casa', 'Una educación razonable'], a: 1, why: 'Pedir prestado a tasa alta para cosas que pierden valor o se consumen suele costar más de lo que da.' },
+        { p: '¿Qué es la "prueba de valor"?', o: ['¿Valdrá esto más de lo que cuesta?', '¿Puedo pagar la cuota cómodamente?', '¿Mi amigo tiene uno?', '¿Está en oferta?'], a: 0, why: 'La prueba de valor pregunta si valdrá más de lo que cuesta.' },
+        { p: '¿Qué es la "prueba del presupuesto"?', o: ['¿Valdrá esto más de lo que cuesta?', '¿Puedo pagar la cuota cómodamente?', '¿Tiene logotipo?', '¿Es popular?'], a: 1, why: 'La prueba del presupuesto pregunta si puedes pagar la cuota cómodamente.' },
+        { p: 'Cuanto más alta es la tasa de interés:', o: ['Más fácil es ganar', 'Menos importa', 'Más tiene que rendir lo que compraste para que salgas ganando', 'Más baja es tu cuota'], a: 2, why: 'La tasa de interés es un buen atajo. Cuanto más alta, más tiene que rendir lo que compraste.' },
+        { p: '¿Por qué la deuda "buena" puede seguir siendo riesgosa?', o: ['Se cancela sola', 'Siempre es gratis', 'El préstamo puede ser demasiado grande para tus ingresos', 'Nunca tiene pagos'], a: 2, why: 'Un préstamo para algo valioso aún puede ser demasiado grande para tus ingresos.' }
       ]
     },
     'taxes-1': {
@@ -799,7 +974,14 @@
       quiz: [
         { p: '¿Qué es el pago neto?', o: ['Ingresos antes de deducciones', 'El pago a casa después de deducciones', 'Tu salario anual', 'Tu reembolso de impuestos'], a: 1, why: 'El pago neto es lo que realmente llega a tu cuenta.' },
         { p: '¿Qué financia FICA?', o: ['Las carreteras', 'El Seguro Social y Medicare', 'Los préstamos estudiantiles', 'Los puntajes de crédito'], a: 1, why: 'Los impuestos de FICA sostienen el Seguro Social y Medicare.' },
-        { p: '¿Con qué debes hacer tu presupuesto?', o: ['El pago bruto', 'El pago neto', 'Tu cheque más alto', 'Tu reembolso de impuestos'], a: 1, why: 'El pago neto es el dinero que realmente puedes gastar.' }
+        { p: '¿Con qué debes hacer tu presupuesto?', o: ['El pago bruto', 'El pago neto', 'Tu cheque más alto', 'Tu reembolso de impuestos'], a: 1, why: 'El pago neto es el dinero que realmente puedes gastar.' },
+        { p: '¿Qué es el pago bruto?', o: ['Solo tu bono', 'Lo que llega a tu cuenta bancaria', 'Lo que ganas antes de que se descuente algo', 'Tu factura anual de impuestos'], a: 2, why: 'El pago bruto es lo que ganas antes de que se descuente algo.' },
+        { p: 'La diferencia entre el pago bruto y el pago neto se compone de:', o: ['Reembolsos', 'Intereses', 'Deducciones', 'Bonos'], a: 2, why: 'La diferencia entre el pago bruto y el neto son las deducciones.' },
+        { p: 'Un cheque bruto de $1,000 tiene $90 de impuesto federal, $77 de FICA y $30 estatal. ¿Cuál es el pago neto?', o: ['$803', '$697', '$893', '$900'], a: 0, why: '$1,000 menos $90, $77 y $30 son $803.' },
+        { p: '¿Cuál de estos puede descontarse de tu cheque?', o: ['Las primas del seguro médico que elegiste', 'Tu plan de teléfono', 'Tu alquiler automáticamente', 'Tu cuenta de víveres'], a: 0, why: 'Los beneficios que elegiste, como el seguro médico o aportes al retiro, pueden descontarse.' },
+        { p: '¿Por qué se retienen impuestos de cada cheque?', o: ['Para pagar tus facturas', 'Para bajar tu salario', 'Como un adelanto de lo que deberás en el año', 'Como un bono'], a: 2, why: 'Los impuestos se retienen como adelanto de lo que deberás durante el año, y se ajustan al declarar.' },
+        { p: '¿Con qué pago debes planear tu presupuesto?', o: ['El pago bruto', 'Tu cheque más alto', 'El pago neto', 'El pago del próximo año'], a: 2, why: 'Planifica siempre con tu pago neto, porque es lo que realmente puedes gastar.' },
+        { p: '¿Cuál es una buena forma de aprender a leer un talón de pago?', o: ['Relacionar cada línea con una categoría: pago, impuestos, beneficios', 'Mirar solo la fecha', 'Tirarlo', 'Ignorarlo'], a: 0, why: 'Relacionar cada línea con una categoría explica a dónde fue la diferencia.' }
       ]
     },
     'taxes-2': {
@@ -832,7 +1014,14 @@
       quiz: [
         { p: '¿Qué formulario le dice a tu empleador cuánto impuesto retener?', o: ['W-2', 'W-4', '1040', 'FAFSA'], a: 1, why: 'El W-4 fija tu retención.' },
         { p: '¿Qué informa un W-2?', o: ['Tu puntaje de crédito', 'Tus ingresos del año y lo retenido', 'Tus préstamos', 'Tus ahorros'], a: 1, why: 'Los empleadores lo envían después de que termina el año.' },
-        { p: 'Un reembolso grande normalmente significa que…', o: ['El gobierno te hizo un regalo', 'Se retuvo demasiado impuesto durante el año', 'Debes más', 'Tu declaración fue rechazada'], a: 1, why: 'Un reembolso es tu propio dinero que vuelve.' }
+        { p: 'Un reembolso grande normalmente significa que…', o: ['El gobierno te hizo un regalo', 'Se retuvo demasiado impuesto durante el año', 'Debes más', 'Tu declaración fue rechazada'], a: 1, why: 'Un reembolso es tu propio dinero que vuelve.' },
+        { p: '¿Cuándo llenas un W-4?', o: ['Cuando presentas impuestos', 'Cuando dejas un trabajo', 'En diciembre', 'Cuando empiezas un trabajo'], a: 3, why: 'Cuando empiezas un trabajo, llenas un W-4.' },
+        { p: '¿Qué puede pasar si el W-4 se llena mal?', o: ['Nunca pagas impuestos', 'Nada', 'Podrías deber dinero o recibir un reembolso grande', 'Se cancela tu trabajo'], a: 2, why: 'Un W-4 incorrecto podría hacer que debas dinero o recibas un reembolso grande.' },
+        { p: '¿Para cuándo te envía tu empleador el W-2?', o: ['Nunca llega', 'A fines de junio', 'Para Navidad', 'A fines de enero'], a: 3, why: 'A fines de enero, tu empleador te envía un W-2.' },
+        { p: '¿Qué informa un W-2?', o: ['Tu saldo bancario', 'Tu puntaje de crédito', 'Lo que ganaste y lo que se retuvo el año anterior', 'Tu pago futuro'], a: 2, why: 'El W-2 informa los ingresos y las retenciones del año anterior.' },
+        { p: 'Se retuvieron $3,000 y debes $2,600. ¿Qué pasa?', o: ['Debes $5,600', 'Recibes un reembolso de $400', 'Nada', 'Debes $400'], a: 1, why: 'Se retuvo de más, así que recibes de vuelta los $400 de diferencia.' },
+        { p: 'Un reembolso grande suele significar:', o: ['Debes más', 'Le prestaste tu dinero al gobierno sin intereses', 'Pagaste muy poco', 'Ganaste un bono'], a: 1, why: 'Un reembolso grande no es un bono. Significa que le prestaste tu propio dinero al gobierno durante todo el año sin intereses.' },
+        { p: '¿Dónde pueden presentar gratis muchas personas?', o: ['La cuenta de un amigo', 'IRS Free File o programas comunitarios gratuitos de ayuda', 'Un enlace al azar en un mensaje', 'Cualquier sitio que pide una tarifa por adelantado'], a: 1, why: 'Muchas personas presentan gratis con IRS Free File o programas comunitarios gratuitos. Usa solo fuentes confiables y oficiales.' }
       ]
     },
     'taxes-3': {
@@ -862,7 +1051,14 @@
       quiz: [
         { p: 'En un sistema marginal, la tasa más alta se aplica a…', o: ['Todos tus ingresos', 'Solo los ingresos dentro del tramo más alto', 'Solo tus ahorros', 'Solo tu primer dólar'], a: 1, why: 'Cada capa de ingreso tiene su propia tasa.' },
         { p: 'Tu tasa efectiva es…', o: ['Siempre más alta que tu tasa marginal', 'El impuesto total dividido entre los ingresos totales', 'Igual que la tasa estatal', 'Fijada por tu empleador'], a: 1, why: 'Muestra qué parte de tus ingresos fue a impuestos en total.' },
-        { p: '¿Debes rechazar un aumento para evitar un tramo más alto?', o: ['Sí', 'No, igual te quedas con la mayor parte del dinero extra', 'Solo en diciembre', 'Solo si estás casado'], a: 1, why: 'Los tramos más altos solo gravan los dólares adicionales.' }
+        { p: '¿Debes rechazar un aumento para evitar un tramo más alto?', o: ['Sí', 'No, igual te quedas con la mayor parte del dinero extra', 'Solo en diciembre', 'Solo si estás casado'], a: 1, why: 'Los tramos más altos solo gravan los dólares adicionales.' },
+        { p: '¿Es progresivo el sistema de impuestos sobre la renta de EE. UU.?', o: ['Solo para jubilados', 'No, hay una sola tasa para todos', 'Sí, con tasas marginales por capas', 'Solo para empresas'], a: 2, why: 'EE. UU. usa un sistema progresivo con tasas marginales, donde el ingreso se divide en capas.' },
+        { p: 'En el ejemplo, ¿cuánto impuesto corresponde a los primeros $10,000 al 10%?', o: ['$1,000', '$600', '$10,000', '$100'], a: 0, why: 'El 10% de $10,000 son $1,000.' },
+        { p: '¿Cuál es la tasa efectiva en el ejemplo ($6,800 sobre $50,000)?', o: ['6.8%', '13.6%', '22%', '10%'], a: 1, why: '$6,800 entre $50,000 es 13.6%.' },
+        { p: 'La tasa marginal es la tasa sobre:', o: ['Tu último dólar', 'Tu reembolso', 'Tus ahorros', 'Tu primer dólar'], a: 0, why: 'Tu tasa marginal es la tasa sobre tu último dólar.' },
+        { p: '¿Por qué la tasa efectiva siempre es menor que la marginal?', o: ['Es una estimación', 'Cuenta los reembolsos', 'Las capas más bajas se gravan con tasas más bajas', 'Ignora los impuestos'], a: 2, why: 'Tu ingreso se divide en capas, y las capas más bajas se gravan con tasas más bajas, lo que reduce el promedio.' },
+        { p: 'Un aumento te lleva a un tramo más alto. ¿Qué pasa con tu pago neto?', o: ['Se duplica', 'Se queda igual', 'Baja', 'Sigue subiendo, porque solo los dólares extra se gravan más'], a: 3, why: 'Un aumento nunca puede reducir tu pago neto por culpa de los tramos.' },
+        { p: '¿Cada cuánto se ajustan los umbrales de los tramos?', o: ['Solo cuando lo pides', 'Cada 50 años', 'Nunca', 'Cada año por inflación'], a: 3, why: 'Los umbrales se ajustan cada año por inflación, así que revisa el sitio del IRS para las cifras actuales.' }
       ]
     },
     'taxes-4': {
@@ -893,7 +1089,14 @@
       quiz: [
         { p: '¿Qué reduce una deducción?', o: ['Tu ingreso sujeto a impuestos', 'Tu impuesto directamente', 'Tu pago bruto', 'Tu puntaje de crédito'], a: 0, why: 'Las deducciones bajan el ingreso que se grava.' },
         { p: 'Un crédito fiscal de $500 reduce tu cuenta de impuestos en…', o: ['$50', '$125', '$500', '$1,000'], a: 2, why: 'Los créditos se restan directamente del impuesto que debes.' },
-        { p: '¿Cuál es la deducción estándar de 2026 para una persona soltera?', o: ['$6,000', '$12,000', '$16,100', '$32,200'], a: 2, why: '$16,100 es la cifra de 2026 para personas solteras.' }
+        { p: '¿Cuál es la deducción estándar de 2026 para una persona soltera?', o: ['$6,000', '$12,000', '$16,100', '$32,200'], a: 2, why: '$16,100 es la cifra de 2026 para personas solteras.' },
+        { p: '¿Qué reduce una deducción?', o: ['La factura de impuestos dólar por dólar', 'Tu cheque de pago', 'El ingreso sobre el que pagas impuestos', 'Tu puntaje de crédito'], a: 2, why: 'Una deducción reduce el ingreso sobre el que se te cobran impuestos.' },
+        { p: '¿Qué reduce un crédito fiscal?', o: ['El impuesto que debes, dólar por dólar', 'Solo tu reembolso', 'Nada', 'Solo tu ingreso'], a: 0, why: 'Un crédito fiscal reduce el impuesto que debes dólar por dólar.' },
+        { p: 'En el ejemplo, un ingreso de $40,000 menos la deducción estándar de $16,100 deja:', o: ['$56,100', '$40,000', '$23,900', '$16,100'], a: 2, why: '$40,000 menos $16,100 son $23,900 de ingreso gravable.' },
+        { p: 'Deducción estándar de 2026 para parejas casadas que declaran juntas:', o: ['$24,500', '$32,200', '$16,100', '$7,500'], a: 1, why: 'Para 2026, la deducción estándar es de $32,200 para parejas casadas que declaran juntas.' },
+        { p: '¿Por qué un crédito de $500 vale más que una deducción de $500?', o: ['Las deducciones son más grandes', 'Son iguales', 'Los créditos pagan impuestos', 'El crédito ahorra $500 y la deducción solo una parte'], a: 3, why: 'Una deducción ahorra entre $50 y $120 según tu tramo, mientras que un crédito ahorra exactamente $500.' },
+        { p: '¿Qué crédito ayuda con los costos universitarios?', o: ['FICA', 'La deducción estándar', 'El Crédito de Oportunidad Estadounidense', 'Un W-4'], a: 2, why: 'Los créditos de educación, como el Crédito de Oportunidad Estadounidense, pueden ayudar con los costos universitarios.' },
+        { p: '¿Cuál es el error de pagarle a un preparador para encontrar créditos?', o: ['Quizás puedas reclamarlos tú mismo gratis', 'Los créditos siempre se niegan', 'Los preparadores son ilegales', 'Debes más'], a: 0, why: 'Empieza con las opciones oficiales de declaración gratuita en vez de pagar por créditos que podrías reclamar tú mismo.' }
       ]
     },
     'investing-1': {
@@ -924,7 +1127,14 @@
       quiz: [
         { p: '¿Qué le hace la inflación al efectivo con el tiempo?', o: ['Aumenta lo que compra', 'Reduce lo que compra', 'Nada', 'Lo duplica'], a: 1, why: 'El aumento de los precios reduce el poder adquisitivo.' },
         { p: 'Invertir es más adecuado para dinero que…', o: ['Necesitas el próximo mes', 'No vas a necesitar durante muchos años', 'Le debes a alguien', 'Quieres gastar esta semana'], a: 1, why: 'El tiempo ayuda a suavizar las subidas y bajadas.' },
-        { p: '¿Cuál es un orden común de prioridades?', o: ['Invertir y luego armar un fondo de emergencia', 'Fondo de emergencia, deudas con intereses altos y luego invertir', 'Solo invertir', 'Solo ahorrar'], a: 1, why: 'Un colchón evita ventas forzadas.' }
+        { p: '¿Cuál es un orden común de prioridades?', o: ['Invertir y luego armar un fondo de emergencia', 'Fondo de emergencia, deudas con intereses altos y luego invertir', 'Solo invertir', 'Solo ahorrar'], a: 1, why: 'Un colchón evita ventas forzadas.' },
+        { p: '¿Qué es la inflación?', o: ['Un impuesto sobre los ahorros', 'Una caída de precios', 'El aumento lento de los precios con el tiempo', 'Un cargo bancario'], a: 2, why: 'La inflación es el aumento lento de los precios con el tiempo.' },
+        { p: 'Si tu dinero gana menos que la inflación, ¿qué pasa?', o: ['No cambia nada', 'Se duplica', 'Compra más cada año', 'Compra menos cada año'], a: 3, why: 'Compra menos cada año, aunque el número en tu cuenta parezca estable.' },
+        { p: 'En el ejemplo, $1,000 con una inflación del 3% compran aproximadamente cuánto después de 10 años?', o: ['$744', '$1,000', '$500', '$1,300'], a: 0, why: 'En 10 años compra cerca de $744, perdiendo unos $256 por la inflación.' },
+        { p: 'Cuando inviertes, tú:', o: ['Solo le prestas a un amigo', 'Eres dueño de una parte de algo que puede crecer', 'Abres una cuenta de cheques', 'Pagas un impuesto'], a: 1, why: 'Cuando inviertes, eres dueño de una parte de algo que puede crecer, como una empresa.' },
+        { p: '¿Qué afirmación sobre invertir es correcta?', o: ['Nunca pierde', 'Está garantizado', 'Siempre crece cada año', 'No crece en línea recta y no tiene garantía'], a: 3, why: 'Las inversiones diversificadas históricamente han crecido más rápido que la inflación, aunque no en línea recta y nunca con garantía.' },
+        { p: 'El dinero que necesitarás pronto pertenece a:', o: ['Acciones', 'Cripto', 'Una sola empresa', 'Ahorros'], a: 3, why: 'Invertir es para dinero que no necesitarás en años. El dinero que necesitas pronto pertenece a los ahorros.' },
+        { p: '¿Por qué poner primero el fondo de emergencia?', o: ['Gana más que las acciones', 'Las inversiones son ilegales', 'Los bancos lo exigen', 'Un imprevisto no te obligará a vender inversiones en mal momento'], a: 3, why: 'Así, un imprevisto no te obliga a vender inversiones en un mal momento.' }
       ]
     },
     'investing-2': {
@@ -955,7 +1165,14 @@
       quiz: [
         { p: '¿Qué posees cuando compras una acción?', o: ['Un préstamo a una empresa', 'Una parte de una empresa', 'Una cuenta de ahorros', 'Un crédito fiscal'], a: 1, why: 'Las acciones representan propiedad.' },
         { p: '¿Qué es un bono?', o: ['Un préstamo que haces y que paga intereses', 'Una parte de propiedad', 'Un cargo bancario', 'Un tipo de impuesto'], a: 0, why: 'Quienes tienen bonos son prestamistas.' },
-        { p: '¿Por qué muchos principiantes prefieren los fondos?', o: ['Garantizan ganancias', 'Reparten el dinero entre muchas inversiones', 'No tienen riesgo', 'Evitan impuestos'], a: 1, why: 'Repartir reduce el daño de cualquier fracaso individual.' }
+        { p: '¿Por qué muchos principiantes prefieren los fondos?', o: ['Garantizan ganancias', 'Reparten el dinero entre muchas inversiones', 'No tienen riesgo', 'Evitan impuestos'], a: 1, why: 'Repartir reduce el daño de cualquier fracaso individual.' },
+        { p: 'Una acción es:', o: ['Un impuesto', 'Un préstamo a una empresa', 'Una pequeña parte de propiedad de una empresa', 'Una cuenta bancaria'], a: 2, why: 'Una acción es una pequeña parte de propiedad de una empresa.' },
+        { p: 'En comparación con los bonos, las acciones generalmente tienen:', o: ['Menor rendimiento y sin altibajos', 'Ningún riesgo', 'Rendimiento garantizado', 'Mayor rendimiento potencial y más altibajos'], a: 3, why: 'Las acciones tienen mayor rendimiento potencial y mayores altibajos.' },
+        { p: 'Un bono es:', o: ['Un cargo', 'Una cuenta de ahorros', 'Una parte de una empresa', 'Un préstamo que haces a una empresa o gobierno'], a: 3, why: 'Un bono es un préstamo que haces a una empresa o a un gobierno.' },
+        { p: '¿Qué recibes de un bono?', o: ['Un producto gratis', 'Intereses y tu dinero de vuelta al final del plazo', 'Nada', 'Solo una parte de las ganancias'], a: 1, why: 'Recibes intereses y recuperas tu dinero al final del plazo.' },
+        { p: '¿Qué es un fondo?', o: ['Un conjunto de dinero de muchos inversionistas que compra muchas inversiones', 'Una cuenta de cheques', 'Un solo préstamo', 'Una sola acción'], a: 0, why: 'Un fondo reúne dinero de muchos inversionistas para comprar muchas acciones, bonos o ambos.' },
+        { p: '¿Por qué importa menos que una empresa quiebre dentro de un fondo?', o: ['El fondo está garantizado', 'Eres dueño de una pequeña parte de todo lo que contiene', 'El fondo no tiene empresas', 'El banco te devuelve el dinero'], a: 1, why: 'Eres dueño de una pequeña parte de todo lo que hay dentro.' },
+        { p: '¿Por qué que te guste una marca no es razón para poner todo en ella?', o: ['Las marcas son ilegales', 'Que te guste una marca no significa que sea una buena inversión', 'Las marcas nunca crecen', 'Las marcas no tienen acciones'], a: 1, why: 'Poner todo en una sola empresa porque te gustan sus productos es un error.' }
       ]
     },
     'investing-3': {
@@ -986,7 +1203,14 @@
       quiz: [
         { p: '¿Qué es la diversificación?', o: ['Comprar una sola acción excelente', 'Repartir el dinero entre muchas inversiones', 'Evitar todo riesgo', 'Vender por pánico'], a: 1, why: 'Reduce el daño de cualquier fracaso individual.' },
         { p: '¿Qué intenta hacer un fondo indexado?', o: ['Superar a todos los inversionistas', 'Igualar un índice del mercado', 'Garantizar una ganancia', 'Evitar todas las comisiones'], a: 1, why: 'Sigue un índice como el S&P 500.' },
-        { p: '¿Por qué importan las comisiones?', o: ['No importan', 'Reducen tus rendimientos cada año', 'Aumentan tus rendimientos', 'Solo se aplican a los bonos'], a: 1, why: 'Porcentajes pequeños se convierten en costos grandes con el tiempo.' }
+        { p: '¿Por qué importan las comisiones?', o: ['No importan', 'Reducen tus rendimientos cada año', 'Aumentan tus rendimientos', 'Solo se aplican a los bonos'], a: 1, why: 'Porcentajes pequeños se convierten en costos grandes con el tiempo.' },
+        { p: '¿Qué significa diversificación?', o: ['Evitar todo riesgo', 'Comprar una sola acción', 'Repartir tu dinero entre muchas inversiones', 'Tener solo efectivo'], a: 2, why: 'La diversificación significa repartir tu dinero para que ninguna inversión pueda hundirte.' },
+        { p: '¿Qué es el S&P 500?', o: ['Solo un tipo de bono', 'Un solo banco', 'Un índice que sigue a unas 500 grandes empresas de EE. UU.', 'Un formulario de impuestos'], a: 2, why: 'El S&P 500 sigue a unas 500 grandes empresas de EE. UU.' },
+        { p: '¿Qué muestra la razón de gastos?', o: ['Tu ganancia', 'Una comisión anual expresada como porcentaje', 'El saldo de tu cuenta', 'Un impuesto'], a: 1, why: 'Todo fondo cobra una razón de gastos, una comisión anual expresada como porcentaje.' },
+        { p: 'Con $10,000, una razón de gastos de 1.00% cuesta cuánto al año?', o: ['$5', '$50', '$100', '$1,000'], a: 2, why: 'El 1.00% de $10,000 son $100, frente a $5 con 0.05%.' },
+        { p: '¿Cuál es la diferencia en comisiones entre 0.05% y 1.00% sobre $10,000?', o: ['$100', '$5', '$1,000', '$95'], a: 3, why: '$100 menos $5 son $95 cada año.' },
+        { p: '¿Por qué los costos bajos son una "ventaja segura"?', o: ['No puedes controlar el mercado pero sí lo que pagas', 'Los costos nunca importan', 'Los mercados siempre suben', 'Las comisiones siempre son cero'], a: 0, why: 'No puedes controlar lo que hace el mercado, pero sí lo que pagas.' },
+        { p: 'Dos fondos tienen las mismas empresas. ¿Estás diversificado?', o: ['Solo si ambos son fondos indexados', 'No, tener las mismas empresas dos veces no es diversificar', 'Sí, siempre', 'Sí, el doble'], a: 1, why: 'Dos fondos que tienen las mismas empresas no están diversificados.' }
       ]
     },
     'investing-4': {
@@ -1015,7 +1239,14 @@
       quiz: [
         { p: '¿Qué hace poderoso al crecimiento compuesto?', o: ['Los rendimientos ganan sus propios rendimientos', 'Evita todo riesgo', 'Está libre de impuestos', 'Está garantizado'], a: 0, why: 'El crecimiento se construye sobre el crecimiento anterior.' },
         { p: 'Con la Regla del 72, ¿cuánto tarda en duplicarse con 8%?', o: ['Unos 5 años', 'Unos 9 años', 'Unos 14 años', 'Unos 20 años'], a: 1, why: '72 dividido entre 8 es 9.' },
-        { p: '¿Por qué importa empezar temprano?', o: ['Los bancos lo premian', 'Hay más años para que trabaje la capitalización', 'Baja las comisiones', 'Evita la inflación'], a: 1, why: 'La mayor parte del crecimiento llega en los últimos años.' }
+        { p: '¿Por qué importa empezar temprano?', o: ['Los bancos lo premian', 'Hay más años para que trabaje la capitalización', 'Baja las comisiones', 'Evita la inflación'], a: 1, why: 'La mayor parte del crecimiento llega en los últimos años.' },
+        { p: '$1,000 ganan 7% en un año. ¿Cuánto tienes?', o: ['$1,007', '$1,070', '$1,700', '$7,000'], a: 1, why: '$1,000 más 7% son $1,070.' },
+        { p: 'El año siguiente ganas 7% sobre:', o: ['Solo $70', '$1,070, no solo sobre $1,000', 'Solo $1,000', 'Nada'], a: 1, why: 'Eso es la capitalización: ganas rendimientos sobre tus rendimientos anteriores.' },
+        { p: 'En el ejemplo, $1,000 al 7% crecen a cerca de cuánto después de 20 años?', o: ['$3,870', '$2,400', '$7,612', '$1,967'], a: 0, why: 'Después de 20 años son unos $3,870.' },
+        { p: '¿Cuándo llega la mayor parte del crecimiento?', o: ['En el primer año', 'No llega', 'En los últimos años', 'Por igual cada año'], a: 2, why: 'La mayor parte del crecimiento llega en los últimos años.' },
+        { p: 'Con la Regla del 72, ¿cuánto tarda en duplicarse al 6%?', o: ['Unos 72 años', 'Unos 6 años', 'Unos 12 años', 'Unos 20 años'], a: 2, why: '72 dividido entre 6 son 12 años.' },
+        { p: 'Con la Regla del 72, ¿cuánto tarda en duplicarse al 9%?', o: ['Unos 8 años', 'Unos 9 años', 'Unos 6 años', 'Unos 12 años'], a: 0, why: '72 dividido entre 9 son 8 años.' },
+        { p: 'El 7% del ejemplo es:', o: ['Una tasa de impuestos', 'Una tasa bancaria', 'Una ilustración, no una promesa', 'Una garantía'], a: 2, why: 'Los rendimientos reales varían de un año a otro, y el 7% es solo una ilustración.' }
       ]
     },
     'investing-5': {
@@ -1046,7 +1277,14 @@
       quiz: [
         { p: 'El dinero que necesitas en dos años normalmente debe estar…', o: ['Todo en acciones', 'En inversiones más seguras, como ahorros', 'En una sola empresa', 'En criptomonedas'], a: 1, why: 'Los plazos cortos no dejan tiempo para recuperarse de una caída.' },
         { p: '¿Qué es el horizonte de tiempo?', o: ['Cuánto falta para que necesites el dinero', 'El horario de apertura del mercado de valores', 'Tu edad', 'La comisión del fondo'], a: 0, why: 'Guía cuánto riesgo asumir.' },
-        { p: '¿Por qué puede hacer daño vender por pánico?', o: ['Fija una pérdida', 'Solo sube los impuestos', 'Cierra tu cuenta', 'Garantiza una ganancia'], a: 0, why: 'Una caída solo se vuelve pérdida permanente cuando vendes.' }
+        { p: '¿Por qué puede hacer daño vender por pánico?', o: ['Fija una pérdida', 'Solo sube los impuestos', 'Cierra tu cuenta', 'Garantiza una ganancia'], a: 0, why: 'Una caída solo se vuelve pérdida permanente cuando vendes.' },
+        { p: 'Invertir implica riesgo. ¿Cuál es el objetivo?', o: ['Asumir la cantidad adecuada para tu situación', 'Asumir el máximo posible', 'Ignorarlo', 'Evitar todo riesgo'], a: 0, why: 'El objetivo no es evitar el riesgo sino asumir la cantidad adecuada para tu situación.' },
+        { p: '¿Qué significa la volatilidad en los mercados?', o: ['Que nunca se mueven', 'Que son fijos', 'Que solo suben', 'Que suben y bajan'], a: 3, why: 'Los mercados suben y bajan, y las acciones pueden caer bruscamente en un solo año.' },
+        { p: 'Un horizonte de tiempo más largo te permite:', o: ['Tener solo efectivo', 'Evitar invertir', 'Tener más acciones, porque tienes tiempo para recuperarte', 'Pagar menos impuestos'], a: 2, why: 'Cuanto más largo es tu horizonte, más tiempo tienes para recuperarte de una caída.' },
+        { p: 'El dinero que necesitarás en 5 a 10 años encaja mejor en:', o: ['Solo cripto', 'Solo una acción', 'Solo una cuenta de ahorros', 'Una mezcla de acciones y bonos'], a: 3, why: 'En el ejemplo de la lección, de 5 a 10 años encaja con una mezcla de acciones y bonos.' },
+        { p: '¿Qué es la tolerancia al riesgo?', o: ['Tu tramo de impuestos', 'Cuánto ganas', 'Cómo manejas ver bajar tu saldo', 'Tu puntaje de crédito'], a: 2, why: 'La tolerancia al riesgo es cómo manejas ver bajar tu saldo.' },
+        { p: '¿Por qué un plan que te hace vender por pánico es peor que uno más tranquilo?', o: ['Vender por pánico es gratis', 'Los planes tranquilos tienen rendimientos garantizados', 'Vender tras una caída convierte una pérdida temporal en permanente', 'Baja las comisiones'], a: 2, why: 'Vender tras una caída convierte una pérdida temporal en una permanente.' },
+        { p: '¿Por qué revisar tu saldo a diario es un error?', o: ['Tiene un costo', 'Es ilegal', 'Baja tu saldo', 'Suele causar estrés y decisiones impulsivas'], a: 3, why: 'Revisar con frecuencia tiende a causar estrés y decisiones impulsivas.' }
       ]
     },
     'retirement-1': {
@@ -1077,7 +1315,14 @@
       quiz: [
         { p: '¿Qué es la igualación del empleador?', o: ['Una cuenta de impuestos', 'Dinero extra que tu empleador agrega cuando aportas', 'Un préstamo', 'Un cargo'], a: 1, why: 'Es una forma de pago adicional por ahorrar.' },
         { p: '¿Cuál es el límite de aportes del empleado al 401(k) en 2026?', o: ['$7,500', '$16,100', '$24,500', '$50,000'], a: 2, why: '$24,500 es el límite del empleado en 2026.' },
-        { p: '¿Qué significa la adquisición de derechos (vesting)?', o: ['Retirar antes de tiempo', 'El tiempo necesario para que los aportes del empleador sean totalmente tuyos', 'Un crédito fiscal', 'Un tipo de fondo'], a: 1, why: 'Los calendarios de vesting premian que te quedes con el empleador.' }
+        { p: '¿Qué significa la adquisición de derechos (vesting)?', o: ['Retirar antes de tiempo', 'El tiempo necesario para que los aportes del empleador sean totalmente tuyos', 'Un crédito fiscal', 'Un tipo de fondo'], a: 1, why: 'Los calendarios de vesting premian que te quedes con el empleador.' },
+        { p: '¿Qué es un 401(k)?', o: ['Una cuenta de cheques', 'Una cuenta de jubilación ofrecida a través de un empleador', 'Un formulario de impuestos', 'Una tarjeta de crédito'], a: 1, why: 'Un 401(k) es una cuenta de jubilación ofrecida a través de un empleador.' },
+        { p: 'Con un 401(k) tradicional, ¿cuándo pagas impuesto sobre la renta de ese dinero?', o: ['Solo cuando aportas', 'Cuando lo retiras en la jubilación', 'Nunca', 'Todos los meses'], a: 1, why: 'Los aportes salen antes del impuesto sobre la renta ahora, y pagas impuesto cuando retiras en la jubilación.' },
+        { p: 'En el ejemplo (igualación del 100% hasta el 4% con un sueldo de $40,000), ¿cuánto añade el empleador?', o: ['$800', '$1,600', '$3,200', '$4,000'], a: 1, why: 'El 4% de $40,000 son $1,600, y el empleador lo iguala con otros $1,600.' },
+        { p: '¿Por qué es tan valiosa la igualación del empleador?', o: ['Es compensación extra por ahorrar', 'Baja tu salario', 'Es un préstamo', 'Es un cargo'], a: 0, why: 'La igualación es compensación extra por ahorrar, así que no aprovecharla deja parte de tu pago sin cobrar.' },
+        { p: '¿Qué significa que la igualación se adquiera con el tiempo (vesting)?', o: ['Se grava dos veces', 'Debes devolverla', 'Desaparece cada año', 'Quizás debas permanecer cierto periodo para conservarla'], a: 3, why: 'Las igualaciones suelen adquirirse con el tiempo, lo que significa que quizás debas permanecer cierto periodo para conservarlas.' },
+        { p: '¿Qué suele pasar si retiras antes de los 59 años y medio?', o: ['Nada', 'Una igualación del empleador', 'Impuestos y una multa, con pocas excepciones', 'Un bono'], a: 2, why: 'Retirar antes de los 59 años y medio suele provocar impuestos y una multa, con algunas excepciones.' },
+        { p: '¿Por qué es un error omitir el 401(k) porque la jubilación parece lejana?', o: ['Los empleadores cancelan la igualación', 'Tus primeros años tienen más tiempo para crecer', 'La jubilación nunca llega', 'Es ilegal'], a: 1, why: 'Tus primeros años tienen más tiempo para crecer.' }
       ]
     },
     'retirement-2': {
@@ -1108,7 +1353,14 @@
       quiz: [
         { p: '¿Cómo se gravan las IRA Roth?', o: ['Se gravan al retirar', 'Los aportes ya pagaron impuestos y los retiros calificados están libres de impuestos', 'Nunca pagan impuestos por nada', 'Se gravan dos veces'], a: 1, why: 'Pagas el impuesto ahora y lo evitas después.' },
         { p: '¿Cuándo puede ser especialmente atractiva una Roth?', o: ['Cuando esperas que tus ingresos suban', 'Cuando no tienes ingresos', 'Cuando estás jubilado', 'Nunca'], a: 0, why: 'Pagar impuestos con una tasa menor ahora puede superar pagar una tasa mayor después.' },
-        { p: '¿Cuál es el límite de aportes a la IRA en 2026?', o: ['$2,000', '$5,000', '$7,500', '$24,500'], a: 2, why: '$7,500 es el límite de 2026.' }
+        { p: '¿Cuál es el límite de aportes a la IRA en 2026?', o: ['$2,000', '$5,000', '$7,500', '$24,500'], a: 2, why: '$7,500 es el límite de 2026.' },
+        { p: '¿Qué es una IRA?', o: ['Solo un plan del empleador', 'Una tarjeta de crédito', 'Un préstamo bancario', 'Una cuenta de jubilación individual que abres tú mismo'], a: 3, why: 'Una IRA es una cuenta de jubilación individual que abres tú mismo, sin necesidad de un empleador.' },
+        { p: '¿Cómo se grava una IRA tradicional?', o: ['Nunca se grava', 'Tributas ahora, libre de impuestos después', 'Se grava cada mes', 'Beneficio fiscal ahora, tributas al retirar'], a: 3, why: 'Los aportes pueden ser deducibles ahora, y pagas impuesto sobre la renta cuando retiras.' },
+        { p: '¿Cómo se grava una Roth IRA?', o: ['Se grava en cada operación', 'Nunca se grava', 'Tributas ahora, los retiros calificados son libres de impuestos', 'Beneficio fiscal ahora, tributas después'], a: 2, why: 'Aportas dinero sobre el que ya pagaste impuestos, y los retiros calificados no pagan impuestos.' },
+        { p: '¿Por qué una Roth puede convenirle a quien espera ganar más después?', o: ['No tiene reglas', 'Elimina el riesgo', 'Garantiza rendimientos', 'Paga impuestos a la tasa más baja de hoy'], a: 3, why: 'Pagar impuestos a la tasa más baja de hoy mediante una Roth suele tener sentido si esperas ganar más.' },
+        { p: '¿Cuál es el límite de aporte a una IRA en 2026?', o: ['$24,500', '$50,000', '$7,500', '$2,500'], a: 2, why: 'Para 2026, puedes aportar hasta $7,500 a una IRA, contando todas tus IRA juntas.' },
+        { p: '¿Qué necesitas para aportar a una IRA?', o: ['Ingresos del trabajo al menos iguales a lo que aportas', 'Un saldo grande', 'Una pareja', 'Un título universitario'], a: 0, why: 'También necesitas ingresos del trabajo al menos iguales a lo que aportas.' },
+        { p: '¿Cuál es el error de abrir una IRA y no hacer nada más?', o: ['Las IRA caducan', 'Las IRA son dinero gratis', 'La cuenta es solo un contenedor, así que debes elegir inversiones', 'Las IRA pierden todo su valor'], a: 2, why: 'La cuenta es solo un contenedor. Debes elegir inversiones dentro de ella.' }
       ]
     },
     'retirement-3': {
@@ -1137,7 +1389,14 @@
       quiz: [
         { p: 'Para estimar una meta con la regla del 4%, multiplicas los gastos anuales por…', o: ['10', '15', '25', '50'], a: 2, why: 'Dividir entre 4% es lo mismo que multiplicar por 25.' },
         { p: '¿Está garantizado que la regla del 4% funcione?', o: ['Sí, siempre', 'No, es una regla práctica', 'Solo en Estados Unidos', 'Solo para bonos'], a: 1, why: 'Es una guía basada en la historia.' },
-        { p: '¿Cuál es una respuesta sana ante una meta grande?', o: ['No hacer nada', 'Empezar poco a poco y subir los aportes con el tiempo', 'Endeudarte', 'Esperar un aumento'], a: 1, why: 'Los aportes constantes y la capitalización hacen gran parte del trabajo.' }
+        { p: '¿Cuál es una respuesta sana ante una meta grande?', o: ['No hacer nada', 'Empezar poco a poco y subir los aportes con el tiempo', 'Endeudarte', 'Esperar un aumento'], a: 1, why: 'Los aportes constantes y la capitalización hacen gran parte del trabajo.' },
+        { p: '¿Qué parte de tu gasto actual podrías necesitar en la jubilación?', o: ['Aproximadamente de 70% a 80%', '10%', '0%', '200%'], a: 0, why: 'Una estimación común es aproximadamente de 70% a 80% de lo que gastas ahora, aunque varía mucho.' },
+        { p: '¿Qué sugiere la regla del 4%?', o: ['Ahorrar 4% de tu sueldo para siempre', 'Pagar 4% de impuestos', 'Retirar cerca del 4% el primer año y luego ajustar por inflación', 'Ganar 4% de interés'], a: 2, why: 'Puedes retirar cerca del 4% de tus ahorros el primer año y luego ajustar por inflación.' },
+        { p: 'La regla del 4% busca que el dinero dure unos:', o: ['30 años', '100 años', '5 años', '1 año'], a: 0, why: 'El dinero debería durar unos 30 años.' },
+        { p: 'Un gasto anual de $60,000 por 25 es:', o: ['$600,000', '$1,200,000', '$1,500,000', '$2,400,000'], a: 2, why: '$60,000 por 25 son $1,500,000.' },
+        { p: '¿Cómo debes tratar el Seguro Social?', o: ['Como todo tu plan', 'Como un extra sobre tus propios ahorros', 'Como un préstamo', 'Solo como impuestos'], a: 1, why: 'El Seguro Social reemplazará parte de tus ingresos, pero no es un plan completo.' },
+        { p: 'La regla del 4% es:', o: ['Una guía, no una garantía', 'Un impuesto', 'Una ley', 'Una tasa bancaria'], a: 0, why: 'La regla del 4% es una guía, no una garantía.' },
+        { p: '¿Por qué un objetivo grande no es razón para no hacer nada?', o: ['Los objetivos no importan', 'Es imposible', 'Los aportes, la igualación y la capitalización hacen parte del trabajo', 'No puedes ahorrar'], a: 2, why: 'La cifra parece enorme, pero se reparte en décadas y varias cosas hacen parte del trabajo.' }
       ]
     },
     'retirement-4': {
@@ -1165,7 +1424,14 @@
       quiz: [
         { p: '¿Por qué la persona que empieza a los 20 termina con mucho más?', o: ['Gana más', 'Su dinero tiene diez años más para capitalizarse', 'No paga impuestos', 'Evita comisiones'], a: 1, why: 'El tiempo extra deja que el crecimiento se construya sobre sí mismo.' },
         { p: '¿Cuál es una buena respuesta si empiezas tarde?', o: ['Rendirte', 'Empezar ya y aportar lo que puedas', 'Esperar unos años', 'Endeudarte'], a: 1, why: 'Cada año de demora cuesta más.' },
-        { p: '¿Están garantizadas las cifras del ejemplo?', o: ['Sí', 'No, los rendimientos varían', 'Solo en cuentas Roth', 'Solo en 401(k)'], a: 1, why: 'Las cifras son ilustraciones.' }
+        { p: '¿Están garantizadas las cifras del ejemplo?', o: ['Sí', 'No, los rendimientos varían', 'Solo en cuentas Roth', 'Solo en 401(k)'], a: 1, why: 'Las cifras son ilustraciones.' },
+        { p: '¿Cuál es la única diferencia entre los dos ahorradores?', o: ['Uno tiene un título', 'Uno ahorra más cada mes', 'Uno empieza diez años antes', 'Uno gana más'], a: 2, why: 'Ahorran lo mismo cada mes, y la única diferencia son diez años.' },
+        { p: '¿Cuánto tiene aproximadamente a los 65 quien empieza a los 20 en el ejemplo?', o: ['$400,000', '$760,000', '$24,000', '$360,000'], a: 1, why: 'Empezar a los 20 durante 45 años crece a cerca de $760,000 en la ilustración.' },
+        { p: '¿Cuánto tiene aproximadamente a los 65 quien empieza a los 30?', o: ['$24,000', '$760,000', '$400,000', '$360,000'], a: 3, why: 'Empezar a los 30 durante 35 años crece a cerca de $360,000.' },
+        { p: '¿Cuál es el costo de esperar diez años en el ejemplo?', o: ['Cerca de $0', 'Cerca de $400,000', 'Cerca de $10,000', 'Cerca de $24,000'], a: 1, why: 'La diferencia entre ambos es de cerca de $400,000.' },
+        { p: '¿Por qué quien empezó a los 20 terminó con más del doble?', o: ['Pagó menos impuestos', 'Ahorró el doble cada mes', 'Tenía un sueldo más alto', 'La década extra de capitalización hizo el trabajo'], a: 3, why: 'Depositó solo $24,000 más, pero la década extra de capitalización hizo el trabajo.' },
+        { p: '¿Qué puedes hacer si empiezas más tarde?', o: ['Aportar más, trabajar más años, o ambas', 'Rendirte', 'Dejar de ahorrar', 'Pedir prestado'], a: 0, why: 'Si empiezas más tarde, puedes aportar más, trabajar más años o ambas.' },
+        { p: '¿Qué afirmación es cierta?', o: ['Una cantidad pequeña que empieza temprano puede superar una grande que empieza tarde', 'Solo importan las cantidades grandes', 'Empezar temprano cuesta más', 'El tiempo no importa'], a: 0, why: 'Una cantidad pequeña que empieza temprano puede superar a una grande que empieza tarde.' }
       ]
     },
     'insurance-1': {
@@ -1196,7 +1462,14 @@
       quiz: [
         { p: '¿Qué es un deducible?', o: ['Tu pago mensual', 'Lo que pagas antes de que el seguro empiece a compartir los costos', 'Una tarifa fija por visita', 'Un crédito fiscal'], a: 1, why: 'Cubres los costos hasta el deducible primero.' },
         { p: '¿Qué es una prima?', o: ['El precio mensual del plan', 'Una tarifa por visita', 'El tope anual', 'Un descuento'], a: 0, why: 'Pagas las primas uses o no la atención.' },
-        { p: '¿Por qué quedarse dentro de la red?', o: ['Cuesta menos', 'Lo exige la ley', 'Es más rápido', 'Evita impuestos'], a: 0, why: 'Los proveedores de la red cobran tarifas negociadas más bajas.' }
+        { p: '¿Por qué quedarse dentro de la red?', o: ['Cuesta menos', 'Lo exige la ley', 'Es más rápido', 'Evita impuestos'], a: 0, why: 'Los proveedores de la red cobran tarifas negociadas más bajas.' },
+        { p: 'Un copago es:', o: ['Una tarifa fija por una visita o receta', 'Un porcentaje después del deducible', 'El precio mensual del plan', 'El máximo anual'], a: 0, why: 'Un copago es una tarifa fija por una visita o una receta.' },
+        { p: 'El coseguro es:', o: ['El porcentaje que pagas después del deducible', 'Un impuesto', 'Una tarifa fija por visita', 'El precio mensual'], a: 0, why: 'El coseguro es el porcentaje que pagas después del deducible.' },
+        { p: 'El máximo de gastos de bolsillo es:', o: ['Tu primera factura', 'Un cargo de receta', 'Tu precio mensual', 'Lo máximo que pagas en un año por la atención cubierta'], a: 3, why: 'Es lo máximo que pagas en un año por la atención cubierta.' },
+        { p: 'En el ejemplo (factura de $3,000, deducible de $1,000, coseguro del 20%), pagas en total:', o: ['$1,400', '$600', '$3,000', '$1,000'], a: 0, why: 'Pagas los primeros $1,000 y luego el 20% de los $2,000 restantes, que son $400, para un total de $1,400.' },
+        { p: 'Una prima baja suele venir con:', o: ['Un deducible alto', 'Sin red', 'Un plan gratis', 'Sin deducible'], a: 0, why: 'El plan más barato cada mes no siempre es el más barato si necesitas atención.' },
+        { p: '¿Por qué importa estar dentro de la red?', o: ['Cancela el deducible', 'Los proveedores de la red cobran tarifas más bajas', 'Lo exige la ley', 'Elimina la prima'], a: 1, why: 'Estar dentro de la red te cuesta menos, mientras que la atención fuera de la red puede costar mucho más o no estar cubierta.' },
+        { p: '¿Hasta qué edad puedes mantenerte generalmente en el plan de tus padres?', o: ['21', '18', '26', '30'], a: 2, why: 'Generalmente puedes permanecer en el plan de tus padres hasta los 26 años.' }
       ]
     },
     'insurance-2': {
@@ -1225,7 +1498,14 @@
       quiz: [
         { p: '¿Qué cubre principalmente el seguro de inquilino?', o: ['El edificio', 'Tus pertenencias y la responsabilidad civil', 'Tu alquiler', 'Tu carro'], a: 1, why: 'El casero asegura el edificio, no tus cosas.' },
         { p: '¿Qué cobertura de auto paga los daños que causas a otros?', o: ['Colisión', 'Integral', 'Responsabilidad civil', 'Asistencia en carretera'], a: 2, why: 'La responsabilidad civil cubre el daño a otros.' },
-        { p: 'Una buena forma de ahorrar en el seguro de auto es…', o: ['No tener cobertura', 'Comparar cotizaciones de varias aseguradoras', 'Comprar la primera oferta', 'Mentir en el formulario'], a: 1, why: 'Los precios varían mucho entre compañías.' }
+        { p: 'Una buena forma de ahorrar en el seguro de auto es…', o: ['No tener cobertura', 'Comparar cotizaciones de varias aseguradoras', 'Comprar la primera oferta', 'Mentir en el formulario'], a: 1, why: 'Los precios varían mucho entre compañías.' },
+        { p: '¿Qué cubre el seguro de tu casero?', o: ['Tu salud', 'Tus pertenencias', 'El edificio, no tus cosas', 'Tu carro'], a: 2, why: 'El seguro de tu casero cubre el edificio, no tus cosas.' },
+        { p: '¿Con qué ayuda la cobertura de responsabilidad del seguro de inquilino?', o: ['Tu alquiler', 'Si alguien se lesiona en tu hogar', 'La reparación de tu carro', 'Tu puntaje de crédito'], a: 1, why: 'El seguro de inquilino incluye cobertura de responsabilidad si alguien se lesiona en tu hogar.' },
+        { p: 'La cobertura de responsabilidad paga:', o: ['Tus visitas al médico', 'El robo de tu carro', 'Los daños a tu propio carro', 'Daños o lesiones que causas a otros'], a: 3, why: 'La responsabilidad paga los daños o lesiones que causas a otros.' },
+        { p: 'Tu carro se daña por la caída de un árbol. ¿Qué cobertura ayuda?', o: ['Seguro de inquilino', 'Colisión', 'Cobertura integral', 'Responsabilidad'], a: 2, why: 'La cobertura integral cubre cosas como robo, granizo o la caída de un árbol.' },
+        { p: 'Chocas contra un poste. ¿Qué cobertura paga tu propio carro?', o: ['Colisión', 'Cobertura integral', 'Seguro de inquilino', 'Responsabilidad'], a: 0, why: 'La colisión cubre los daños a tu propio carro en un choque.' },
+        { p: 'Un deducible más alto en el seguro de auto:', o: ['Elimina el riesgo', 'Sube tu prima', 'Baja tu prima pero debes poder pagarlo', 'Es gratis'], a: 2, why: 'Un deducible más alto baja tu prima, pero elige solo uno que puedas pagar con tus ahorros mañana mismo.' },
+        { p: '¿Por qué es un error comprar solo la responsabilidad mínima?', o: ['Es más caro', 'Un accidente grave puede superar los límites mínimos', 'Cubre tu carro', 'Los mínimos son ilegales'], a: 1, why: 'Un accidente grave puede superar los límites mínimos y dejarte debiendo el resto.' }
       ]
     },
     'insurance-3': {
@@ -1254,7 +1534,14 @@
       quiz: [
         { p: '¿Para quién es principalmente el seguro de vida?', o: ['Para ti', 'Para las personas que dependen de tus ingresos', 'Para el banco', 'Para tu empleador'], a: 1, why: 'Reemplaza ingresos para quienes dependen de ti.' },
         { p: '¿Cuál suele ser más barato?', o: ['El temporal', 'El de vida entera', 'Cuestan lo mismo', 'Ninguno'], a: 0, why: 'El temporal cubre un período fijo a un precio menor.' },
-        { p: '¿Cuándo probablemente puedes esperar para comprarlo?', o: ['Cuando alguien depende de tus ingresos', 'Cuando nadie depende de tus ingresos', 'Cuando tienes hijos', 'Cuando eres codeudor de un préstamo'], a: 1, why: 'La necesidad nace de que otras personas dependan de ti.' }
+        { p: '¿Cuándo probablemente puedes esperar para comprarlo?', o: ['Cuando alguien depende de tus ingresos', 'Cuando nadie depende de tus ingresos', 'Cuando tienes hijos', 'Cuando eres codeudor de un préstamo'], a: 1, why: 'La necesidad nace de que otras personas dependan de ti.' },
+        { p: '¿Para quién es el seguro de vida?', o: ['Para ti, mientras estás vivo', 'Para las personas que dependen de tus ingresos', 'Para tu empleador', 'Para tu banco'], a: 1, why: 'No es para ti. Es para las personas que dependen de tus ingresos.' },
+        { p: '¿Quién podría necesitar un seguro de vida?', o: ['Solo los muy ricos', 'Una persona con hijos o un préstamo con cofirmante', 'Alguien sin dependientes', 'Todos automáticamente'], a: 1, why: 'Importa más cuando otros dependen de ti: tu pareja, tus hijos o alguien que quedaría con deudas compartidas.' },
+        { p: 'El seguro de vida temporal te cubre:', o: ['Durante un periodo fijo, como 20 años', 'Para siempre', 'Por un día', 'Solo por accidentes'], a: 0, why: 'El seguro temporal te cubre por un periodo fijo y suele ser mucho más barato.' },
+        { p: 'El seguro de vida entera suele:', o: ['Costar menos que el de término', 'No tener valor en efectivo', 'Costar mucho más y acumular valor en efectivo', 'Durar un año'], a: 2, why: 'El seguro de vida entera dura toda la vida y acumula valor en efectivo, pero cuesta mucho más.' },
+        { p: 'Reemplazar $50,000 al año durante 10 años. ¿Cobertura aproximada?', o: ['$500,000', '$50,000', '$60,000', '$5,000,000'], a: 0, why: '$50,000 por 10 años son aproximadamente $500,000.' },
+        { p: '¿Por qué puede ayudar comprarlo joven y sano?', o: ['Suele asegurar precios más bajos', 'Es gratis', 'Es obligatorio', 'Elimina las primas'], a: 0, why: 'Comprar siendo joven y sano suele asegurar precios más bajos.' },
+        { p: '¿Qué debes hacer antes de comprar una póliza complicada a un vendedor?', o: ['No leerla', 'Comparar opciones y preguntar cuánto cuesta realmente cada una', 'Firmar de inmediato', 'Pagar en efectivo'], a: 1, why: 'Comprar una póliza complicada a alguien que gana comisión es un error. Compara opciones.' }
       ]
     }
   }
