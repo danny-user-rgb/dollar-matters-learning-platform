@@ -103,10 +103,21 @@
 
   /* ---------- live backend (Supabase) ---------- */
   function check(r) { if (r.error) throw r.error; return r.data; }
+  /* Reads are started once per page load and shared, and a write clears what it changes.
+     The session is read from the browser first, so user, progress and activity load in parallel. */
+  var memo = {};
+  function sess() { return memo.sess || (memo.sess = sb.auth.getSession().then(function (r) { return r.data.session; })); }
+  function once(key, fn) {
+    if (memo[key]) return memo[key];
+    var p = memo[key] = fn();
+    p.then(null, function () { if (memo[key] === p) delete memo[key]; });
+    return p;
+  }
+  function forget() { for (var k in memo) delete memo[k]; }
   var Live = {
-    user: function () {
-      return sb.auth.getSession().then(function (r) {
-        var s = r.data.session; if (!s) return null;
+    user: function () { return once('user', function () {
+      return sess().then(function (s) {
+        if (!s) return null;
         var u = s.user;
         return sb.from('profiles').select('*').eq('id', u.id).maybeSingle().then(function (p) {
           var row = p.data || {};
@@ -114,17 +125,18 @@
           return { id: u.id, email: u.email, first: row.first_name || meta.first_name || '', last: row.last_name || '', reminders: row.reminders || DEFAULT_REMINDERS };
         });
       });
-    },
+    }); },
     signUp: function (a) {
       return sb.auth.signUp({ email: a.email.trim(), password: a.password, options: { data: { first_name: a.first }, emailRedirectTo: pageUrl('dashboard') } })
         .then(function (r) { if (r.error) throw r.error; return { needsConfirm: !r.data.session }; });
     },
-    signIn: function (a) { return sb.auth.signInWithPassword({ email: a.email.trim(), password: a.password }).then(function (r) { if (r.error) throw r.error; }); },
-    signOut: function () { return sb.auth.signOut(); },
+    signIn: function (a) { forget(); return sb.auth.signInWithPassword({ email: a.email.trim(), password: a.password }).then(function (r) { if (r.error) throw r.error; }); },
+    signOut: function () { forget(); return sb.auth.signOut(); },
     sendReset: function (email) { return sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: pageUrl('reset-password') }).then(function (r) { if (r.error) throw r.error; }); },
     updatePassword: function (pw) { return sb.auth.updateUser({ password: pw }).then(function (r) { if (r.error) throw r.error; }); },
     verifyPassword: function (pw) { return sb.auth.signInWithPassword({ email: cur.email, password: pw }).then(function (r) { return !r.error; }); },
     updateProfile: function (p) {
+      delete memo.user;
       return sb.from('profiles').upsert({ id: cur.id, first_name: p.first, last_name: p.last }).then(function (r) {
         if (r.error) throw r.error;
         if (p.email && p.email.trim() !== cur.email) {
@@ -133,36 +145,54 @@
         return {};
       });
     },
-    setReminders: function (rem) { return sb.from('profiles').upsert({ id: cur.id, reminders: rem }).then(check); },
+    setReminders: function (rem) { delete memo.user; return sb.from('profiles').upsert({ id: cur.id, reminders: rem }).then(check); },
     deleteAccount: function () { return sb.rpc('delete_my_account').then(function (r) { if (r.error) throw r.error; return sb.auth.signOut(); }); },
-    progress: function () {
-      return sb.from('progress').select('*').eq('user_id', cur.id).then(function (r) {
-        var out = {}; (check(r) || []).forEach(function (x) {
-          out[x.lesson_id] = { best: x.best_score, total: x.total, mastered: x.mastered, viewedAt: x.viewed_at, updatedAt: x.updated_at };
-        }); return out;
+    progress: function () { return once('progress', function () {
+      return sess().then(function (s) {
+        if (!s) return {};
+        return sb.from('progress').select('*').eq('user_id', s.user.id).then(function (r) {
+          var out = {}; (check(r) || []).forEach(function (x) {
+            out[x.lesson_id] = { best: x.best_score, total: x.total, mastered: x.mastered, viewedAt: x.viewed_at, updatedAt: x.updated_at };
+          }); return out;
+        });
       });
-    },
+    }); },
     saveProgress: function (id, row) {
+      delete memo.progress;
       return sb.from('progress').upsert({ user_id: cur.id, lesson_id: id, best_score: row.best, total: row.total, mastered: row.mastered, viewed_at: row.viewedAt, updated_at: row.updatedAt }).then(check);
     },
-    logAnswer: function (id, q, ok) { return sb.from('answers').insert({ user_id: cur.id, lesson_id: id, q: q, correct: !!ok }).then(check); },
-    answers: function () {
-      return sb.from('answers').select('lesson_id,q,correct,at').eq('user_id', cur.id).order('at', { ascending: true }).limit(5000).then(function (r) {
-        return (check(r) || []).map(function (x) { return { id: x.lesson_id, q: x.q, ok: x.correct, at: x.at }; });
+    logAnswer: function (id, q, ok) { delete memo.answers; return sb.from('answers').insert({ user_id: cur.id, lesson_id: id, q: q, correct: !!ok }).then(check); },
+    answers: function () { return once('answers', function () {
+      return sess().then(function (s) {
+        if (!s) return [];
+        return sb.from('answers').select('lesson_id,q,correct,at').eq('user_id', s.user.id).order('at', { ascending: true }).limit(5000).then(function (r) {
+          return (check(r) || []).map(function (x) { return { id: x.lesson_id, q: x.q, ok: x.correct, at: x.at }; });
+        });
       });
-    },
-    activity: function () { return sb.from('activity').select('day').eq('user_id', cur.id).then(function (r) { return (check(r) || []).map(function (x) { return x.day; }); }); },
-    touch: function () { return sb.from('activity').upsert({ user_id: cur.id, day: today() }, { onConflict: 'user_id,day' }).then(check); },
+    }); },
+    activity: function () { return once('activity', function () {
+      return sess().then(function (s) {
+        if (!s) return [];
+        return sb.from('activity').select('day').eq('user_id', s.user.id).then(function (r) { return (check(r) || []).map(function (x) { return x.day; }); });
+      });
+    }); },
+    touch: function () { delete memo.activity; return sb.from('activity').upsert({ user_id: cur.id, day: today() }, { onConflict: 'user_id,day' }).then(check); },
     rating: function (id) { return sb.from('ratings').select('stars').eq('user_id', cur.id).eq('lesson_id', id).maybeSingle().then(function (r) { return (r.data && r.data.stars) || 0; }); },
     setRating: function (id, n) { return sb.from('ratings').upsert({ user_id: cur.id, lesson_id: id, stars: n, updated_at: nowIso() }).then(check); }
   };
 
   var B = live ? Live : Local;
 
+  /* The page stays blank until its data has loaded, so it never shows a half-built layout that then jumps. */
+  var inflight = 0, shown = false;
+  function reveal() { if (shown) return; shown = true; document.documentElement.classList.remove('dm-wait'); }
+  function settle() { setTimeout(function () { if (!inflight) reveal(); }, 0); }
+  function track(p) { inflight++; var d = function () { inflight--; settle(); }; p.then(d, d); return p; }
+
   /* ---------- public API ---------- */
   var DM = {
     live: live, sections: sections, lessons: flat, find: find, available: available, today: today,
-    user: function () { return B.user().then(function (u) { cur = u; return u; }); },
+    user: function () { return track(B.user().then(function (u) { cur = u; return u; })); },
     guard: function () {
       return DM.user().then(function (u) {
         if (!u) { location.replace('./'); return new Promise(function () {}); }
@@ -178,10 +208,10 @@
     updateProfile: function (p) { return B.updateProfile(p); },
     setReminders: function (r) { return B.setReminders(r); },
     deleteAccount: function () { return B.deleteAccount(); },
-    progress: function () { return B.progress(); },
-    activity: function () { return B.activity(); },
+    progress: function () { return track(B.progress()); },
+    activity: function () { return track(B.activity()); },
     logAnswer: function (id, q, ok) { return B.logAnswer(id, q, ok); },
-    answers: function () { return B.answers(); },
+    answers: function () { return track(B.answers()); },
     touch: function () { return B.touch(); },
     rating: function (id) { return B.rating(id); },
     setRating: function (id, n) { return B.setRating(id, n); },
@@ -284,10 +314,14 @@
         var out = document.querySelector('.logout a');
         if (out) out.addEventListener('click', function (e) { e.preventDefault(); DM.signOut().then(function () { location.href = './'; }); });
         fn();
+        settle();
       });
     }
   };
   window.DM = DM;
+  /* Start loading the signed-in user's data right away, before the page script runs. */
+  var pg = document.body && document.body.getAttribute('data-page');
+  if (live && /^(dashboard|learn|progress|lesson|quiz|settings)$/.test(pg || '')) { DM.user(); if (pg !== 'settings') DM.progress(); if (pg === 'dashboard') DM.activity(); if (pg === 'progress') DM.answers(); }
 })();
 
 /* Show a readable message instead of a blank page if loading data fails. */
