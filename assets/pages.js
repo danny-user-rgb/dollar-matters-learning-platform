@@ -32,7 +32,7 @@
   P.index = function () {
     DM.user().then(function (u) {
       if (u) { location.replace('dashboard'); return; }
-      var signup = false, form = $('auth-form'), msg = $('auth-msg'), cta = $('cta');
+      var signup = qs('signup') === '1', form = $('auth-form'), msg = $('auth-msg'), cta = $('cta');
       if (!DM.live) $('demo-note').hidden = false;
       function paint() {
         $('name-field').hidden = !signup; $('forgot').hidden = signup;
