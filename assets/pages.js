@@ -196,22 +196,19 @@
       $('n-mastered').textContent = S.mastered.length;
 
       /* analysis: by category + focus areas */
-      Promise.all([DM.answers().catch(function () { return []; }), DM.ranks().catch(function () { return {}; })]).then(function (r2) {
-        var A = DM.analyze(r2[0]), ranks = r2[1] || {};
-        function rk(a, b) { return a ? '#' + a + ' of ' + b : '—'; }
+      DM.answers().catch(function () { return []; }).then(function (ans) {
+        var A = DM.analyze(ans);
         var cl = $('cat-list');
         if (!A.cats.length) {
           cl.innerHTML = '<p class="an-empty">Answer a few practice questions and your results by category will show up here.</p>';
         } else {
           cl.innerHTML = A.cats.map(function (c) {
-            var r = ranks[c.sec.id] || {};
             var rows = c.lessons.map(function (x) {
               return '<li><span class="ln">' + DM.esc(x.l.title) + '</span><span class="lp">' + Math.round(x.c / x.n * 100) + '%</span><span class="lc">' + x.c + ' of ' + x.n + ' correct</span></li>';
             }).join('');
             return '<details class="cat"><summary><span class="cn">' + DM.esc(c.sec.title) + '</span>' +
               '<span class="cb" role="img" aria-label="' + c.pct + ' percent correct"><i style="width:' + c.pct + '%"></i></span>' +
-              '<span class="cp">' + c.pct + '%</span>' +
-              '<span class="cr">' + rk(r.sr, r.st) + ' · ' + rk(r.nr, r.nt) + '</span></summary><ul>' + rows + '</ul></details>';
+              '<span class="cp">' + c.pct + '%</span></summary><ul>' + rows + '</ul></details>';
           }).join('');
         }
         var F = A.focus, fl = $('focus-list'), tr = $('train');
@@ -389,7 +386,7 @@
   /* ---------- settings ---------- */
   P.settings = function () {
     DM.guard().then(function (u) {
-      $('st-first').value = u.first; $('st-last').value = u.last; $('st-school').value = u.school || ''; $('st-email').value = u.email;
+      $('st-first').value = u.first; $('st-last').value = u.last; $('st-email').value = u.email;
       var rem = Object.assign({ daily: true, weekly: true, announcements: false }, u.reminders || {});
       Array.prototype.forEach.call(document.querySelectorAll('.sw'), function (b) {
         var k = b.getAttribute('data-k');
@@ -404,7 +401,7 @@
         if (!$('st-first').value.trim()) return say(m, 'Please enter your first name.', 'err');
         if (!$('st-email').value.trim()) return say(m, 'Please enter your email.', 'err');
         busy(b, true, 'Saving');
-        DM.updateProfile({ first: $('st-first').value.trim(), last: $('st-last').value.trim(), school: $('st-school').value.trim(), email: $('st-email').value.trim() })
+        DM.updateProfile({ first: $('st-first').value.trim(), last: $('st-last').value.trim(), email: $('st-email').value.trim() })
           .then(function (r) { busy(b, false); say(m, r && r.emailPending ? 'Saved. Check your new email address for a link to confirm the change.' : 'Saved.', 'ok'); })
           .catch(function (e) { busy(b, false); say(m, DM.friendly(e), 'err'); });
       });

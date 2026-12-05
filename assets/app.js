@@ -46,7 +46,7 @@
     var email = localStorage.getItem('dm_session');
     if (!email) return null;
     var u = ldb().users[email];
-    return u ? { id: email, email: email, first: u.first, last: u.last, school: u.school || '', reminders: u.reminders } : null;
+    return u ? { id: email, email: email, first: u.first, last: u.last, reminders: u.reminders } : null;
   }
   function lmut(fn) { var db = ldb(); var u = db.users[cur.id]; fn(u); lsave(db); }
 
@@ -78,7 +78,7 @@
     updateProfile: function (p) {
       var email = (p.email || '').trim().toLowerCase();
       var db = ldb(); var u = db.users[cur.id];
-      u.first = p.first; u.last = p.last; u.school = p.school || '';
+      u.first = p.first; u.last = p.last;
       if (email && email !== cur.id) {
         if (db.users[email]) return Promise.reject(err('That email is already in use.'));
         db.users[email] = u; delete db.users[cur.id];
@@ -95,7 +95,6 @@
     saveProgress: function (id, row) { lmut(function (u) { u.progress[id] = row; }); return Promise.resolve(); },
     logAnswer: function (id, q, ok) { lmut(function (u) { u.answers = u.answers || []; u.answers.push({ id: id, q: q, ok: !!ok, at: nowIso() }); if (u.answers.length > 3000) u.answers.shift(); }); return Promise.resolve(); },
     answers: function () { return Promise.resolve((ldb().users[cur.id].answers || []).slice()); },
-    ranks: function () { return Promise.resolve({}); },
     activity: function () { return Promise.resolve(ldb().users[cur.id].activity || []); },
     touch: function () { lmut(function (u) { var d = today(); if (u.activity.indexOf(d) < 0) u.activity.push(d); }); return Promise.resolve(); },
     rating: function (id) { return Promise.resolve((ldb().users[cur.id].ratings || {})[id] || 0); },
@@ -112,7 +111,7 @@
         return sb.from('profiles').select('*').eq('id', u.id).maybeSingle().then(function (p) {
           var row = p.data || {};
           var meta = u.user_metadata || {};
-          return { id: u.id, email: u.email, first: row.first_name || meta.first_name || '', last: row.last_name || '', school: row.school || '', reminders: row.reminders || DEFAULT_REMINDERS };
+          return { id: u.id, email: u.email, first: row.first_name || meta.first_name || '', last: row.last_name || '', reminders: row.reminders || DEFAULT_REMINDERS };
         });
       });
     },
@@ -126,7 +125,7 @@
     updatePassword: function (pw) { return sb.auth.updateUser({ password: pw }).then(function (r) { if (r.error) throw r.error; }); },
     verifyPassword: function (pw) { return sb.auth.signInWithPassword({ email: cur.email, password: pw }).then(function (r) { return !r.error; }); },
     updateProfile: function (p) {
-      return sb.from('profiles').upsert({ id: cur.id, first_name: p.first, last_name: p.last, school: p.school || '' }).then(function (r) {
+      return sb.from('profiles').upsert({ id: cur.id, first_name: p.first, last_name: p.last }).then(function (r) {
         if (r.error) throw r.error;
         if (p.email && p.email.trim() !== cur.email) {
           return sb.auth.updateUser({ email: p.email.trim() }).then(function (r2) { if (r2.error) throw r2.error; return { emailPending: true }; });
@@ -150,12 +149,6 @@
     answers: function () {
       return sb.from('answers').select('lesson_id,q,correct,at').eq('user_id', cur.id).order('at', { ascending: true }).limit(5000).then(function (r) {
         return (check(r) || []).map(function (x) { return { id: x.lesson_id, q: x.q, ok: x.correct, at: x.at }; });
-      });
-    },
-    ranks: function () {
-      return sb.rpc('category_ranks').then(function (r) {
-        var out = {}; (check(r) || []).forEach(function (x) { out[x.section] = { sr: x.school_rank, st: x.school_total, nr: x.national_rank, nt: x.national_total }; });
-        return out;
       });
     },
     activity: function () { return sb.from('activity').select('day').eq('user_id', cur.id).then(function (r) { return (check(r) || []).map(function (x) { return x.day; }); }); },
@@ -189,7 +182,6 @@
     activity: function () { return B.activity(); },
     logAnswer: function (id, q, ok) { return B.logAnswer(id, q, ok); },
     answers: function () { return B.answers(); },
-    ranks: function () { return B.ranks(); },
     touch: function () { return B.touch(); },
     rating: function (id) { return B.rating(id); },
     setRating: function (id, n) { return B.setRating(id, n); },
