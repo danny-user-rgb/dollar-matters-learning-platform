@@ -58,3 +58,7 @@ Every lesson is an entry in `assets/lessons.js`. Copy an existing one and change
 ## Progress analysis (by category and weak spots)
 
 Run the latest `supabase/schema.sql` once more. It adds the `answers` table, which stores every practice answer. Until then, the new Progress sections stay empty.
+
+## Spanish
+
+Settings has a Language button that switches the whole site, lessons included, between English and Spanish. The choice is saved per device in the browser (`dm_lang`). Spanish lessons live in `assets/lessons.es.js` and interface text in `assets/ui.es.js`; both only load when Spanish is on. When you add or change an English lesson, make the matching change in `assets/lessons.es.js` (same blocks, same quiz answer positions).

@@ -126,7 +126,7 @@
       var now = new Date(), dow = (now.getDay() + 6) % 7, wk = '';
       for (var i = 0; i < 7; i++) {
         var d = new Date(now); d.setDate(now.getDate() - dow + i);
-        wk += '<div class="day"><i class="' + (set[d.toLocaleDateString('en-CA')] ? 'on' : '') + '" aria-hidden="true"></i><span>' + 'MTWTFSS'[i] + '</span></div>';
+        wk += '<div class="day"><i class="' + (set[d.toLocaleDateString('en-CA')] ? 'on' : '') + '" aria-hidden="true"></i><span>' + (window.DM_LANG === 'es' ? 'LMXJVSD' : 'MTWTFSS')[i] + '</span></div>';
       }
       $('days').innerHTML = wk;
 
@@ -288,7 +288,7 @@
         var text = $('content').innerText;
         function stop() { speechSynthesis.cancel(); playing = false; $('play-ic').innerHTML = '<path d="M8 5v14l11-7z"/>'; $('audio-bar').style.width = '0'; $('audio-l').textContent = 'Listen · ' + l.min + ' min'; }
         function start() {
-          var u2 = new SpeechSynthesisUtterance(text); u2.rate = rates[ri];
+          var u2 = new SpeechSynthesisUtterance(text); u2.rate = rates[ri]; if (window.DM_LANG === 'es') u2.lang = 'es-US';
           u2.onboundary = function (e) { $('audio-bar').style.width = Math.min(100, e.charIndex / text.length * 100) + '%'; };
           u2.onend = stop; u2.onerror = stop;
           speechSynthesis.cancel(); speechSynthesis.speak(u2); playing = true;
@@ -396,6 +396,9 @@
           DM.setReminders(rem).catch(function (e) { rem[k] = !rem[k]; b.setAttribute('aria-checked', rem[k] ? 'true' : 'false'); say($('rem-msg'), DM.friendly(e), 'err'); });
         });
       });
+      var lb = $('lang-btn'), es = window.DM_LANG === 'es';
+      lb.textContent = es ? 'Leer en inglés' : 'Read in Spanish';
+      lb.addEventListener('click', function () { window.DM_SET_LANG(es ? 'en' : 'es'); });
       $('save-profile').addEventListener('click', function () {
         var b = $('save-profile'), m = $('profile-msg');
         if (!$('st-first').value.trim()) return say(m, 'Please enter your first name.', 'err');
