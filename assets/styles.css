@@ -325,8 +325,6 @@ html,body{overflow-x:hidden;-webkit-text-size-adjust:100%}
   /* 16px inputs stop iPhones from zooming the page when a field is tapped */
   .input,input,select,textarea{font-size:16px !important}
   .auth .input{min-height:46px}
-  .rail{padding:8px 12px !important;gap:4px}
-  .rail nav{gap:2px}
   .page-title{font-size:26px !important}
   h1{font-size:28px;line-height:1.15}
   h2{font-size:20px}
@@ -342,5 +340,4 @@ html,body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 @media (max-width:760px){
   .auth .logo{height:31px}
   .auth main{gap:20px;padding:16px}
-  .rail .brand img{width:28px;height:28px}
 }
