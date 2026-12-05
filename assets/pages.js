@@ -156,6 +156,37 @@
       });
       $('tiles').innerHTML = html;
       $('path-count').textContent = doneCount + ' of ' + secs.length + ' sections done';
+
+      /* analysis: by category + focus areas */
+      Promise.all([DM.answers().catch(function () { return []; }), DM.ranks().catch(function () { return {}; })]).then(function (r2) {
+        var A = DM.analyze(r2[0]), ranks = r2[1] || {};
+        function rk(a, b) { return a ? '#' + a + ' of ' + b : '—'; }
+        var cl = $('cat-list');
+        if (!A.cats.length) {
+          cl.innerHTML = '<p class="an-empty">Answer a few practice questions and your results by category will show up here.</p>';
+        } else {
+          cl.innerHTML = A.cats.map(function (c) {
+            var r = ranks[c.sec.id] || {};
+            var rows = c.lessons.map(function (x) {
+              return '<li><span class="ln">' + DM.esc(x.l.title) + '</span><span class="lp">' + Math.round(x.c / x.n * 100) + '%</span><span class="lc">' + x.c + ' of ' + x.n + ' correct</span></li>';
+            }).join('');
+            return '<details class="cat"><summary><span class="cn">' + DM.esc(c.sec.title) + '</span>' +
+              '<span class="cb" role="img" aria-label="' + c.pct + ' percent correct"><i style="width:' + c.pct + '%"></i></span>' +
+              '<span class="cp">' + c.pct + '%</span>' +
+              '<span class="cr">' + rk(r.sr, r.st) + ' · ' + rk(r.nr, r.nt) + '</span></summary><ul>' + rows + '</ul></details>';
+          }).join('');
+        }
+        var F = A.focus, fl = $('focus-list'), tr = $('train');
+        $('focus-d').textContent = 'Focus areas: your weakest spots · last ' + (F.window || DM.FOCUS_WINDOW) + ' answers';
+        if (!F.items.length) {
+          fl.innerHTML = '<p class="an-empty">' + (F.window ? 'Nothing is slipping right now. Nice work.' : 'Once you have answered some practice questions, the spots you miss most will show up here.') + '</p>';
+          tr.classList.add('off'); tr.setAttribute('aria-disabled', 'true'); tr.removeAttribute('href');
+        } else {
+          fl.innerHTML = F.items.map(function (x) {
+            return '<a class="fa" href="lesson?id=' + x.l.id + '"><span class="ln"><b>' + DM.esc(x.l.title) + '</b><span>' + DM.esc(x.l.sec.title) + '</span></span><span class="lp' + (x.pct < 50 ? ' bad' : '') + '">' + x.pct + '%</span><span class="lc">' + x.c + ' of ' + x.n + ' recent</span></a>';
+          }).join('');
+        }
+      });
     });
   };
 
@@ -274,20 +305,27 @@
     DM.guard().then(function (u) {
       var key = 'dm_qstate_' + u.id, saved = null;
       try { saved = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
-      var wanted = qs('id'), pick;
-      if (wanted) pick = Promise.resolve(DM.find(wanted));
+      var wanted = qs('id'), pick, focusMode = !!qs('focus');
+      if (focusMode) {
+        pick = DM.answers().catch(function () { return []; }).then(function (a) {
+          var F = DM.analyze(a).focus, fq = DM.focusQuestions(F);
+          return fq.length ? { id: 'focus', focus: true, title: 'Your weak spots', sec: { title: 'Progress' }, secIndex: -1, quiz: fq } : null;
+        });
+      } else if (wanted) pick = Promise.resolve(DM.find(wanted));
       else if (saved && DM.find(saved.id) && !DM.find(saved.id).soon) pick = Promise.resolve(DM.find(saved.id));
       else pick = DM.progress().then(function (pr) { var S = DM.summary(pr); return S.resume || S.next; });
       return pick.then(function (l) { return [u, l, key, saved]; });
     }).then(function (r) {
       var l = r[1], key = r[2], saved = r[3];
+      if (!l && qs('focus')) { location.replace('dashboard#progress'); return; }
       if (!l || l.soon || !l.quiz) { location.replace('learn'); return; }
       var Q = l.quiz, L = ['A', 'B', 'C', 'D'], root = $('quiz');
       var st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null };
-      if (saved && saved.id === l.id && saved.q < Q.length) st = { q: saved.q, sel: saved.sel, picked: saved.picked, score: saved.score, done: false, saved: null };
-      function keep() { try { if (st.done) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ id: l.id, q: st.q, sel: st.sel, picked: st.picked, score: st.score })); } catch (e) {} }
-      $('q-crumbs').innerHTML = '<a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
-      document.title = 'Practice: ' + l.title + ' | Dollar Matters';
+      if (!l.focus && saved && saved.id === l.id && saved.q < Q.length) st = { q: saved.q, sel: saved.sel, picked: saved.picked, score: saved.score, done: false, saved: null };
+      function keep() { if (l.focus) return; try { if (st.done) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ id: l.id, q: st.q, sel: st.sel, picked: st.picked, score: st.score })); } catch (e) {} }
+      if (l.focus) $('q-crumbs').innerHTML = '<a href="dashboard#progress">Progress</a><span aria-hidden="true" style="color:#757575">/</span><span>Weak spots</span>';
+      else $('q-crumbs').innerHTML = '<a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
+      document.title = (l.focus ? 'Weak spots' : 'Practice: ' + l.title) + ' | Dollar Matters';
 
       function confetti() {
         var cols = ['#182E71', '#3477D6', '#1B7F4B', '#C5CBDB', '#F2B544'], h = '';
@@ -301,12 +339,13 @@
         keep();
         if (st.done) {
           var need = Math.ceil(Q.length * 2 / 3), pass = st.score >= need;
-          var av = DM.available(), nxt = av[av.indexOf(l) + 1];
+          var av = DM.available(), nxt = l.focus ? null : av[av.indexOf(l) + 1];
           var msg = pass ? 'Lesson mastered.' + (nxt ? ' Next up: ' + DM.esc(nxt.title) + '.' : ' You have finished every lesson that is ready.') : 'Almost there. Look back over the lesson, then try again whenever you are ready. Getting ' + need + ' of ' + Q.length + ' marks it as mastered.';
-          var btns = (pass && nxt ? '<a class="btn" href="lesson?id=' + nxt.id + '">Next lesson</a>' : '<a class="btn" href="lesson?id=' + l.id + '">Back to the lesson</a>') +
+          if (l.focus) { msg = st.score === Q.length ? 'Clean sweep. Those spots are looking much stronger.' : 'Good work. Your weak spots update as you answer, so come back to keep tightening them.'; }
+          var btns = l.focus ? '<a class="btn" href="dashboard#progress">Back to progress</a><button class="btn ghost" type="button" id="again">Train again</button>' : (pass && nxt ? '<a class="btn" href="lesson?id=' + nxt.id + '">Next lesson</a>' : '<a class="btn" href="lesson?id=' + l.id + '">Back to the lesson</a>') +
             '<button class="btn ghost" type="button" id="again">Practice again</button><a class="btn ghost" href="learn">Back to the library</a>';
-          root.innerHTML = '<div class="result"><span class="score" style="color:' + (pass ? '#1B7F4B' : '#C8305E') + '">' + st.score + ' of ' + Q.length + '</span><p>' + msg + '</p>' + (st.saved === false ? '<p class="msg err">We could not save this result. Check your connection and try again.</p>' : '') + '<div class="row">' + btns + '</div></div>';
-          $('again').onclick = function () { st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null }; render(); };
+          root.innerHTML = '<div class="result"><span class="score" style="color:' + (pass || (l.focus && st.score * 2 >= Q.length) ? '#1B7F4B' : '#C8305E') + '">' + st.score + ' of ' + Q.length + '</span><p>' + msg + '</p>' + (st.saved === false ? '<p class="msg err">We could not save this result. Check your connection and try again.</p>' : '') + '<div class="row">' + btns + '</div></div>';
+          $('again').onclick = function () { if (l.focus) { location.reload(); return; } st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null }; render(); };
           return;
         }
         var cur = Q[st.q], answered = st.picked !== null, right = answered && st.picked === cur.a;
@@ -327,9 +366,13 @@
           if (answered) {
             if (st.q >= Q.length - 1) {
               st.done = true;
-              DM.saveQuiz(l.id, st.score, Q.length).then(function () { st.saved = true; }, function () { st.saved = false; render(); });
+              if (l.focus) DM.touch().catch(function () {});
+              else DM.saveQuiz(l.id, st.score, Q.length).then(function () { st.saved = true; }, function () { st.saved = false; render(); });
             } else { st.q++; st.sel = null; st.picked = null; }
-          } else if (st.sel !== null) { st.picked = st.sel; if (st.sel === cur.a) st.score++; }
+          } else if (st.sel !== null) {
+            st.picked = st.sel; if (st.sel === cur.a) st.score++;
+            DM.logAnswer(cur.lid || l.id, cur.qi !== undefined ? cur.qi : st.q, st.sel === cur.a).catch(function () {});
+          }
           render();
         };
       }
@@ -340,7 +383,7 @@
   /* ---------- settings ---------- */
   P.settings = function () {
     DM.guard().then(function (u) {
-      $('st-first').value = u.first; $('st-last').value = u.last; $('st-email').value = u.email;
+      $('st-first').value = u.first; $('st-last').value = u.last; $('st-school').value = u.school || ''; $('st-email').value = u.email;
       var rem = Object.assign({ daily: true, weekly: true, announcements: false }, u.reminders || {});
       Array.prototype.forEach.call(document.querySelectorAll('.sw'), function (b) {
         var k = b.getAttribute('data-k');
@@ -355,7 +398,7 @@
         if (!$('st-first').value.trim()) return say(m, 'Please enter your first name.', 'err');
         if (!$('st-email').value.trim()) return say(m, 'Please enter your email.', 'err');
         busy(b, true, 'Saving');
-        DM.updateProfile({ first: $('st-first').value.trim(), last: $('st-last').value.trim(), email: $('st-email').value.trim() })
+        DM.updateProfile({ first: $('st-first').value.trim(), last: $('st-last').value.trim(), school: $('st-school').value.trim(), email: $('st-email').value.trim() })
           .then(function (r) { busy(b, false); say(m, r && r.emailPending ? 'Saved. Check your new email address for a link to confirm the change.' : 'Saved.', 'ok'); })
           .catch(function (e) { busy(b, false); say(m, DM.friendly(e), 'err'); });
       });

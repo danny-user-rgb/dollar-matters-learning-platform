@@ -54,3 +54,7 @@ Every lesson is an entry in `assets/lessons.js`. Copy an existing one and change
 - The lessons were drafted with AI help and have not been reviewed by a finance professional. Have someone check them before launch, then add their name with `reviewed`.
 - Reminder switches save a preference only. No reminder or weekly emails are sent yet.
 - In demo mode, passwords are hashed in the browser and are not secure. Use Supabase for anything real.
+
+## Progress analysis (by category, weak spots, rankings)
+
+Run the latest `supabase/schema.sql` once more. It adds the `answers` table (every practice answer), a `school` column on `profiles`, and the `category_ranks()` function. Until then, the new Progress sections stay empty and saving a school in Settings will fail. Ranks only appear once a category has at least 5 answers, and school ranks need a school name in Settings. In demo mode ranks show a dash.

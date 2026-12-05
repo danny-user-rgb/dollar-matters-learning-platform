@@ -46,7 +46,7 @@
     var email = localStorage.getItem('dm_session');
     if (!email) return null;
     var u = ldb().users[email];
-    return u ? { id: email, email: email, first: u.first, last: u.last, reminders: u.reminders } : null;
+    return u ? { id: email, email: email, first: u.first, last: u.last, school: u.school || '', reminders: u.reminders } : null;
   }
   function lmut(fn) { var db = ldb(); var u = db.users[cur.id]; fn(u); lsave(db); }
 
@@ -78,7 +78,7 @@
     updateProfile: function (p) {
       var email = (p.email || '').trim().toLowerCase();
       var db = ldb(); var u = db.users[cur.id];
-      u.first = p.first; u.last = p.last;
+      u.first = p.first; u.last = p.last; u.school = p.school || '';
       if (email && email !== cur.id) {
         if (db.users[email]) return Promise.reject(err('That email is already in use.'));
         db.users[email] = u; delete db.users[cur.id];
@@ -93,6 +93,9 @@
     },
     progress: function () { return Promise.resolve(ldb().users[cur.id].progress || {}); },
     saveProgress: function (id, row) { lmut(function (u) { u.progress[id] = row; }); return Promise.resolve(); },
+    logAnswer: function (id, q, ok) { lmut(function (u) { u.answers = u.answers || []; u.answers.push({ id: id, q: q, ok: !!ok, at: nowIso() }); if (u.answers.length > 3000) u.answers.shift(); }); return Promise.resolve(); },
+    answers: function () { return Promise.resolve((ldb().users[cur.id].answers || []).slice()); },
+    ranks: function () { return Promise.resolve({}); },
     activity: function () { return Promise.resolve(ldb().users[cur.id].activity || []); },
     touch: function () { lmut(function (u) { var d = today(); if (u.activity.indexOf(d) < 0) u.activity.push(d); }); return Promise.resolve(); },
     rating: function (id) { return Promise.resolve((ldb().users[cur.id].ratings || {})[id] || 0); },
@@ -109,7 +112,7 @@
         return sb.from('profiles').select('*').eq('id', u.id).maybeSingle().then(function (p) {
           var row = p.data || {};
           var meta = u.user_metadata || {};
-          return { id: u.id, email: u.email, first: row.first_name || meta.first_name || '', last: row.last_name || '', reminders: row.reminders || DEFAULT_REMINDERS };
+          return { id: u.id, email: u.email, first: row.first_name || meta.first_name || '', last: row.last_name || '', school: row.school || '', reminders: row.reminders || DEFAULT_REMINDERS };
         });
       });
     },
@@ -123,7 +126,7 @@
     updatePassword: function (pw) { return sb.auth.updateUser({ password: pw }).then(function (r) { if (r.error) throw r.error; }); },
     verifyPassword: function (pw) { return sb.auth.signInWithPassword({ email: cur.email, password: pw }).then(function (r) { return !r.error; }); },
     updateProfile: function (p) {
-      return sb.from('profiles').upsert({ id: cur.id, first_name: p.first, last_name: p.last }).then(function (r) {
+      return sb.from('profiles').upsert({ id: cur.id, first_name: p.first, last_name: p.last, school: p.school || '' }).then(function (r) {
         if (r.error) throw r.error;
         if (p.email && p.email.trim() !== cur.email) {
           return sb.auth.updateUser({ email: p.email.trim() }).then(function (r2) { if (r2.error) throw r2.error; return { emailPending: true }; });
@@ -142,6 +145,18 @@
     },
     saveProgress: function (id, row) {
       return sb.from('progress').upsert({ user_id: cur.id, lesson_id: id, best_score: row.best, total: row.total, mastered: row.mastered, viewed_at: row.viewedAt, updated_at: row.updatedAt }).then(check);
+    },
+    logAnswer: function (id, q, ok) { return sb.from('answers').insert({ user_id: cur.id, lesson_id: id, q: q, correct: !!ok }).then(check); },
+    answers: function () {
+      return sb.from('answers').select('lesson_id,q,correct,at').eq('user_id', cur.id).order('at', { ascending: true }).limit(5000).then(function (r) {
+        return (check(r) || []).map(function (x) { return { id: x.lesson_id, q: x.q, ok: x.correct, at: x.at }; });
+      });
+    },
+    ranks: function () {
+      return sb.rpc('category_ranks').then(function (r) {
+        var out = {}; (check(r) || []).forEach(function (x) { out[x.section] = { sr: x.school_rank, st: x.school_total, nr: x.national_rank, nt: x.national_total }; });
+        return out;
+      });
     },
     activity: function () { return sb.from('activity').select('day').eq('user_id', cur.id).then(function (r) { return (check(r) || []).map(function (x) { return x.day; }); }); },
     touch: function () { return sb.from('activity').upsert({ user_id: cur.id, day: today() }, { onConflict: 'user_id,day' }).then(check); },
@@ -172,6 +187,10 @@
     deleteAccount: function () { return B.deleteAccount(); },
     progress: function () { return B.progress(); },
     activity: function () { return B.activity(); },
+    logAnswer: function (id, q, ok) { return B.logAnswer(id, q, ok); },
+    answers: function () { return B.answers(); },
+    ranks: function () { return B.ranks(); },
+    touch: function () { return B.touch(); },
     rating: function (id) { return B.rating(id); },
     setRating: function (id, n) { return B.setRating(id, n); },
 
@@ -208,6 +227,43 @@
         next = av.slice(i + 1).filter(function (l) { return !(progress[l.id] && progress[l.id].mastered); })[0] || null;
       }
       return { mastered: mastered, practiced: practiced, review: review, resume: resume, next: next, started: started };
+    },
+    /* Accuracy by category and concept, plus the weakest spots among the most recent answers. */
+    FOCUS_WINDOW: 30,
+    analyze: function (answers) {
+      var bySec = {}, W = DM.FOCUS_WINDOW;
+      function tally(list) {
+        var t = {};
+        list.forEach(function (a) {
+          var l = find(a.id); if (!l || l.soon) return;
+          var x = t[l.id] || (t[l.id] = { l: l, n: 0, c: 0 }); x.n++; if (a.ok) x.c++;
+        });
+        return t;
+      }
+      var all = tally(answers);
+      Object.keys(all).forEach(function (id) {
+        var x = all[id], s = bySec[x.l.sec.id] || (bySec[x.l.sec.id] = { sec: x.l.sec, n: 0, c: 0, lessons: [] });
+        s.n += x.n; s.c += x.c; s.lessons.push(x);
+      });
+      function weakFirst(a, b) { return (a.c / a.n) - (b.c / b.n) || b.n - a.n; }
+      var cats = Object.keys(bySec).map(function (k) {
+        var s = bySec[k]; s.lessons.sort(weakFirst); s.pct = Math.round(s.c / s.n * 100); return s;
+      }).sort(weakFirst);
+      var recent = answers.slice(-W), rt = tally(recent);
+      var items = Object.keys(rt).map(function (k) { return rt[k]; }).filter(function (x) { return x.c < x.n; }).sort(weakFirst).slice(0, 3);
+      items.forEach(function (x) { x.pct = Math.round(x.c / x.n * 100); });
+      var ids = {}; items.forEach(function (x) { ids[x.l.id] = 1; });
+      var missed = recent.filter(function (a) { return !a.ok && ids[a.id]; });
+      return { cats: cats, focus: { window: recent.length, items: items, missed: missed } };
+    },
+    /* Builds a practice set from the questions someone missed, topped up from the same lessons. */
+    focusQuestions: function (focus, max) {
+      max = max || 6;
+      var out = [], seen = {};
+      function add(l, i) { var k = l.id + ':' + i; if (seen[k] || out.length >= max || !l.quiz[i]) return; seen[k] = 1; out.push(Object.assign({}, l.quiz[i], { lid: l.id, qi: i })); }
+      focus.missed.forEach(function (a) { var l = find(a.id); if (l) add(l, a.q); });
+      for (var i = 0; i < 3; i++) focus.items.forEach(function (x) { add(x.l, i); });
+      return out;
     },
     sectionDone: function (s, progress) {
       return s.lessons.every(function (l) { return !l.soon && progress[l.id] && progress[l.id].mastered; });

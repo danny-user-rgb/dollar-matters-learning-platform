@@ -91,3 +91,56 @@ grant execute on function public.delete_my_account() to authenticated;
 -- Let signed-in users reach their own rows (row-level security above limits them to their own data).
 grant usage on schema public to authenticated;
 grant select, insert, update, delete on public.profiles, public.progress, public.activity, public.ratings to authenticated;
+
+
+-- Every practice answer, so we can show accuracy by category and each person's weak spots.
+create table if not exists public.answers (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  lesson_id text not null,
+  q int not null,
+  correct boolean not null,
+  at timestamptz not null default now()
+);
+create index if not exists answers_user_at on public.answers (user_id, at);
+alter table public.answers enable row level security;
+drop policy if exists "own answers" on public.answers;
+create policy "own answers" on public.answers for all
+  using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Optional school name, used for school rankings.
+alter table public.profiles add column if not exists school text not null default '';
+
+-- Your rank in each category, among people with at least 5 answers there. Returns only your own ranks and totals.
+create or replace function public.category_ranks()
+returns table (section text, school_rank int, school_total int, national_rank int, national_total int)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  with per as (
+    select a.user_id, split_part(a.lesson_id, '-', 1) as section,
+           avg(a.correct::int)::numeric as acc
+    from public.answers a
+    group by 1, 2
+    having count(*) >= 5
+  ),
+  ranked as (
+    select per.user_id, per.section, per.acc, nullif(lower(trim(p.school)), '') as school
+    from per left join public.profiles p on p.id = per.user_id
+  )
+  select r.section,
+    case when r.school is null then null
+         else (1 + (select count(*) from ranked x where x.section = r.section and x.school = r.school and x.acc > r.acc))::int end,
+    case when r.school is null then null
+         else (select count(*) from ranked x where x.section = r.section and x.school = r.school)::int end,
+    (1 + (select count(*) from ranked x where x.section = r.section and x.acc > r.acc))::int,
+    (select count(*) from ranked x where x.section = r.section)::int
+  from ranked r
+  where r.user_id = auth.uid();
+$$;
+
+revoke all on function public.category_ranks() from public;
+grant execute on function public.category_ranks() to authenticated;
+grant select, insert, update, delete on public.answers to authenticated;
