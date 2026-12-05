@@ -261,6 +261,7 @@ main.stack{display:flex;flex-direction:column}
 .result p{font-size:18px;line-height:1.55}
 .result .row{display:flex;flex-wrap:wrap;gap:12px}
 .result .btn{min-height:52px}
+@media (max-width:760px){.result{padding-top:19.5vh}}
 @keyframes pop{0%{transform:scale(1)}35%{transform:scale(1.025)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-8px)}35%{transform:translateX(7px)}55%{transform:translateX(-5px)}75%{transform:translateX(3px)}}
 @keyframes rise{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
