@@ -258,7 +258,6 @@
       }
       var stars = [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" data-n="' + n + '" aria-label="' + n + (n === 1 ? ' star' : ' stars') + '" aria-pressed="false">' + STAR + '</button>'; }).join('');
       var main = '<div class="wrap"><article>' +
-        '<nav class="crumbs" aria-label="Breadcrumb"><a href="learn">Learn</a><span aria-hidden="true" style="color:#757575">/</span><a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>' + DM.esc(l.title) + '</span></nav>' +
         '<div style="display:flex;flex-direction:column;gap:16px"><h1>' + DM.esc(l.title) + '</h1><p class="byline">Written by Dollar Matters student volunteers' + (l.reviewed ? ' · Reviewed by ' + DM.esc(l.reviewed) : '') + ' · ' + l.min + ' min read</p></div>' +
         '<div class="audio" id="audio" hidden><button class="play" id="play" type="button" aria-label="Listen to this lesson"><svg id="play-ic" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div style="flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:10px"><span id="audio-l" style="font-size:14px;font-weight:500;color:#657084">Listen · ' + l.min + ' min</span><div aria-hidden="true" style="height:6px;border-radius:999px;background:#E2E6EA;position:relative;overflow:hidden"><div id="audio-bar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#182E71;border-radius:999px"></div></div></div><button class="speed" id="speed" type="button" aria-label="Playback speed">1×</button></div>' +
         '<div id="content" style="display:flex;flex-direction:column;gap:20px">' + body + '</div>' + gl + faq +
@@ -326,8 +325,6 @@
       var st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null };
       if (!l.focus && saved && saved.id === l.id && saved.q < Q.length) st = { q: saved.q, sel: saved.sel, picked: saved.picked, score: saved.score, done: false, saved: null };
       function keep() { if (l.focus) return; try { if (st.done) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ id: l.id, q: st.q, sel: st.sel, picked: st.picked, score: st.score })); } catch (e) {} }
-      if (l.focus) $('q-crumbs').innerHTML = '<a href="progress">Progress</a><span aria-hidden="true" style="color:#757575">/</span><span>Weak spots</span>';
-      else $('q-crumbs').innerHTML = '<a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
       document.title = (l.focus ? 'Weak spots' : 'Practice: ' + l.title) + ' | Dollar Matters';
 
       function confetti() {
