@@ -31,7 +31,7 @@
   /* ---------- log in / sign up ---------- */
   P.index = function () {
     DM.user().then(function (u) {
-      if (u) { location.replace('dashboard.html'); return; }
+      if (u) { location.replace('dashboard'); return; }
       var signup = false, form = $('auth-form'), msg = $('auth-msg'), cta = $('cta');
       if (!DM.live) $('demo-note').hidden = false;
       function paint() {
@@ -54,7 +54,7 @@
         var p = signup ? DM.signUp({ first: first, email: email, password: pw }) : DM.signIn({ email: email, password: pw }).then(function () { return {}; });
         p.then(function (res) {
           if (res.needsConfirm) { busy(cta, false); say(msg, 'Almost there. Check your email for a link to confirm your account, then log in.', 'ok'); return; }
-          location.href = 'dashboard.html';
+          location.href = 'dashboard';
         }).catch(function (e2) { busy(cta, false); say(msg, DM.friendly(e2), 'err'); });
       });
       paint();
@@ -85,7 +85,7 @@
         var pw = $('rp-new').value;
         if (pw.length < 8) return say(msg, 'Your password needs at least 8 characters.', 'err');
         var b = $('rp-go'); busy(b, true, 'Saving');
-        DM.updatePassword(pw).then(function () { location.href = 'dashboard.html'; })
+        DM.updatePassword(pw).then(function () { location.href = 'dashboard'; })
           .catch(function (e) { busy(b, false); say(msg, DM.friendly(e), 'err'); });
       });
     }
@@ -113,9 +113,9 @@
         rc.innerHTML = '<span class="k">' + (S.started ? 'Pick up where you left off' : 'Start here') + '</span>' +
           '<div style="display:flex;flex-direction:column;gap:4px"><h2>' + DM.esc(l.title) + '</h2><span class="meta">Lesson ' + (l.secIndex + 1) + '.' + l.n + ' · ' + l.min + ' min</span></div>' +
           '<div class="bar-row"><div class="track" role="img" aria-label="' + done + ' of ' + tot + ' lessons done in Section ' + (l.secIndex + 1) + '"><div style="width:' + (done / tot * 100) + '%"></div></div><span>' + done + ' of ' + tot + ' done</span></div>' +
-          '<a class="btn" href="lesson.html?id=' + l.id + '">' + (S.started ? 'Resume lesson' : 'Start lesson') + ' <span aria-hidden="true">→</span></a>';
+          '<a class="btn" href="lesson?id=' + l.id + '">' + (S.started ? 'Resume lesson' : 'Start lesson') + ' <span aria-hidden="true">→</span></a>';
       } else {
-        rc.innerHTML = '<span class="k">All caught up</span><div style="display:flex;flex-direction:column;gap:4px"><h2>You have finished every lesson that is ready</h2><span class="meta">New lessons are on the way.</span></div><a class="btn" href="learn.html">Back to the library</a>';
+        rc.innerHTML = '<span class="k">All caught up</span><div style="display:flex;flex-direction:column;gap:4px"><h2>You have finished every lesson that is ready</h2><span class="meta">New lessons are on the way.</span></div><a class="btn" href="learn">Back to the library</a>';
       }
 
       /* streak */
@@ -135,7 +135,7 @@
       if (S.review.length) {
         var names = S.review.slice(0, 2).map(function (l) { return DM.esc(l.title); }).join(' and ');
         rv.className = 'review';
-        rv.innerHTML = '<b>' + S.review.length + (S.review.length === 1 ? ' lesson' : ' lessons') + ' to review</b><span>' + names + (S.review.length === 1 ? ' needs' : ' need') + ' another try.</span><a href="quiz.html?id=' + S.review[0].id + '">Review now →</a>';
+        rv.innerHTML = '<b>' + S.review.length + (S.review.length === 1 ? ' lesson' : ' lessons') + ' to review</b><span>' + names + (S.review.length === 1 ? ' needs' : ' need') + ' another try.</span><a href="quiz?id=' + S.review[0].id + '">Review now →</a>';
       } else {
         rv.className = 'review calm';
         rv.innerHTML = '<b>Nothing to review</b><span>Lessons you do not pass on the first try show up here.</span>';
@@ -152,7 +152,7 @@
         var m = DM.sectionMastered(s, prog);
         var cls = done ? 'done' : (s === curSec ? 'cur' : '');
         var meta = done ? 'Done' : allSoon ? 'Coming soon' : (s === curSec || m) ? m + ' of ' + s.lessons.length + ' lessons' : s.lessons.length + ' lessons';
-        html += '<a class="tile ' + cls + '" href="learn.html#sec-' + (i + 1) + '"><span class="circle">' + svgIcon(s.icon) + '</span><span class="tt"><b>' + DM.esc(s.title) + '</b><span>' + meta + '</span></span>' + (done ? CHECK.replace('<svg ', '<svg class="ck" ') : '') + '</a>';
+        html += '<a class="tile ' + cls + '" href="learn#sec-' + (i + 1) + '"><span class="circle">' + svgIcon(s.icon) + '</span><span class="tt"><b>' + DM.esc(s.title) + '</b><span>' + meta + '</span></span>' + (done ? CHECK.replace('<svg ', '<svg class="ck" ') : '') + '</a>';
       });
       $('tiles').innerHTML = html;
       $('path-count').textContent = doneCount + ' of ' + secs.length + ' sections done';
@@ -177,7 +177,7 @@
           var mastered = prog[l.id] && prog[l.id].mastered, now = S.resume && S.resume.id === l.id, nxt = S.next && S.next.id === l.id;
           var st = mastered ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B7F4B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Mastered"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' : now ? '<span class="dot" role="img" aria-label="Up now"></span>' : nxt ? '<span class="dot ring" role="img" aria-label="Up next"></span>' : '';
           var tail = now ? '<span class="pill">' + (S.started ? 'Resume' : 'Start') + '</span>' : '<span class="min">' + l.min + ' min</span>';
-          rows += '<a class="lesson' + (now ? ' now' : '') + '" href="lesson.html?id=' + l.id + '"><span class="st">' + st + '</span><span class="nm">' + DM.esc(l.title) + '</span>' + tail + '</a>';
+          rows += '<a class="lesson' + (now ? ' now' : '') + '" href="lesson?id=' + l.id + '"><span class="st">' + st + '</span><span class="nm">' + DM.esc(l.title) + '</span>' + tail + '</a>';
         });
         var open = (s === curSec && !location.hash) || location.hash === '#sec-' + (i + 1);
         html += '<section class="sec ' + state + (open ? ' open' : '') + '" id="sec-' + (i + 1) + '"><button class="sec-head" type="button" aria-expanded="' + open + '" aria-controls="les-' + (i + 1) + '"><span class="circle">' + svgIcon(s.icon) + '</span><span class="tt"><b>' + DM.esc(s.title) + '</b><span>' + meta + '</span></span>' + (done ? CHECK : '') + '<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#657084" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="lessons" id="les-' + (i + 1) + '">' + rows + '</div></section>';
@@ -207,7 +207,7 @@
 
   P.lesson = function () {
     var l = DM.find(qs('id'));
-    if (!l || l.soon) { location.replace('learn.html'); return; }
+    if (!l || l.soon) { location.replace('learn'); return; }
     DM.guard().then(function (u) {
       var st = { n: 0, toc: [] };
       var body = l.blocks.map(function (b) { return blockHtml(b, st); }).join('');
@@ -220,15 +220,15 @@
         if (!x) return '<span></span>';
         var inner = '<small>' + label + '</small><strong>' + DM.esc(x.title) + '</strong>';
         var st = right ? ' style="text-align:right"' : '';
-        return x.soon ? '<div class="soonpn"' + st + '>' + inner.replace('</strong>', '</strong><small>Coming soon</small>') + '</div>' : '<a href="lesson.html?id=' + x.id + '"' + st + '>' + inner + '</a>';
+        return x.soon ? '<div class="soonpn"' + st + '>' + inner.replace('</strong>', '</strong><small>Coming soon</small>') + '</div>' : '<a href="lesson?id=' + x.id + '"' + st + '>' + inner + '</a>';
       }
       var stars = [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" data-n="' + n + '" aria-label="' + n + (n === 1 ? ' star' : ' stars') + '" aria-pressed="false">' + STAR + '</button>'; }).join('');
       var main = '<div class="wrap"><article>' +
-        '<nav class="crumbs" aria-label="Breadcrumb"><a href="learn.html">Learn</a><span aria-hidden="true" style="color:#757575">/</span><a href="learn.html#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>' + DM.esc(l.title) + '</span></nav>' +
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="learn">Learn</a><span aria-hidden="true" style="color:#757575">/</span><a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>' + DM.esc(l.title) + '</span></nav>' +
         '<div style="display:flex;flex-direction:column;gap:16px"><h1>' + DM.esc(l.title) + '</h1><p class="byline">Written by Dollar Matters student volunteers' + (l.reviewed ? ' · Reviewed by ' + DM.esc(l.reviewed) : '') + ' · ' + l.min + ' min read</p></div>' +
         '<div class="audio" id="audio" hidden><button class="play" id="play" type="button" aria-label="Listen to this lesson"><svg id="play-ic" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div style="flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:10px"><span id="audio-l" style="font-size:14px;font-weight:500;color:#657084">Listen · ' + l.min + ' min</span><div aria-hidden="true" style="height:6px;border-radius:999px;background:#E2E6EA;position:relative;overflow:hidden"><div id="audio-bar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#182E71;border-radius:999px"></div></div></div><button class="speed" id="speed" type="button" aria-label="Playback speed">1×</button></div>' +
         '<div id="content" style="display:flex;flex-direction:column;gap:20px">' + body + '</div>' + gl + faq +
-        '<a class="cta" href="quiz.html?id=' + l.id + '"><span>Practice what you just learned</span><span aria-hidden="true">→</span></a>' +
+        '<a class="cta" href="quiz?id=' + l.id + '"><span>Practice what you just learned</span><span aria-hidden="true">→</span></a>' +
         '<section class="rating" aria-labelledby="rating-h"><div style="display:flex;flex-direction:column;gap:2px"><span class="t" id="rating-h">Help us improve</span><span class="s" id="rating-s">How useful was this lesson?</span></div><div class="stars" id="stars">' + stars + '</div></section>' +
         '<div class="pn">' + pn(prev, '← Previous', false) + pn(next, 'Next →', true) + '</div></article></div>';
       $('lesson-root').innerHTML = main;
@@ -281,12 +281,12 @@
       return pick.then(function (l) { return [u, l, key, saved]; });
     }).then(function (r) {
       var l = r[1], key = r[2], saved = r[3];
-      if (!l || l.soon || !l.quiz) { location.replace('learn.html'); return; }
+      if (!l || l.soon || !l.quiz) { location.replace('learn'); return; }
       var Q = l.quiz, L = ['A', 'B', 'C', 'D'], root = $('quiz');
       var st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null };
       if (saved && saved.id === l.id && saved.q < Q.length) st = { q: saved.q, sel: saved.sel, picked: saved.picked, score: saved.score, done: false, saved: null };
       function keep() { try { if (st.done) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ id: l.id, q: st.q, sel: st.sel, picked: st.picked, score: st.score })); } catch (e) {} }
-      $('q-crumbs').innerHTML = '<a href="learn.html#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson.html?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
+      $('q-crumbs').innerHTML = '<a href="learn#sec-' + (l.secIndex + 1) + '">' + DM.esc(l.sec.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><a href="lesson?id=' + l.id + '">' + DM.esc(l.title) + '</a><span aria-hidden="true" style="color:#757575">/</span><span>Practice</span>';
       document.title = 'Practice: ' + l.title + ' | Dollar Matters';
 
       function confetti() {
@@ -303,8 +303,8 @@
           var need = Math.ceil(Q.length * 2 / 3), pass = st.score >= need;
           var av = DM.available(), nxt = av[av.indexOf(l) + 1];
           var msg = pass ? 'Lesson mastered.' + (nxt ? ' Next up: ' + DM.esc(nxt.title) + '.' : ' You have finished every lesson that is ready.') : 'Almost there. Look back over the lesson, then try again whenever you are ready. Getting ' + need + ' of ' + Q.length + ' marks it as mastered.';
-          var btns = (pass && nxt ? '<a class="btn" href="lesson.html?id=' + nxt.id + '">Next lesson</a>' : '<a class="btn" href="lesson.html?id=' + l.id + '">Back to the lesson</a>') +
-            '<button class="btn ghost" type="button" id="again">Practice again</button><a class="btn ghost" href="learn.html">Back to the library</a>';
+          var btns = (pass && nxt ? '<a class="btn" href="lesson?id=' + nxt.id + '">Next lesson</a>' : '<a class="btn" href="lesson?id=' + l.id + '">Back to the lesson</a>') +
+            '<button class="btn ghost" type="button" id="again">Practice again</button><a class="btn ghost" href="learn">Back to the library</a>';
           root.innerHTML = '<div class="result"><span class="score" style="color:' + (pass ? '#1B7F4B' : '#C8305E') + '">' + st.score + ' of ' + Q.length + '</span><p>' + msg + '</p>' + (st.saved === false ? '<p class="msg err">We could not save this result. Check your connection and try again.</p>' : '') + '<div class="row">' + btns + '</div></div>';
           $('again').onclick = function () { st = { q: 0, sel: null, picked: null, score: 0, done: false, saved: null }; render(); };
           return;
@@ -375,7 +375,7 @@
         var b = $('delete');
         if (!armed) { armed = true; b.textContent = 'Click again to delete for good'; timer = setTimeout(function () { armed = false; b.textContent = 'Delete my account'; }, 6000); return; }
         clearTimeout(timer); busy(b, true, 'Deleting');
-        DM.deleteAccount().then(function () { location.href = 'index.html'; })
+        DM.deleteAccount().then(function () { location.href = './'; })
           .catch(function (e) { busy(b, false); armed = false; b.textContent = 'Delete my account'; say($('delete-msg'), DM.friendly(e), 'err'); });
       });
     });

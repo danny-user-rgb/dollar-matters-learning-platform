@@ -14,14 +14,14 @@ A free, student-led financial literacy platform. It is a plain static site (HTML
 
 | File | Page |
 | --- | --- |
-| `index.html` | Log in and create account |
-| `forgot-password.html` | Ask for a reset link |
-| `reset-password.html` | Choose a new password (from the email link) |
-| `dashboard.html` | Home |
-| `learn.html` | Learn library (ten sections) |
-| `lesson.html?id=...` | A lesson |
-| `quiz.html?id=...` | Practice for a lesson |
-| `settings.html` | Settings |
+| `/` | Log in and create account |
+| `/forgot-password` | Ask for a reset link |
+| `/reset-password` | Choose a new password (from the email link) |
+| `/dashboard` | Home |
+| `/learn` | Learn library (ten sections) |
+| `/lesson?id=...` | A lesson |
+| `/quiz?id=...` | Practice for a lesson |
+| `/settings` | Settings |
 
 Code lives in `assets/`: `lessons.js` (all course content), `app.js` (accounts and progress), `pages.js` (what each page does), `config.js` (your Supabase keys) and `styles.css`. The database setup is in `supabase/schema.sql`.
 
@@ -32,7 +32,7 @@ Until you do this the site runs in demo mode: accounts and progress are saved in
 1. Create a free project at supabase.com.
 2. In the project, open SQL Editor, paste all of `supabase/schema.sql`, and run it.
 3. Open Project Settings, then API. Copy the Project URL and the `anon` public key into `assets/config.js`. The anon key is safe to publish. Row-level security makes sure each person can only read and change their own data.
-4. Open Authentication, then URL Configuration. Set Site URL to your GitHub Pages address (for example `https://danny-user-rgb.github.io/dollar-matters-learning-platform/`) and add `.../reset-password.html` to Redirect URLs.
+4. Open Authentication, then URL Configuration. Set Site URL to your GitHub Pages address (for example `https://danny-user-rgb.github.io/dollar-matters-learning-platform/`) and add `.../reset-password` to Redirect URLs.
 5. Optional: under Authentication, then Providers, then Email, turn off "Confirm email" if you want people to get in straight after signing up. Leave it on if you want them to confirm their address first.
 6. Commit the change to `assets/config.js`. Done.
 

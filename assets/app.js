@@ -11,6 +11,11 @@
 
   function today() { return new Date().toLocaleDateString('en-CA'); }
   function nowIso() { return new Date().toISOString(); }
+  /* Show pretty addresses: /dashboard instead of /dashboard.html, and / instead of /index.html */
+  try {
+    var p = location.pathname;
+    if (/\.html$/.test(p)) { history.replaceState(null, '', p.replace(/index\.html$/, '').replace(/\.html$/, '') + location.search + location.hash); }
+  } catch (e) {}
   function pageUrl(name) { return new URL(name, location.href).href; }
 
   /* ---------- course helpers ---------- */
@@ -109,12 +114,12 @@
       });
     },
     signUp: function (a) {
-      return sb.auth.signUp({ email: a.email.trim(), password: a.password, options: { data: { first_name: a.first }, emailRedirectTo: pageUrl('dashboard.html') } })
+      return sb.auth.signUp({ email: a.email.trim(), password: a.password, options: { data: { first_name: a.first }, emailRedirectTo: pageUrl('dashboard') } })
         .then(function (r) { if (r.error) throw r.error; return { needsConfirm: !r.data.session }; });
     },
     signIn: function (a) { return sb.auth.signInWithPassword({ email: a.email.trim(), password: a.password }).then(function (r) { if (r.error) throw r.error; }); },
     signOut: function () { return sb.auth.signOut(); },
-    sendReset: function (email) { return sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: pageUrl('reset-password.html') }).then(function (r) { if (r.error) throw r.error; }); },
+    sendReset: function (email) { return sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: pageUrl('reset-password') }).then(function (r) { if (r.error) throw r.error; }); },
     updatePassword: function (pw) { return sb.auth.updateUser({ password: pw }).then(function (r) { if (r.error) throw r.error; }); },
     verifyPassword: function (pw) { return sb.auth.signInWithPassword({ email: cur.email, password: pw }).then(function (r) { return !r.error; }); },
     updateProfile: function (p) {
@@ -152,7 +157,7 @@
     user: function () { return B.user().then(function (u) { cur = u; return u; }); },
     guard: function () {
       return DM.user().then(function (u) {
-        if (!u) { location.replace('index.html'); return new Promise(function () {}); }
+        if (!u) { location.replace('./'); return new Promise(function () {}); }
         return u;
       });
     },
@@ -229,7 +234,7 @@
     page: function (fn) {
       document.addEventListener('DOMContentLoaded', function () {
         var out = document.querySelector('.logout a');
-        if (out) out.addEventListener('click', function (e) { e.preventDefault(); DM.signOut().then(function () { location.href = 'index.html'; }); });
+        if (out) out.addEventListener('click', function (e) { e.preventDefault(); DM.signOut().then(function () { location.href = './'; }); });
         fn();
       });
     }
