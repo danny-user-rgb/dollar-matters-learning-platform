@@ -14,7 +14,7 @@ input:focus{outline:none;border-color:#182E71;box-shadow:0 0 0 4px rgba(24,46,11
 @media (prefers-reduced-motion:reduce){main{animation:none}*{transition:none !important}html{scroll-behavior:auto}}
 
 /* layout */
-.page{min-height:100vh;display:flex;flex-wrap:wrap}
+.page{min-height:100vh;display:flex;flex-wrap:wrap;align-content:flex-start}
 .rail-wrap{flex:0 0 auto;max-width:100%;background:#FFFFFF;border-right:1px solid #E2E6EA}
 .rail{position:sticky;top:0;z-index:30;width:80px;height:100vh;height:100dvh;padding:24px 16px 28px;display:flex;flex-direction:column;gap:20px}
 main{flex:999 1 560px;min-width:0;padding:32px 40px 56px}
