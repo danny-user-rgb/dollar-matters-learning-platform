@@ -349,6 +349,47 @@ window.DM_COURSE = [
           { p: 'What does a sinking fund turn a big, scary bill into?', o: ['A tax', 'A small monthly habit', 'A loan', 'A new account fee'], a: 1, why: 'It turns a big bill into a small, boring monthly habit.' },
           { p: 'Where should sinking fund money be kept?', o: ['In cash in a drawer', 'Mixed into checking', 'On a credit card', 'In a separate savings account or labeled sub-account'], a: 3, why: 'Keeping it apart from everyday spending, so it does not look available, helps it last until the bill comes.' }
         ]
+      },
+      {
+        id: 'budgeting-5', title: 'Budgeting for your first place', min: 7,
+        blocks: [
+          { t: 'p', x: 'Rent is usually the biggest line in a budget, and your first lease is a big commitment. A little planning before you sign can save you from a squeeze that lasts the whole year.' },
+          { t: 'h2', x: 'How much rent is too much' },
+          { t: 'p', x: 'A common guideline is to keep rent around 30% of your gross income, which is your pay before taxes. Many people feel more comfortable below that, especially when they also have student loans or a car payment. Remember to add utilities, internet and renters insurance when you compare places.' },
+          { t: 'example', title: 'Example: $3,600 of gross income a month', amounts: [['Gross income', '$3,600'], ['30% guideline', '$1,080'], ['A comfortable target', 'Often lower']] },
+          { t: 'h2', x: 'The costs before you move in' },
+          { t: 'p', x: 'Moving in costs more than the first month of rent. Most landlords ask for a <strong>security deposit</strong>, often equal to one month of rent, plus the first month of rent and sometimes an application fee. Add moving costs and basic furniture.' },
+          { t: 'example', title: 'Example: upfront costs for a $1,200 apartment', amounts: [['First month of rent', '$1,200'], ['Security deposit', '$1,200'], ['Application fee', '$50'], ['Total before you move in', '$2,450']] },
+          { t: 'card', k: 'insight', x: 'Start saving for move-in costs before you tour. A sinking fund is a good fit, because you know the bill is coming.' },
+          { t: 'h2', x: 'Read the lease' },
+          { t: 'p', x: 'A <strong>lease</strong> is a legal contract, usually for 12 months. Check the monthly rent, the due date, late fees, what happens if you leave early, who pays which utilities, and the rules on guests, pets and subletting. Ask about anything you do not understand before you sign.' },
+          { t: 'card', k: 'mistake', x: 'Skipping the move-in inspection. Take dated photos of every room and report existing damage in writing, so you can protect your security deposit when you leave.' },
+          { t: 'h2', x: 'Living with roommates' },
+          { t: 'p', x: 'With roommates, put the rent split in writing. If everyone signs the same lease, each person may be responsible for the full rent if someone stops paying, so choose roommates carefully and keep the paperwork.' },
+          { t: 'card', k: 'try', x: 'Write down your gross monthly income and multiply it by 0.30. Use that number as the top of your search range, then add utilities to see the real monthly cost.' }
+        ],
+        glossary: [
+          ['Security deposit', 'Money you pay a landlord before moving in, which can be returned if you leave the place in good shape.'],
+          ['Lease', 'A legal contract for renting a place, usually for 12 months.'],
+          ['Gross income', 'Your pay before taxes and other deductions are taken out.'],
+          ['Subletting', 'Renting your place to someone else for part of your lease.']
+        ],
+        faq: [
+          ['Can a landlord keep my entire deposit?', 'Not for normal wear and tear. Rules vary by state, so check your state\'s tenant rules and keep your move-in photos.'],
+          ['What if I need to leave before the lease ends?', 'You may owe rent for the remaining months or a fee. Check what the lease says about leaving early, and ask whether subletting is allowed.']
+        ],
+        quiz: [
+          { p: 'What is a common guideline for rent?', o: ['About 30% of gross income', 'About 90% of take-home pay', 'About 5% of income', 'Rent has no guideline'], a: 0, why: 'A common guideline is to keep rent around 30% of your gross income.' },
+          { p: 'What is gross income?', o: ['Your rent', 'Your pay after taxes', 'Your pay before taxes', 'Your savings'], a: 2, why: 'Gross income is your pay before taxes and other deductions.' },
+          { p: 'With $3,600 of gross income a month, what is 30%?', o: ['$3,060', '$1,080', '$720', '$1,200'], a: 1, why: '30% of $3,600 is $1,080.' },
+          { p: 'What else should you add when comparing places?', o: ['Your credit score', 'Utilities, internet and renters insurance', 'Nothing', 'Only the rent'], a: 1, why: 'Those costs add to the real monthly cost of a place.' },
+          { p: 'A security deposit is often equal to:', o: ['One year of rent', 'Ten dollars', 'Nothing', 'One month of rent'], a: 3, why: 'Most landlords ask for a security deposit, often equal to one month of rent.' },
+          { p: 'In the example, what is the total before you move into a $1,200 apartment?', o: ['$2,450', '$1,250', '$1,200', '$3,600'], a: 0, why: 'First month $1,200 plus a $1,200 deposit plus a $50 application fee is $2,450.' },
+          { p: 'What is a lease?', o: ['A tax form', 'A legal contract for renting a place, usually for 12 months', 'A bank account', 'A type of loan'], a: 1, why: 'A lease is a legal contract, usually for 12 months.' },
+          { p: 'Which is worth checking in a lease?', o: ['The color of the building', 'Late fees and rules on leaving early', 'The neighborhood\'s name', 'The landlord\'s favorite team'], a: 1, why: 'Check the rent, due date, late fees, what happens if you leave early, who pays which utilities, and rules on guests, pets and subletting.' },
+          { p: 'Why take dated photos at move-in?', o: ['To pay less tax', 'To cancel the lease', 'To raise your rent', 'To protect your security deposit when you leave'], a: 3, why: 'Dated photos and written reports of existing damage help protect your deposit.' },
+          { p: 'If roommates all sign the same lease, what may be true?', o: ['The landlord pays', 'Nobody is responsible', 'Only the oldest pays', 'Each person may be responsible for the full rent'], a: 3, why: 'If someone stops paying, each person on the lease may be responsible for the full rent.' }
+        ]
       }
     ]
   },
@@ -506,6 +547,48 @@ window.DM_COURSE = [
           { p: 'Which is a way to check that an institution is insured?', o: ['Check the app store rating', 'Ask a friend', 'Look at its ads', 'Look it up on the FDIC or NCUA website'], a: 3, why: 'The FDIC and NCUA both have tools on their websites where you can look up an institution.' },
           { p: 'A fintech app says it holds your money. What should you check?', o: ['That it is free', 'That the app has a nice design', 'That it is held at an insured bank behind the app', 'That it has many users'], a: 2, why: 'Many apps partner with an insured bank. Check that your money is held at an insured bank, not only at the app.' },
           { p: 'Credit unions are insured by:', o: ['NCUA', 'No one', 'The IRS', 'FDIC only'], a: 0, why: 'Credit unions are insured by the NCUA with the same $250,000 standard limit.' }
+        ]
+      },
+      {
+        id: 'banking-5', title: 'Spotting scams and protecting your accounts', min: 6,
+        blocks: [
+          { t: 'p', x: 'Scams work because they feel real and urgent, not because the people who fall for them are careless. Anyone can be fooled on a busy day. A few simple habits make you much harder to trick.' },
+          { t: 'h2', x: 'How most scams work' },
+          { t: 'p', x: 'Almost every scam follows one pattern. Someone pretends to be a person or company you trust, such as your bank, a government agency, a boss or a recruiter. They create <strong>urgency</strong>, with a message like "your account will be closed today," and they ask you to act fast: click a link, share a code, or send money. Fake messages like this are called <strong>phishing</strong>.' },
+          { t: 'card', k: 'insight', x: 'Urgency is the biggest warning sign. Real organizations give you time and let you check on your own.' },
+          { t: 'h2', x: 'Rules that stop most scams' },
+          { t: 'p', x: 'Never share a one-time code, password or PIN with anyone, even if they say they work for your bank. Your bank will not ask for them. If a call, text or email worries you, hang up and contact the organization using the number on your card or in its official app, not the number in the message.' },
+          { t: 'p', x: 'Be careful with any request to pay by gift card, wire transfer or cash app. Real businesses and government agencies do not demand gift cards, and payments sent through apps are often very hard to get back.' },
+          { t: 'example', title: 'Example: a fake job offer', amounts: [['A stranger sends you a check for', '$2,000'], ['You send back the "extra"', '$1,500'], ['The check bounces and you lose', '$1,500']] },
+          { t: 'card', k: 'mistake', x: 'Trusting a check because the money shows in your account. Banks may make funds available before a check has fully cleared, and a fake check can bounce days later.' },
+          { t: 'h2', x: 'Lock down your accounts' },
+          { t: 'p', x: 'Use a different, long password for every important account, and a password manager to remember them. Turn on <strong>two-factor authentication</strong>, which asks for a second proof such as a code from an app, so a stolen password alone is not enough. Turn on alerts for card and bank activity so you spot problems early.' },
+          { t: 'p', x: 'You can also place a <strong>credit freeze</strong> with each of the three credit bureaus. It is free, and it stops most people from opening new accounts in your name. You can lift it when you need to apply for credit.' },
+          { t: 'h2', x: 'If it happens to you' },
+          { t: 'p', x: 'Act quickly. Contact your bank or card issuer right away, change the passwords involved, and report the scam at ReportFraud.ftc.gov. For credit cards, federal law limits what you can be made to pay for unauthorized charges to $50 at most, which is one reason many people use a credit card for online shopping.' },
+          { t: 'card', k: 'try', x: 'Turn on two-factor authentication for your email and your bank today. Start with email, because it can be used to reset your other accounts.' }
+        ],
+        glossary: [
+          ['Phishing', 'A fake message that pretends to come from someone you trust, meant to steal your information or money.'],
+          ['Two-factor authentication', 'A second proof of identity, such as a code from an app, required in addition to your password.'],
+          ['Credit freeze', 'A free lock on your credit reports that stops new accounts from being opened in your name.'],
+          ['Password manager', 'An app that creates and stores a different strong password for each account.']
+        ],
+        faq: [
+          ['Will my bank ever ask for my password?', 'No. A bank may ask security questions when you call it, but it will not ask for your password, your PIN or a one-time code it just sent you.'],
+          ['Can I still check my own credit with a freeze?', 'Yes. A freeze blocks new lenders from seeing your report, but you can still see your own report, and your existing accounts keep working.']
+        ],
+        quiz: [
+          { p: 'What is phishing?', o: ['A kind of savings account', 'A type of loan', 'A tax form', 'A fake message pretending to be someone you trust'], a: 3, why: 'Phishing is a fake message that pretends to come from a person or company you trust, meant to steal your information or money.' },
+          { p: 'What is the biggest warning sign of a scam?', o: ['A long message', 'Urgency', 'A company name', 'A polite tone'], a: 1, why: 'Scammers create urgency so you act before you think. Real organizations give you time to check.' },
+          { p: 'A text says your account closes today unless you click a link. What is the best move?', o: ['Reply with your password', 'Contact the bank using the number on your card or in its official app', 'Forward it to friends', 'Click the link quickly'], a: 1, why: 'Contact the organization yourself using a number you already trust, not the one in the message.' },
+          { p: 'Which should you never share with anyone?', o: ['The city you live in', 'Your favorite color', 'A one-time code', 'Your first name'], a: 2, why: 'Your bank will not ask for one-time codes, passwords or PINs, so anyone who does is a red flag.' },
+          { p: 'Which payment request is a classic red flag?', o: ['Pay by card on a known site', 'Pay with gift cards', 'Pay by check from your own bank', 'Pay at a store register'], a: 1, why: 'Real businesses and government agencies do not demand gift cards.' },
+          { p: 'A stranger sends a check, asks you to send back part, and the check bounces. What happens?', o: ['Nothing', 'The stranger loses the money', 'The bank pays you extra', 'You lose the money you sent'], a: 3, why: 'The money you sent is real, and the fake check bounces days later.' },
+          { p: 'What does two-factor authentication add?', o: ['A longer password', 'A second proof beyond your password', 'A credit limit', 'A bank fee'], a: 1, why: 'A stolen password alone is not enough when a second proof, such as an app code, is required.' },
+          { p: 'What does a credit freeze do?', o: ['Stops new accounts from being opened in your name', 'Cancels your cards', 'Raises your score', 'Lowers your interest rates'], a: 0, why: 'A freeze is free and stops most people from opening new accounts in your name. You can lift it when you apply for credit.' },
+          { p: 'By federal law, the most you can be made to pay for unauthorized credit card charges is:', o: ['$500', 'Everything', '$5,000', '$50'], a: 3, why: 'Federal law limits your responsibility for unauthorized credit card charges to $50 at most.' },
+          { p: 'Which account should you secure first, because it can reset your others?', o: ['Your email', 'A game account', 'A library card', 'A store loyalty card'], a: 0, why: 'Email can be used to reset your other accounts, so protect it first.' }
         ]
       }
     ]
@@ -976,6 +1059,44 @@ window.DM_COURSE = [
           { p: 'The higher the interest rate:', o: ['The easier it is to profit', 'The less it matters', 'The harder the purchase has to work for you to come out ahead', 'The lower your payment'], a: 2, why: 'Interest rate is a good shortcut. The higher the rate, the harder the thing you bought needs to work.' },
           { p: 'Why can "good" debt still be risky?', o: ['It cancels itself', 'It is always free', 'The loan can be too big for your income', 'It never has payments'], a: 2, why: 'A loan for something valuable can still be too big for your income.' }
         ]
+      },
+      {
+        id: 'debt-5', title: 'Buy now, pay later', min: 6,
+        blocks: [
+          { t: 'p', x: 'Buy now, pay later, often shortened to <strong>BNPL</strong>, lets you split a purchase into smaller payments. It shows up at checkout online and in stores, and it can look like a friendlier way to pay. It is still borrowing, and it works best when you treat it that way.' },
+          { t: 'h2', x: 'How it works' },
+          { t: 'p', x: 'A common plan splits the price into four equal payments. You pay the first at checkout, and the rest come out every two weeks. Many short plans charge no interest if you pay on time. Longer plans for bigger purchases can charge interest, sometimes at rates close to a credit card.' },
+          { t: 'example', title: 'Example: a $120 pair of shoes in four payments', amounts: [['At checkout', '$30'], ['Two weeks later', '$30'], ['Four weeks later', '$30'], ['Six weeks later', '$30']] },
+          { t: 'card', k: 'insight', x: 'A payment in the future is still a payment. Put every due date in your calendar the day you buy.' },
+          { t: 'h2', x: 'Where people get into trouble' },
+          { t: 'p', x: 'The risk is rarely one plan. It is several at once. Four small plans from four stores can add up to a lot of payments each month, and they are easy to lose track of. A missed payment can mean late fees, and when the payment is pulled from your checking account, an empty balance can mean overdraft fees on top.' },
+          { t: 'p', x: 'Some providers report to the credit bureaus, and the rules are still changing, so a late BNPL payment may hurt your credit even though the plan felt small. Returns can be confusing too: you may still owe the next payment until the store processes your refund.' },
+          { t: 'card', k: 'mistake', x: 'Using BNPL to afford something you could not afford otherwise. If the full price does not fit your budget, splitting it does not change that.' },
+          { t: 'h2', x: 'A simple test' },
+          { t: 'p', x: 'Before you choose BNPL, ask three questions. Would I buy this if I had to pay the full price today? Do the payments fit my budget without touching my savings? Do I know the total cost, including any interest and fees? If any answer is no, wait.' },
+          { t: 'card', k: 'try', x: 'Write down every BNPL plan you have, with the next due date and amount. If you have none, decide now what your rule will be.' }
+        ],
+        glossary: [
+          ['BNPL', 'Buy now, pay later. A way to split a purchase into smaller payments over time.'],
+          ['Installment', 'One of the equal payments a purchase is split into.'],
+          ['Late fee', 'A charge added when a payment arrives after its due date.']
+        ],
+        faq: [
+          ['Is BNPL better than a credit card?', 'It depends. A short, interest-free plan can cost less than carrying a card balance. But a card that you pay in full each month costs nothing, and BNPL makes it easier to stack up many small payments.'],
+          ['Does BNPL always avoid interest?', 'No. Many short plans have none if you pay on time, but longer plans can charge interest. Check the total cost before you agree.']
+        ],
+        quiz: [
+          { p: 'What does BNPL let you do?', o: ['Open a savings account', 'Pay nothing ever', 'Raise your credit score', 'Split a purchase into smaller payments'], a: 3, why: 'Buy now, pay later splits a purchase into smaller payments over time. It is still borrowing.' },
+          { p: 'What is a common short BNPL plan?', o: ['One payment in ten years', 'Four equal payments, with the first at checkout', 'No payments at all', 'Twenty payments of $1'], a: 1, why: 'A common plan splits the price into four equal payments, one at checkout and the rest every two weeks.' },
+          { p: 'A $120 purchase is split into four equal payments. How much is each?', o: ['$24', '$40', '$120', '$30'], a: 3, why: '$120 divided by 4 is $30.' },
+          { p: 'When do many short BNPL plans charge no interest?', o: ['If you pay on time', 'Only for adults over 40', 'Never', 'Only on weekends'], a: 0, why: 'Many short plans charge no interest if you pay on time, but longer plans can charge it.' },
+          { p: 'What is the bigger risk with BNPL?', o: ['Reading the terms', 'Having several plans at once and losing track', 'Paying on time', 'Having one small plan'], a: 1, why: 'Several plans at once can add up to many payments each month that are easy to lose track of.' },
+          { p: 'A BNPL payment is pulled from checking with an empty balance. What can happen on top of the late payment?', o: ['A bonus', 'A higher score', 'A lower price', 'Overdraft fees'], a: 3, why: 'An empty balance can mean overdraft fees on top of any late fee.' },
+          { p: 'Why can a late BNPL payment matter for your credit?', o: ['It cancels your debt', 'Credit bureaus never see it', 'It always raises your score', 'Some providers report to the credit bureaus'], a: 3, why: 'Some providers report to the credit bureaus, and the rules are still changing.' },
+          { p: 'You return an item bought with BNPL. What may still be true?', o: ['You never owe anything again', 'You may owe the next payment until the refund is processed', 'The store pays you double', 'The plan renews itself'], a: 1, why: 'Returns can be confusing, since you may still owe the next payment until the store processes your refund.' },
+          { p: 'Which is one of the three questions to ask before using BNPL?', o: ['Is it on sale?', 'Would I buy this if I had to pay the full price today?', 'Is my friend using it?', 'Does the logo look nice?'], a: 1, why: 'If you would not buy it at full price today, splitting the price will not make it affordable.' },
+          { p: 'What does splitting the price of something you cannot afford change?', o: ['It makes it free', 'It makes it affordable', 'Nothing, it still does not fit your budget', 'It removes the debt'], a: 2, why: 'Splitting the price does not change whether the full price fits your budget.' }
+        ]
       }
     ]
   },
@@ -1132,6 +1253,46 @@ window.DM_COURSE = [
           { p: 'Why is a $500 credit worth more than a $500 deduction?', o: ['Deductions are bigger', 'They are the same', 'Credits are taxed', 'The credit saves $500 while the deduction saves only a share'], a: 3, why: 'A deduction saves about $50 to $120 depending on your bracket, while a credit saves exactly $500.' },
           { p: 'Which credit helps with college costs?', o: ['FICA', 'The standard deduction', 'American Opportunity Credit', 'A W-4'], a: 2, why: 'Education credits such as the American Opportunity Credit can help with college costs.' },
           { p: 'What is the mistake in paying a preparer to find credits?', o: ['You may be able to claim them yourself for free', 'Credits are always denied', 'Preparers are illegal', 'You owe more'], a: 0, why: 'Start with official free filing options instead of paying for credits you could claim yourself.' }
+        ]
+      },
+      {
+        id: 'taxes-5', title: 'Side income and the 1099', min: 7,
+        blocks: [
+          { t: 'p', x: 'Side gigs, freelance work, tutoring and selling things online can bring in real money. They also change your taxes. When you work for yourself, nobody withholds tax from your pay, so the job of setting money aside falls to you.' },
+          { t: 'h2', x: 'Employee vs independent contractor' },
+          { t: 'p', x: 'An employee gets a W-2, and tax is withheld from each paycheck. An <strong>independent contractor</strong> or freelancer is paid in full and may receive a <strong>1099</strong> form from the companies that paid them. Even if you never receive a form, income from side work is taxable and belongs on your return.' },
+          { t: 'h2', x: 'Self-employment tax' },
+          { t: 'p', x: 'Employees split Social Security and Medicare taxes with their employer. When you work for yourself, you pay both halves. This is called <strong>self-employment tax</strong>, and it is about 15.3% of your net earnings. It applies once you earn $400 or more from self-employment in a year, and it comes on top of regular income tax.' },
+          { t: 'example', title: 'Example: a freelance month', amounts: [['You were paid', '$1,000'], ['Business costs', '$200'], ['Net profit', '$800']] },
+          { t: 'card', k: 'insight', x: 'Tax is based on profit, which is what is left after business costs, not on everything you were paid.' },
+          { t: 'h2', x: 'Pay as you go: estimated taxes' },
+          { t: 'p', x: 'Because nothing is withheld, the IRS expects you to pay during the year, usually four times, around April, June, September and January. These are called <strong>quarterly estimated taxes</strong>. A common habit is to move a share of every payment, often 25% to 30%, into a separate savings account the day you are paid. Your exact share depends on your income, so treat that range as a starting point.' },
+          { t: 'card', k: 'mistake', x: 'Spending every payment and hoping to sort it out in April. A surprise tax bill is much harder to pay all at once.' },
+          { t: 'h2', x: 'Keep records and track costs' },
+          { t: 'p', x: 'Keep a simple record of what you earn and what you spend on the work, such as supplies, software or business mileage. Those costs can reduce your profit, and so your tax. Save receipts and write down the purpose of each one.' },
+          { t: 'card', k: 'try', x: 'Open a separate savings account for taxes and set one rule: every payment from side work, move 25% of it there on the same day.' }
+        ],
+        glossary: [
+          ['1099', 'A form that reports payments made to an independent contractor, sent by the companies that paid them.'],
+          ['Independent contractor', 'A person who works for themselves and is paid in full, with no tax withheld.'],
+          ['Self-employment tax', 'The Social Security and Medicare tax you pay on your own earnings when you have no employer, about 15.3%.'],
+          ['Estimated taxes', 'Payments you make during the year on income that has no tax withheld.']
+        ],
+        faq: [
+          ['What if I only earn a little on the side?', 'You still report it. If your net self-employment earnings are $400 or more, you generally owe self-employment tax too.'],
+          ['Should I set aside the same share every time?', 'A steady share is a good start. At the end of the year, compare what you saved with what you owed, and adjust the share for next year.']
+        ],
+        quiz: [
+          { p: 'What does an employee receive at year end?', o: ['A loan', 'A W-2', 'Nothing', 'A 1099 only'], a: 1, why: 'Employees get a W-2 and have tax withheld from each paycheck. Independent contractors may receive a 1099.' },
+          { p: 'You earn money from a side gig but never receive a form. Is it taxable?', o: ['Only for adults over 40', 'No, only forms count', 'Only if over $10,000', 'Yes, and it belongs on your return'], a: 3, why: 'Even if you never receive a form, income from side work is taxable and belongs on your return.' },
+          { p: 'What does self-employment tax pay for?', o: ['Social Security and Medicare', 'Sales taxes', 'Property taxes', 'Student loans'], a: 0, why: 'It covers the Social Security and Medicare taxes that an employer would normally split with you.' },
+          { p: 'About how large is self-employment tax?', o: ['0%', '15.3% of net earnings', '50% of net earnings', '1.5% of net earnings'], a: 1, why: 'You pay both halves of Social Security and Medicare, about 15.3% of your net earnings.' },
+          { p: 'At what net self-employment earnings does the tax apply?', o: ['$400,000 or more', '$40,000 or more', '$4 or more', '$400 or more'], a: 3, why: 'It applies once you earn $400 or more from self-employment in a year.' },
+          { p: 'You were paid $1,000 and had $200 in business costs. What is your net profit?', o: ['$1,200', '$1,000', '$800', '$200'], a: 2, why: '$1,000 minus $200 is $800, and tax is based on profit.' },
+          { p: 'How often are quarterly estimated taxes usually paid?', o: ['Every day', 'About four times a year', 'Once every ten years', 'Never'], a: 1, why: 'The IRS expects payments during the year, usually four times, because nothing is withheld.' },
+          { p: 'What is a common habit for self-employed income?', o: ['Hide the income', 'Move 25% to 30% of each payment into a separate savings account', 'Spend it all and sort it out later', 'Give it away'], a: 1, why: 'Moving a share of each payment on the day you are paid prepares you for the tax bill. Treat the range as a starting point.' },
+          { p: 'Why do records of your costs matter?', o: ['They are only for banks', 'They have no use', 'Costs can reduce your profit and so your tax', 'They raise your tax'], a: 2, why: 'Supplies, software and business mileage can reduce your profit, and so your tax. Save receipts.' },
+          { p: 'What is the mistake in spending every payment and hoping to sort it out in April?', o: ['It lowers your income', 'Taxes disappear', 'A surprise tax bill is much harder to pay all at once', 'The IRS pays you'], a: 2, why: 'Without setting money aside, the bill arrives all at once.' }
         ]
       }
     ]
@@ -1326,6 +1487,46 @@ window.DM_COURSE = [
           { p: 'What is risk tolerance?', o: ['Your tax bracket', 'How much you earn', 'How you handle seeing your balance fall', 'Your credit score'], a: 2, why: 'Risk tolerance is how you handle seeing your balance fall.' },
           { p: 'Why is a plan that makes you panic-sell worse than a calmer plan?', o: ['Panic selling is free', 'Calm plans earn guaranteed returns', 'Selling after a drop turns a temporary loss into a permanent one', 'It lowers fees'], a: 2, why: 'Selling after a drop turns a temporary loss into a permanent one.' },
           { p: 'Why is checking your balance daily a mistake?', o: ['It costs a fee', 'It is illegal', 'It lowers your balance', 'It tends to cause stress and impulsive decisions'], a: 3, why: 'Frequent checking tends to cause stress and impulsive decisions.' }
+        ]
+      },
+      {
+        id: 'investing-6', title: 'Opening your first investment account', min: 7,
+        blocks: [
+          { t: 'p', x: 'Opening an investment account is easier than most people expect. It usually takes about fifteen minutes online. The real decisions are which type of account to open and what to put in it.' },
+          { t: 'h2', x: 'Pick the account type' },
+          { t: 'p', x: 'A <strong>brokerage account</strong> is a regular investment account. You can add and withdraw money whenever you like, and you pay tax on gains and dividends. A <strong>Roth IRA</strong> is a retirement account. You invest money you have already paid tax on, it grows tax free, and you can take qualified withdrawals in retirement tax free. You need earned income to contribute, and there are yearly limits.' },
+          { t: 'card', k: 'insight', x: 'If you have a goal decades away, such as retirement, an account with tax benefits is often the better home. For money you may need sooner, a regular brokerage account is more flexible.' },
+          { t: 'h2', x: 'What you will need' },
+          { t: 'p', x: 'Brokerages must verify who you are, so have your Social Security number, a government ID, your address and the details of the bank account you will fund it from. You will also answer a few questions about your goals and experience.' },
+          { t: 'h2', x: 'Choosing a broker' },
+          { t: 'p', x: 'Look for low fees, no account minimums and a wide choice of low-cost index funds. Most large brokerages now charge no commission to trade stocks and ETFs, so compare the fees on the funds themselves, which are shown as an <strong>expense ratio</strong>.' },
+          { t: 'example', title: 'Example: fees on $10,000 over a year', amounts: [['Fund with a 0.05% expense ratio', '$5'], ['Fund with a 1.00% expense ratio', '$100']] },
+          { t: 'h2', x: 'Funding and investing' },
+          { t: 'p', x: 'Opening an account does not invest anything. You must first add money, and then buy something with it. Many people start with a broad, low-cost index fund and set up an automatic monthly contribution, so investing becomes a habit and not a decision they have to repeat.' },
+          { t: 'card', k: 'mistake', x: 'Leaving money sitting in the account as cash after you fund it. Until you buy an investment, your money is not invested.' },
+          { t: 'card', k: 'try', x: 'Compare two brokerages on fees, minimums and the funds they offer. Write down which account type fits your goal, and what monthly amount you could start with.' }
+        ],
+        glossary: [
+          ['Brokerage account', 'A regular investment account where you can buy and sell investments and withdraw money at any time.'],
+          ['Roth IRA', 'A retirement account funded with money you already paid tax on, which grows and can be withdrawn tax free in retirement.'],
+          ['Expense ratio', 'The yearly fee a fund charges, shown as a percentage of the money invested.'],
+          ['Index fund', 'A fund that holds many investments to match a market index.']
+        ],
+        faq: [
+          ['Do I need a lot of money to start?', 'No. Many brokerages have no minimum, and you can often buy small amounts. Starting small and being steady matters more than the first amount.'],
+          ['Can I take money out of a Roth IRA?', 'You can withdraw what you contributed at any time without tax or penalty, but withdrawing earnings early can bring taxes and penalties. Check the current rules before you withdraw.']
+        ],
+        quiz: [
+          { p: 'Which account is a regular investment account you can add to and withdraw from anytime?', o: ['Brokerage account', 'Mortgage', 'Roth IRA only', 'Checking line of credit'], a: 0, why: 'A brokerage account is a regular investment account with no restrictions on withdrawals, though you pay tax on gains and dividends.' },
+          { p: 'How is a Roth IRA funded?', o: ['With gift cards', 'With a loan', 'With money you already paid tax on', 'With pre-tax paychecks only'], a: 2, why: 'A Roth IRA is funded with after-tax money, grows tax free, and allows qualified tax-free withdrawals in retirement.' },
+          { p: 'What do you need to contribute to a Roth IRA?', o: ['Earned income', 'A car', 'A mortgage', 'A college degree'], a: 0, why: 'You need earned income to contribute, and there are yearly limits.' },
+          { p: 'For a goal decades away, such as retirement, which account is often a better home?', o: ['One with tax benefits', 'A savings jar', 'A loan', 'A gift card'], a: 0, why: 'Accounts with tax benefits often suit long goals. A regular brokerage account is more flexible for money you may need sooner.' },
+          { p: 'Which is typically needed to open an account?', o: ['A library card', 'A car title', 'A pet license', 'Social Security number and government ID'], a: 3, why: 'Brokerages must verify who you are, so you need your SSN, an ID, your address and bank details.' },
+          { p: 'What is an expense ratio?', o: ['The yearly fee a fund charges, as a percentage of your money', 'Your credit limit', 'Your tax rate', 'A trading commission'], a: 0, why: 'The expense ratio is shown as a percentage of the money you have invested.' },
+          { p: 'On $10,000, what does a fund with a 1.00% expense ratio cost in a year?', o: ['$10', '$1,000', '$100', '$1'], a: 2, why: '1% of $10,000 is $100.' },
+          { p: 'Why compare fees on the funds themselves?', o: ['Most big brokers already charge no commission to trade stocks and ETFs', 'Fees do not matter at all', 'Fees are illegal', 'Funds never charge fees'], a: 0, why: 'Commissions are mostly gone, so the fund\'s expense ratio is where costs show up.' },
+          { p: 'After you open and fund an account, what must you still do?', o: ['Nothing, it invests itself', 'Buy an investment with the money', 'Wait one year', 'Close the account'], a: 1, why: 'Opening an account does not invest anything. Until you buy an investment, your money is not invested.' },
+          { p: 'What habit helps make investing steady?', o: ['An automatic monthly contribution', 'Checking prices every minute', 'Waiting for the perfect day', 'Borrowing to invest'], a: 0, why: 'An automatic contribution turns investing into a habit and not a decision you have to repeat.' }
         ]
       }
     ]

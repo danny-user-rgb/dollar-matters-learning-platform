@@ -345,6 +345,47 @@
         { p: '¿Dónde debe guardarse el dinero de un fondo para gastos irregulares?', o: ['En efectivo en un cajón', 'Mezclado con la cuenta corriente', 'En una tarjeta de crédito', 'En una cuenta de ahorros aparte o una subcuenta con nombre'], a: 3, why: 'Mantenerlo aparte de los gastos diarios, para que no parezca disponible, ayuda a que dure hasta que llegue la factura.' }
       ]
     },
+    'budgeting-5': {
+      title: 'Presupuesto para tu primer lugar',
+      blocks: [
+        { t: 'p', x: 'El alquiler suele ser la línea más grande de un presupuesto, y tu primer contrato es un gran compromiso. Un poco de planificación antes de firmar puede ahorrarte un aprieto que dure todo el año.' },
+        { t: 'h2', x: 'Cuánto alquiler es demasiado' },
+        { t: 'p', x: 'Una pauta común es mantener el alquiler cerca del 30% de tus ingresos brutos, que es tu pago antes de impuestos. Muchas personas se sienten más cómodas por debajo de eso, sobre todo si además tienen préstamos estudiantiles o el pago de un carro. Recuerda sumar servicios, internet y seguro de inquilino cuando compares lugares.' },
+        { t: 'example', title: 'Ejemplo: $3,600 de ingresos brutos al mes', amounts: [['Ingresos brutos', '$3,600'], ['Pauta del 30%', '$1,080'], ['Una meta cómoda', 'A menudo menor']] },
+        { t: 'h2', x: 'Los costos antes de mudarte' },
+        { t: 'p', x: 'Mudarte cuesta más que el primer mes de alquiler. La mayoría de los propietarios piden un <strong>depósito de garantía</strong>, a menudo igual a un mes de alquiler, además del primer mes y a veces una tarifa de solicitud. Suma los gastos de mudanza y los muebles básicos.' },
+        { t: 'example', title: 'Ejemplo: costos iniciales de un apartamento de $1,200', amounts: [['Primer mes de alquiler', '$1,200'], ['Depósito de garantía', '$1,200'], ['Tarifa de solicitud', '$50'], ['Total antes de mudarte', '$2,450']] },
+        { t: 'card', k: 'insight', x: 'Empieza a ahorrar para los costos de mudanza antes de visitar lugares. Un fondo para gastos irregulares encaja bien, porque sabes que la factura viene.' },
+        { t: 'h2', x: 'Lee el contrato' },
+        { t: 'p', x: 'Un <strong>contrato de alquiler</strong> es un contrato legal, normalmente por 12 meses. Revisa el alquiler mensual, la fecha de pago, los cargos por mora, qué pasa si te vas antes, quién paga cada servicio y las reglas sobre visitas, mascotas y subarriendo. Pregunta por todo lo que no entiendas antes de firmar.' },
+        { t: 'card', k: 'mistake', x: 'Saltarte la inspección de entrada. Toma fotos con fecha de cada cuarto e informa por escrito los daños existentes, para proteger tu depósito de garantía cuando te vayas.' },
+        { t: 'h2', x: 'Vivir con compañeros' },
+        { t: 'p', x: 'Con compañeros de cuarto, pon la división del alquiler por escrito. Si todos firman el mismo contrato, cada persona puede ser responsable del alquiler completo si alguien deja de pagar, así que elige bien a tus compañeros y guarda los papeles.' },
+        { t: 'card', k: 'try', x: 'Anota tus ingresos brutos mensuales y multiplícalos por 0.30. Usa ese número como el tope de tu búsqueda y suma los servicios para ver el costo mensual real.' }
+      ],
+      glossary: [
+        ['Depósito de garantía', 'Dinero que pagas a un propietario antes de mudarte, que puede devolverse si dejas el lugar en buen estado.'],
+        ['Contrato de alquiler', 'Un contrato legal para alquilar un lugar, normalmente por 12 meses.'],
+        ['Ingresos brutos', 'Tu pago antes de que se descuenten impuestos y otras deducciones.'],
+        ['Subarriendo', 'Alquilar tu lugar a otra persona durante parte de tu contrato.']
+      ],
+      faq: [
+        ['¿Puede un propietario quedarse con todo mi depósito?', 'No por el desgaste normal. Las reglas varían según el estado, así que revisa las reglas de inquilinos de tu estado y guarda tus fotos de entrada.'],
+        ['¿Y si necesito irme antes de que termine el contrato?', 'Quizás debas el alquiler de los meses restantes o un cargo. Revisa lo que dice el contrato sobre irse antes y pregunta si se permite el subarriendo.']
+      ],
+      quiz: [
+        { p: '¿Cuál es una pauta común para el alquiler?', o: ['Cerca del 30% de los ingresos brutos', 'Cerca del 90% del pago neto', 'Cerca del 5% de los ingresos', 'El alquiler no tiene pauta'], a: 0, why: 'Una pauta común es mantener el alquiler cerca del 30% de tus ingresos brutos.' },
+        { p: '¿Qué son los ingresos brutos?', o: ['Tu alquiler', 'Tu pago después de impuestos', 'Tu pago antes de impuestos', 'Tus ahorros'], a: 2, why: 'Los ingresos brutos son tu pago antes de impuestos y otras deducciones.' },
+        { p: 'Con $3,600 de ingresos brutos al mes, ¿cuánto es el 30%?', o: ['$3,060', '$1,080', '$720', '$1,200'], a: 1, why: 'El 30% de $3,600 son $1,080.' },
+        { p: '¿Qué más debes sumar al comparar lugares?', o: ['Tu puntaje de crédito', 'Servicios, internet y seguro de inquilino', 'Nada', 'Solo el alquiler'], a: 1, why: 'Esos costos se suman al costo mensual real de un lugar.' },
+        { p: 'Un depósito de garantía suele ser igual a:', o: ['Un año de alquiler', 'Diez dólares', 'Nada', 'Un mes de alquiler'], a: 3, why: 'La mayoría de los propietarios piden un depósito de garantía, a menudo igual a un mes de alquiler.' },
+        { p: 'En el ejemplo, ¿cuánto es el total antes de mudarte a un apartamento de $1,200?', o: ['$2,450', '$1,250', '$1,200', '$3,600'], a: 0, why: 'El primer mes de $1,200 más un depósito de $1,200 más una tarifa de solicitud de $50 son $2,450.' },
+        { p: '¿Qué es un contrato de alquiler?', o: ['Un formulario de impuestos', 'Un contrato legal para alquilar un lugar, normalmente por 12 meses', 'Una cuenta bancaria', 'Un tipo de préstamo'], a: 1, why: 'Un contrato de alquiler es un contrato legal, normalmente por 12 meses.' },
+        { p: '¿Qué vale la pena revisar en un contrato?', o: ['El color del edificio', 'Los cargos por mora y las reglas para irse antes', 'El nombre del vecindario', 'El equipo favorito del propietario'], a: 1, why: 'Revisa el alquiler, la fecha de pago, los cargos por mora, qué pasa si te vas antes, quién paga cada servicio y las reglas sobre visitas, mascotas y subarriendo.' },
+        { p: '¿Por qué tomar fotos con fecha al mudarte?', o: ['Para pagar menos impuestos', 'Para cancelar el contrato', 'Para subir el alquiler', 'Para proteger tu depósito de garantía cuando te vayas'], a: 3, why: 'Las fotos con fecha y los informes escritos de los daños existentes ayudan a proteger tu depósito.' },
+        { p: 'Si todos los compañeros firman el mismo contrato, ¿qué puede ser cierto?', o: ['Paga el propietario', 'Nadie es responsable', 'Solo paga el mayor', 'Cada persona puede ser responsable del alquiler completo'], a: 3, why: 'Si alguien deja de pagar, cada persona del contrato puede ser responsable del alquiler completo.' }
+      ]
+    },
     'banking-1': {
       title: 'Cuenta de cheques vs. cuenta de ahorros',
       blocks: [
@@ -495,6 +536,48 @@
         { p: '¿Cuál es una forma de comprobar que una institución está asegurada?', o: ['Revisar su calificación en la tienda de apps', 'Preguntarle a un amigo', 'Mirar sus anuncios', 'Buscarla en el sitio web de la FDIC o la NCUA'], a: 3, why: 'La FDIC y la NCUA tienen herramientas en sus sitios web para buscar una institución.' },
         { p: 'Una app fintech dice que guarda tu dinero. ¿Qué debes verificar?', o: ['Que sea gratis', 'Que la app tenga buen diseño', 'Que el dinero esté en un banco asegurado detrás de la app', 'Que tenga muchos usuarios'], a: 2, why: 'Muchas apps se asocian con un banco asegurado. Verifica que tu dinero esté en un banco asegurado, no solo en la app.' },
         { p: 'Las cooperativas de crédito están aseguradas por:', o: ['La NCUA', 'Nadie', 'El IRS', 'Solo la FDIC'], a: 0, why: 'Las cooperativas de crédito están aseguradas por la NCUA, con el mismo límite estándar de $250,000.' }
+      ]
+    },
+    'banking-5': {
+      title: 'Cómo detectar estafas y proteger tus cuentas',
+      blocks: [
+        { t: 'p', x: 'Las estafas funcionan porque parecen reales y urgentes, no porque las personas que caen sean descuidadas. Cualquiera puede equivocarse en un día ocupado. Unos pocos hábitos sencillos te hacen mucho más difícil de engañar.' },
+        { t: 'h2', x: 'Cómo funcionan casi todas las estafas' },
+        { t: 'p', x: 'Casi todas las estafas siguen el mismo patrón. Alguien finge ser una persona o empresa de confianza, como tu banco, una agencia del gobierno, un jefe o un reclutador. Crean <strong>urgencia</strong>, con un mensaje como "tu cuenta se cerrará hoy", y te piden actuar rápido: abrir un enlace, compartir un código o enviar dinero. Los mensajes falsos de este tipo se llaman <strong>phishing</strong>.' },
+        { t: 'card', k: 'insight', x: 'La urgencia es la señal de alerta más grande. Las organizaciones reales te dan tiempo y te dejan comprobar por tu cuenta.' },
+        { t: 'h2', x: 'Reglas que detienen casi todas las estafas' },
+        { t: 'p', x: 'Nunca compartas un código de un solo uso, una contraseña ni un PIN con nadie, aunque digan que trabajan para tu banco. Tu banco no te los pedirá. Si una llamada, mensaje o correo te preocupa, cuelga y comunícate con la organización usando el número de tu tarjeta o de su app oficial, no el número del mensaje.' },
+        { t: 'p', x: 'Ten cuidado con cualquier pedido de pagar con tarjetas de regalo, transferencias bancarias o apps de efectivo. Las empresas y agencias reales no exigen tarjetas de regalo, y los pagos enviados por apps suelen ser muy difíciles de recuperar.' },
+        { t: 'example', title: 'Ejemplo: una oferta de trabajo falsa', amounts: [['Un desconocido te envía un cheque por', '$2,000'], ['Tú devuelves el "extra"', '$1,500'], ['El cheque rebota y pierdes', '$1,500']] },
+        { t: 'card', k: 'mistake', x: 'Confiar en un cheque porque el dinero aparece en tu cuenta. Los bancos pueden liberar los fondos antes de que el cheque se haya procesado por completo, y un cheque falso puede rebotar días después.' },
+        { t: 'h2', x: 'Protege tus cuentas' },
+        { t: 'p', x: 'Usa una contraseña larga y distinta para cada cuenta importante, y un administrador de contraseñas para recordarlas. Activa la <strong>autenticación de dos factores</strong>, que pide una segunda prueba, como un código de una app, para que una contraseña robada no baste. Activa alertas de actividad en tus tarjetas y cuentas para notar problemas a tiempo.' },
+        { t: 'p', x: 'También puedes poner un <strong>congelamiento de crédito</strong> en cada una de las tres agencias de crédito. Es gratis y evita que casi cualquiera abra cuentas nuevas a tu nombre. Puedes quitarlo cuando necesites solicitar crédito.' },
+        { t: 'h2', x: 'Si te pasa a ti' },
+        { t: 'p', x: 'Actúa rápido. Comunícate de inmediato con tu banco o emisor de la tarjeta, cambia las contraseñas afectadas y denuncia la estafa en ReportFraud.ftc.gov. En las tarjetas de crédito, la ley federal limita a $50 como máximo lo que te pueden hacer pagar por cargos no autorizados, y es una razón por la que muchas personas usan una tarjeta de crédito para las compras en línea.' },
+        { t: 'card', k: 'try', x: 'Activa hoy la autenticación de dos factores en tu correo y en tu banco. Empieza por el correo, porque se puede usar para restablecer tus otras cuentas.' }
+      ],
+      glossary: [
+        ['Phishing', 'Un mensaje falso que finge venir de alguien de confianza y busca robar tu información o tu dinero.'],
+        ['Autenticación de dos factores', 'Una segunda prueba de identidad, como un código de una app, que se pide además de tu contraseña.'],
+        ['Congelamiento de crédito', 'Un bloqueo gratuito de tus informes de crédito que impide abrir cuentas nuevas a tu nombre.'],
+        ['Administrador de contraseñas', 'Una app que crea y guarda una contraseña segura distinta para cada cuenta.']
+      ],
+      faq: [
+        ['¿Mi banco me pedirá alguna vez mi contraseña?', 'No. Un banco puede hacerte preguntas de seguridad cuando lo llamas, pero no te pedirá tu contraseña, tu PIN ni un código de un solo uso que acaba de enviarte.'],
+        ['¿Puedo seguir revisando mi propio crédito con un congelamiento?', 'Sí. Un congelamiento impide que nuevos prestamistas vean tu informe, pero tú puedes ver tu propio informe y tus cuentas existentes siguen funcionando.']
+      ],
+      quiz: [
+        { p: '¿Qué es el phishing?', o: ['Un tipo de cuenta de ahorros', 'Un tipo de préstamo', 'Un formulario de impuestos', 'Un mensaje falso que finge venir de alguien de confianza'], a: 3, why: 'El phishing es un mensaje falso que finge venir de una persona o empresa de confianza para robar tu información o tu dinero.' },
+        { p: '¿Cuál es la señal de alerta más grande de una estafa?', o: ['Un mensaje largo', 'La urgencia', 'El nombre de una empresa', 'Un tono amable'], a: 1, why: 'Los estafadores crean urgencia para que actúes antes de pensar. Las organizaciones reales te dan tiempo para comprobar.' },
+        { p: 'Un mensaje dice que tu cuenta se cierra hoy si no abres un enlace. ¿Cuál es la mejor acción?', o: ['Responder con tu contraseña', 'Comunicarte con el banco usando el número de tu tarjeta o de su app oficial', 'Reenviarlo a tus amigos', 'Abrir el enlace rápido'], a: 1, why: 'Comunícate tú con la organización usando un número en el que ya confías, no el del mensaje.' },
+        { p: '¿Qué nunca debes compartir con nadie?', o: ['La ciudad donde vives', 'Tu color favorito', 'Un código de un solo uso', 'Tu nombre de pila'], a: 2, why: 'Tu banco no te pedirá códigos de un solo uso, contraseñas ni PIN, así que quien los pida es una señal de alerta.' },
+        { p: '¿Qué pedido de pago es una señal de alerta clásica?', o: ['Pagar con tarjeta en un sitio conocido', 'Pagar con tarjetas de regalo', 'Pagar con un cheque de tu propio banco', 'Pagar en la caja de una tienda'], a: 1, why: 'Las empresas y agencias reales no exigen tarjetas de regalo.' },
+        { p: 'Un desconocido envía un cheque, te pide devolver una parte y el cheque rebota. ¿Qué pasa?', o: ['Nada', 'El desconocido pierde el dinero', 'El banco te paga extra', 'Pierdes el dinero que enviaste'], a: 3, why: 'El dinero que enviaste es real, y el cheque falso rebota días después.' },
+        { p: '¿Qué agrega la autenticación de dos factores?', o: ['Una contraseña más larga', 'Una segunda prueba además de tu contraseña', 'Un límite de crédito', 'Un cargo bancario'], a: 1, why: 'Una contraseña robada no basta cuando se exige una segunda prueba, como un código de una app.' },
+        { p: '¿Qué hace un congelamiento de crédito?', o: ['Evita que se abran cuentas nuevas a tu nombre', 'Cancela tus tarjetas', 'Sube tu puntaje', 'Baja tus tasas de interés'], a: 0, why: 'Un congelamiento es gratis y evita que casi cualquiera abra cuentas nuevas a tu nombre. Puedes quitarlo cuando solicites crédito.' },
+        { p: 'Según la ley federal, lo máximo que te pueden hacer pagar por cargos no autorizados en una tarjeta de crédito es:', o: ['$500', 'Todo', '$5,000', '$50'], a: 3, why: 'La ley federal limita tu responsabilidad por cargos no autorizados en tarjetas de crédito a $50 como máximo.' },
+        { p: '¿Qué cuenta debes proteger primero, porque puede restablecer las demás?', o: ['Tu correo electrónico', 'Una cuenta de juegos', 'Un carnet de biblioteca', 'Una tarjeta de lealtad de tienda'], a: 0, why: 'El correo puede usarse para restablecer tus otras cuentas, así que protégelo primero.' }
       ]
     },
     'saving-1': {
@@ -948,6 +1031,44 @@
         { p: '¿Por qué la deuda "buena" puede seguir siendo riesgosa?', o: ['Se cancela sola', 'Siempre es gratis', 'El préstamo puede ser demasiado grande para tus ingresos', 'Nunca tiene pagos'], a: 2, why: 'Un préstamo para algo valioso aún puede ser demasiado grande para tus ingresos.' }
       ]
     },
+    'debt-5': {
+      title: 'Compra ahora, paga después',
+      blocks: [
+        { t: 'p', x: 'Compra ahora, paga después, conocido como <strong>BNPL</strong> por sus siglas en inglés, te permite dividir una compra en pagos más pequeños. Aparece al pagar en línea y en tiendas, y puede parecer una forma más amable de pagar. Sigue siendo un préstamo, y funciona mejor cuando lo tratas como tal.' },
+        { t: 'h2', x: 'Cómo funciona' },
+        { t: 'p', x: 'Un plan común divide el precio en cuatro pagos iguales. Pagas el primero al comprar, y los demás se cobran cada dos semanas. Muchos planes cortos no cobran interés si pagas a tiempo. Los planes más largos para compras grandes pueden cobrar interés, a veces con tasas cercanas a las de una tarjeta de crédito.' },
+        { t: 'example', title: 'Ejemplo: unos zapatos de $120 en cuatro pagos', amounts: [['Al comprar', '$30'], ['Dos semanas después', '$30'], ['Cuatro semanas después', '$30'], ['Seis semanas después', '$30']] },
+        { t: 'card', k: 'insight', x: 'Un pago en el futuro sigue siendo un pago. Pon cada fecha de vencimiento en tu calendario el mismo día que compras.' },
+        { t: 'h2', x: 'Dónde se meten en problemas las personas' },
+        { t: 'p', x: 'El riesgo pocas veces es un solo plan. Son varios a la vez. Cuatro planes pequeños de cuatro tiendas pueden sumar muchos pagos cada mes, y es fácil perderles la pista. Un pago atrasado puede significar cargos por mora, y cuando el pago se toma de tu cuenta de cheques, un saldo vacío puede significar además cargos por sobregiro.' },
+        { t: 'p', x: 'Algunos proveedores reportan a las agencias de crédito, y las reglas todavía están cambiando, así que un pago atrasado de BNPL puede afectar tu crédito aunque el plan se haya sentido pequeño. Las devoluciones también pueden confundir: quizás debas el siguiente pago hasta que la tienda procese tu reembolso.' },
+        { t: 'card', k: 'mistake', x: 'Usar BNPL para pagar algo que no podrías pagar de otra forma. Si el precio total no cabe en tu presupuesto, dividirlo no cambia eso.' },
+        { t: 'h2', x: 'Una prueba sencilla' },
+        { t: 'p', x: 'Antes de elegir BNPL, hazte tres preguntas. ¿Compraría esto si tuviera que pagar el precio completo hoy? ¿Los pagos caben en mi presupuesto sin tocar mis ahorros? ¿Conozco el costo total, con intereses y cargos? Si alguna respuesta es no, espera.' },
+        { t: 'card', k: 'try', x: 'Anota cada plan de BNPL que tengas, con la próxima fecha de pago y el monto. Si no tienes ninguno, decide ahora cuál será tu regla.' }
+      ],
+      glossary: [
+        ['BNPL', 'Compra ahora, paga después. Una forma de dividir una compra en pagos más pequeños a lo largo del tiempo.'],
+        ['Cuota', 'Uno de los pagos iguales en que se divide una compra.'],
+        ['Cargo por mora', 'Un cargo que se suma cuando un pago llega después de su fecha de vencimiento.']
+      ],
+      faq: [
+        ['¿Es mejor el BNPL que una tarjeta de crédito?', 'Depende. Un plan corto sin interés puede costar menos que mantener un saldo en la tarjeta. Pero una tarjeta que pagas completa cada mes no cuesta nada, y el BNPL hace más fácil acumular muchos pagos pequeños.'],
+        ['¿El BNPL siempre evita el interés?', 'No. Muchos planes cortos no tienen interés si pagas a tiempo, pero los planes más largos pueden cobrarlo. Revisa el costo total antes de aceptar.']
+      ],
+      quiz: [
+        { p: '¿Qué te permite hacer el BNPL?', o: ['Abrir una cuenta de ahorros', 'No pagar nunca', 'Subir tu puntaje de crédito', 'Dividir una compra en pagos más pequeños'], a: 3, why: 'Compra ahora, paga después divide una compra en pagos más pequeños a lo largo del tiempo. Sigue siendo un préstamo.' },
+        { p: '¿Cuál es un plan corto común de BNPL?', o: ['Un solo pago en diez años', 'Cuatro pagos iguales, con el primero al comprar', 'Ningún pago', 'Veinte pagos de $1'], a: 1, why: 'Un plan común divide el precio en cuatro pagos iguales, uno al comprar y los demás cada dos semanas.' },
+        { p: 'Una compra de $120 se divide en cuatro pagos iguales. ¿Cuánto es cada uno?', o: ['$24', '$40', '$120', '$30'], a: 3, why: '$120 entre 4 son $30.' },
+        { p: '¿Cuándo muchos planes cortos de BNPL no cobran interés?', o: ['Si pagas a tiempo', 'Solo a mayores de 40 años', 'Nunca', 'Solo los fines de semana'], a: 0, why: 'Muchos planes cortos no cobran interés si pagas a tiempo, pero los planes más largos pueden cobrarlo.' },
+        { p: '¿Cuál es el mayor riesgo del BNPL?', o: ['Leer los términos', 'Tener varios planes a la vez y perderles la pista', 'Pagar a tiempo', 'Tener un solo plan pequeño'], a: 1, why: 'Varios planes a la vez pueden sumar muchos pagos cada mes que son fáciles de olvidar.' },
+        { p: 'Un pago de BNPL se toma de tu cuenta de cheques con saldo vacío. ¿Qué puede pasar además del pago atrasado?', o: ['Un bono', 'Un puntaje más alto', 'Un precio más bajo', 'Cargos por sobregiro'], a: 3, why: 'Un saldo vacío puede significar cargos por sobregiro además de cualquier cargo por mora.' },
+        { p: '¿Por qué un pago atrasado de BNPL puede importar para tu crédito?', o: ['Cancela tu deuda', 'Las agencias de crédito nunca lo ven', 'Siempre sube tu puntaje', 'Algunos proveedores reportan a las agencias de crédito'], a: 3, why: 'Algunos proveedores reportan a las agencias de crédito, y las reglas todavía están cambiando.' },
+        { p: 'Devuelves un artículo comprado con BNPL. ¿Qué puede seguir siendo cierto?', o: ['Nunca vuelves a deber nada', 'Quizás debas el siguiente pago hasta que se procese el reembolso', 'La tienda te paga el doble', 'El plan se renueva solo'], a: 1, why: 'Las devoluciones pueden confundir, porque quizás debas el siguiente pago hasta que la tienda procese tu reembolso.' },
+        { p: '¿Cuál es una de las tres preguntas antes de usar BNPL?', o: ['¿Está en oferta?', '¿Compraría esto si tuviera que pagar el precio completo hoy?', '¿Lo usa mi amigo?', '¿Se ve bonito el logotipo?'], a: 1, why: 'Si no lo comprarías a precio completo hoy, dividir el precio no lo hará asequible.' },
+        { p: '¿Qué cambia dividir el precio de algo que no puedes pagar?', o: ['Lo hace gratis', 'Lo hace asequible', 'Nada, sigue sin caber en tu presupuesto', 'Elimina la deuda'], a: 2, why: 'Dividir el precio no cambia si el precio completo cabe en tu presupuesto.' }
+      ]
+    },
     'taxes-1': {
       title: 'Cómo leer un cheque de pago',
       blocks: [
@@ -1097,6 +1218,46 @@
         { p: '¿Por qué un crédito de $500 vale más que una deducción de $500?', o: ['Las deducciones son más grandes', 'Son iguales', 'Los créditos pagan impuestos', 'El crédito ahorra $500 y la deducción solo una parte'], a: 3, why: 'Una deducción ahorra entre $50 y $120 según tu tramo, mientras que un crédito ahorra exactamente $500.' },
         { p: '¿Qué crédito ayuda con los costos universitarios?', o: ['FICA', 'La deducción estándar', 'El Crédito de Oportunidad Estadounidense', 'Un W-4'], a: 2, why: 'Los créditos de educación, como el Crédito de Oportunidad Estadounidense, pueden ayudar con los costos universitarios.' },
         { p: '¿Cuál es el error de pagarle a un preparador para encontrar créditos?', o: ['Quizás puedas reclamarlos tú mismo gratis', 'Los créditos siempre se niegan', 'Los preparadores son ilegales', 'Debes más'], a: 0, why: 'Empieza con las opciones oficiales de declaración gratuita en vez de pagar por créditos que podrías reclamar tú mismo.' }
+      ]
+    },
+    'taxes-5': {
+      title: 'Ingresos extra y el formulario 1099',
+      blocks: [
+        { t: 'p', x: 'Los trabajos extra, el trabajo independiente, las tutorías y la venta de cosas en línea pueden traer dinero de verdad. También cambian tus impuestos. Cuando trabajas por tu cuenta, nadie retiene impuestos de tu pago, así que la tarea de apartar dinero es tuya.' },
+        { t: 'h2', x: 'Empleado o contratista independiente' },
+        { t: 'p', x: 'Un empleado recibe un W-2 y se retiene impuesto de cada cheque. Un <strong>contratista independiente</strong> o freelancer recibe el pago completo y puede recibir un formulario <strong>1099</strong> de las empresas que le pagaron. Aunque nunca recibas un formulario, los ingresos de trabajos extra son gravables y deben ir en tu declaración.' },
+        { t: 'h2', x: 'El impuesto de trabajo por cuenta propia' },
+        { t: 'p', x: 'Los empleados comparten con su empleador los impuestos del Seguro Social y Medicare. Cuando trabajas por tu cuenta, pagas ambas mitades. Esto se llama <strong>impuesto de trabajo por cuenta propia</strong> y es de cerca del 15.3% de tus ganancias netas. Se aplica cuando ganas $400 o más al año por trabajo por cuenta propia, y se suma al impuesto sobre la renta normal.' },
+        { t: 'example', title: 'Ejemplo: un mes de trabajo independiente', amounts: [['Te pagaron', '$1,000'], ['Costos del trabajo', '$200'], ['Ganancia neta', '$800']] },
+        { t: 'card', k: 'insight', x: 'El impuesto se basa en la ganancia, que es lo que queda después de los costos del trabajo, no en todo lo que te pagaron.' },
+        { t: 'h2', x: 'Paga sobre la marcha: impuestos estimados' },
+        { t: 'p', x: 'Como no se retiene nada, el IRS espera que pagues durante el año, normalmente cuatro veces, alrededor de abril, junio, septiembre y enero. Se llaman <strong>impuestos estimados trimestrales</strong>. Un hábito común es mover una parte de cada pago, a menudo entre 25% y 30%, a una cuenta de ahorros aparte el mismo día que te pagan. Tu parte exacta depende de tus ingresos, así que toma ese rango como punto de partida.' },
+        { t: 'card', k: 'mistake', x: 'Gastar cada pago y esperar a resolverlo en abril. Una factura de impuestos inesperada es mucho más difícil de pagar de una sola vez.' },
+        { t: 'h2', x: 'Lleva registros y anota los costos' },
+        { t: 'p', x: 'Lleva un registro sencillo de lo que ganas y lo que gastas en el trabajo, como materiales, software o millas del trabajo. Esos costos pueden reducir tu ganancia, y por tanto tu impuesto. Guarda los recibos y anota para qué sirvió cada uno.' },
+        { t: 'card', k: 'try', x: 'Abre una cuenta de ahorros aparte para impuestos y fija una sola regla: de cada pago del trabajo extra, mueve el 25% allí el mismo día.' }
+      ],
+      glossary: [
+        ['1099', 'Un formulario que informa los pagos hechos a un contratista independiente, enviado por las empresas que le pagaron.'],
+        ['Contratista independiente', 'Una persona que trabaja por su cuenta y recibe el pago completo, sin impuestos retenidos.'],
+        ['Impuesto de trabajo por cuenta propia', 'El impuesto del Seguro Social y Medicare que pagas sobre tus ganancias cuando no tienes empleador, de cerca del 15.3%.'],
+        ['Impuestos estimados', 'Pagos que haces durante el año sobre ingresos que no tienen impuestos retenidos.']
+      ],
+      faq: [
+        ['¿Y si solo gano un poco por mi cuenta?', 'Aun así lo declaras. Si tus ganancias netas por trabajo por cuenta propia son $400 o más, generalmente también debes el impuesto de trabajo por cuenta propia.'],
+        ['¿Debo apartar la misma parte cada vez?', 'Una parte constante es un buen comienzo. Al final del año, compara lo que ahorraste con lo que debías y ajusta la parte para el próximo año.']
+      ],
+      quiz: [
+        { p: '¿Qué recibe un empleado a fin de año?', o: ['Un préstamo', 'Un W-2', 'Nada', 'Solo un 1099'], a: 1, why: 'Los empleados reciben un W-2 y se les retiene impuesto de cada cheque. Los contratistas independientes pueden recibir un 1099.' },
+        { p: 'Ganas dinero con un trabajo extra pero nunca recibes un formulario. ¿Es gravable?', o: ['Solo para mayores de 40 años', 'No, solo cuentan los formularios', 'Solo si pasa de $10,000', 'Sí, y debe ir en tu declaración'], a: 3, why: 'Aunque nunca recibas un formulario, los ingresos de trabajos extra son gravables y deben ir en tu declaración.' },
+        { p: '¿Qué paga el impuesto de trabajo por cuenta propia?', o: ['El Seguro Social y Medicare', 'Los impuestos sobre ventas', 'Los impuestos a la propiedad', 'Los préstamos estudiantiles'], a: 0, why: 'Cubre los impuestos del Seguro Social y Medicare que un empleador normalmente compartiría contigo.' },
+        { p: '¿De qué tamaño es aproximadamente el impuesto de trabajo por cuenta propia?', o: ['0%', '15.3% de las ganancias netas', '50% de las ganancias netas', '1.5% de las ganancias netas'], a: 1, why: 'Pagas ambas mitades del Seguro Social y Medicare, cerca del 15.3% de tus ganancias netas.' },
+        { p: '¿A partir de qué ganancias netas se aplica el impuesto?', o: ['$400,000 o más', '$40,000 o más', '$4 o más', '$400 o más'], a: 3, why: 'Se aplica cuando ganas $400 o más al año por trabajo por cuenta propia.' },
+        { p: 'Te pagaron $1,000 y tuviste $200 en costos del trabajo. ¿Cuál es tu ganancia neta?', o: ['$1,200', '$1,000', '$800', '$200'], a: 2, why: '$1,000 menos $200 son $800, y el impuesto se basa en la ganancia.' },
+        { p: '¿Cada cuánto suelen pagarse los impuestos estimados trimestrales?', o: ['Todos los días', 'Unas cuatro veces al año', 'Una vez cada diez años', 'Nunca'], a: 1, why: 'El IRS espera pagos durante el año, normalmente cuatro veces, porque no se retiene nada.' },
+        { p: '¿Cuál es un hábito común con ingresos por cuenta propia?', o: ['Esconder el ingreso', 'Mover del 25% al 30% de cada pago a una cuenta de ahorros aparte', 'Gastarlo todo y resolverlo después', 'Regalarlo'], a: 1, why: 'Mover una parte de cada pago el día que te pagan te prepara para la factura de impuestos. Toma el rango como punto de partida.' },
+        { p: '¿Por qué importan los registros de tus costos?', o: ['Son solo para bancos', 'No sirven', 'Los costos pueden reducir tu ganancia y por tanto tu impuesto', 'Suben tu impuesto'], a: 2, why: 'Materiales, software y millas del trabajo pueden reducir tu ganancia y por tanto tu impuesto. Guarda los recibos.' },
+        { p: '¿Cuál es el error de gastar cada pago y esperar a resolverlo en abril?', o: ['Baja tus ingresos', 'Los impuestos desaparecen', 'Una factura de impuestos inesperada es mucho más difícil de pagar de una sola vez', 'El IRS te paga'], a: 2, why: 'Sin apartar dinero, la factura llega toda de golpe.' }
       ]
     },
     'investing-1': {
@@ -1285,6 +1446,46 @@
         { p: '¿Qué es la tolerancia al riesgo?', o: ['Tu tramo de impuestos', 'Cuánto ganas', 'Cómo manejas ver bajar tu saldo', 'Tu puntaje de crédito'], a: 2, why: 'La tolerancia al riesgo es cómo manejas ver bajar tu saldo.' },
         { p: '¿Por qué un plan que te hace vender por pánico es peor que uno más tranquilo?', o: ['Vender por pánico es gratis', 'Los planes tranquilos tienen rendimientos garantizados', 'Vender tras una caída convierte una pérdida temporal en permanente', 'Baja las comisiones'], a: 2, why: 'Vender tras una caída convierte una pérdida temporal en una permanente.' },
         { p: '¿Por qué revisar tu saldo a diario es un error?', o: ['Tiene un costo', 'Es ilegal', 'Baja tu saldo', 'Suele causar estrés y decisiones impulsivas'], a: 3, why: 'Revisar con frecuencia tiende a causar estrés y decisiones impulsivas.' }
+      ]
+    },
+    'investing-6': {
+      title: 'Cómo abrir tu primera cuenta de inversión',
+      blocks: [
+        { t: 'p', x: 'Abrir una cuenta de inversión es más fácil de lo que mucha gente espera. Suele tomar unos quince minutos en línea. Las decisiones importantes son qué tipo de cuenta abrir y qué poner en ella.' },
+        { t: 'h2', x: 'Elige el tipo de cuenta' },
+        { t: 'p', x: 'Una <strong>cuenta de corretaje</strong> es una cuenta de inversión normal. Puedes agregar y retirar dinero cuando quieras, y pagas impuestos sobre las ganancias y los dividendos. Una <strong>Roth IRA</strong> es una cuenta de jubilación. Inviertes dinero sobre el que ya pagaste impuestos, crece libre de impuestos y puedes hacer retiros calificados en la jubilación sin pagar impuestos. Necesitas ingresos por trabajo para aportar, y hay límites cada año.' },
+        { t: 'card', k: 'insight', x: 'Si tu meta está a décadas de distancia, como la jubilación, una cuenta con beneficios fiscales suele ser el mejor lugar. Para dinero que podrías necesitar pronto, una cuenta de corretaje normal es más flexible.' },
+        { t: 'h2', x: 'Lo que necesitarás' },
+        { t: 'p', x: 'Las casas de corretaje deben verificar quién eres, así que ten a mano tu número de Seguro Social, una identificación oficial, tu dirección y los datos de la cuenta bancaria desde la que la vas a fondear. También responderás algunas preguntas sobre tus metas y tu experiencia.' },
+        { t: 'h2', x: 'Cómo elegir una casa de corretaje' },
+        { t: 'p', x: 'Busca comisiones bajas, sin mínimos de apertura y una buena variedad de fondos indexados de bajo costo. La mayoría de las grandes casas de corretaje ya no cobran comisión por operar acciones y ETF, así que compara los costos de los fondos mismos, que se muestran como el <strong>índice de gastos</strong>.' },
+        { t: 'example', title: 'Ejemplo: costos sobre $10,000 en un año', amounts: [['Fondo con índice de gastos de 0.05%', '$5'], ['Fondo con índice de gastos de 1.00%', '$100']] },
+        { t: 'h2', x: 'Fondear e invertir' },
+        { t: 'p', x: 'Abrir una cuenta no invierte nada. Primero debes agregar dinero y luego comprar algo con él. Muchas personas empiezan con un fondo indexado amplio y de bajo costo y programan un aporte mensual automático, para que invertir se vuelva un hábito y no una decisión que repetir.' },
+        { t: 'card', k: 'mistake', x: 'Dejar el dinero en la cuenta como efectivo después de fondearla. Hasta que compres una inversión, tu dinero no está invertido.' },
+        { t: 'card', k: 'try', x: 'Compara dos casas de corretaje en comisiones, mínimos y fondos que ofrecen. Anota qué tipo de cuenta encaja con tu meta y con qué monto mensual podrías empezar.' }
+      ],
+      glossary: [
+        ['Cuenta de corretaje', 'Una cuenta de inversión normal donde puedes comprar y vender inversiones y retirar dinero en cualquier momento.'],
+        ['Roth IRA', 'Una cuenta de jubilación que se fondea con dinero sobre el que ya pagaste impuestos, que crece y puede retirarse libre de impuestos en la jubilación.'],
+        ['Índice de gastos', 'El costo anual que cobra un fondo, mostrado como porcentaje del dinero invertido.'],
+        ['Fondo indexado', 'Un fondo que tiene muchas inversiones para igualar un índice del mercado.']
+      ],
+      faq: [
+        ['¿Necesito mucho dinero para empezar?', 'No. Muchas casas de corretaje no tienen mínimo y a menudo puedes comprar cantidades pequeñas. Empezar poco y ser constante importa más que el primer monto.'],
+        ['¿Puedo sacar dinero de una Roth IRA?', 'Puedes retirar lo que aportaste en cualquier momento sin impuestos ni multa, pero retirar las ganancias antes de tiempo puede traer impuestos y multas. Revisa las reglas actuales antes de retirar.']
+      ],
+      quiz: [
+        { p: '¿Qué cuenta es una cuenta de inversión normal a la que puedes agregar y de la que puedes retirar en cualquier momento?', o: ['Cuenta de corretaje', 'Una hipoteca', 'Solo una Roth IRA', 'Una línea de crédito'], a: 0, why: 'Una cuenta de corretaje es una cuenta de inversión normal sin restricciones para retirar, aunque pagas impuestos sobre ganancias y dividendos.' },
+        { p: '¿Cómo se fondea una Roth IRA?', o: ['Con tarjetas de regalo', 'Con un préstamo', 'Con dinero sobre el que ya pagaste impuestos', 'Solo con cheques antes de impuestos'], a: 2, why: 'Una Roth IRA se fondea con dinero ya gravado, crece libre de impuestos y permite retiros calificados sin impuestos en la jubilación.' },
+        { p: '¿Qué necesitas para aportar a una Roth IRA?', o: ['Ingresos por trabajo', 'Un carro', 'Una hipoteca', 'Un título universitario'], a: 0, why: 'Necesitas ingresos por trabajo para aportar, y hay límites cada año.' },
+        { p: 'Para una meta a décadas de distancia, como la jubilación, ¿qué cuenta suele ser mejor?', o: ['Una con beneficios fiscales', 'Un frasco de ahorros', 'Un préstamo', 'Una tarjeta de regalo'], a: 0, why: 'Las cuentas con beneficios fiscales suelen servir para metas largas. Una cuenta de corretaje normal es más flexible para dinero que podrías necesitar pronto.' },
+        { p: '¿Qué suele hacer falta para abrir una cuenta?', o: ['Un carnet de biblioteca', 'El título de un carro', 'Una licencia de mascota', 'Número de Seguro Social e identificación oficial'], a: 3, why: 'Las casas de corretaje deben verificar quién eres, así que necesitas tu SSN, una identificación, tu dirección y datos bancarios.' },
+        { p: '¿Qué es un índice de gastos?', o: ['El costo anual de un fondo, como porcentaje de tu dinero', 'Tu límite de crédito', 'Tu tasa de impuestos', 'Una comisión por operar'], a: 0, why: 'El índice de gastos se muestra como un porcentaje del dinero que has invertido.' },
+        { p: 'Sobre $10,000, ¿cuánto cuesta en un año un fondo con índice de gastos de 1.00%?', o: ['$10', '$1,000', '$100', '$1'], a: 2, why: 'El 1% de $10,000 son $100.' },
+        { p: '¿Por qué comparar los costos de los fondos mismos?', o: ['La mayoría de las grandes casas ya no cobran comisión por operar acciones y ETF', 'Los costos no importan', 'Los costos son ilegales', 'Los fondos nunca cobran'], a: 0, why: 'Las comisiones casi desaparecieron, así que los costos se ven en el índice de gastos del fondo.' },
+        { p: 'Después de abrir y fondear una cuenta, ¿qué debes hacer todavía?', o: ['Nada, se invierte sola', 'Comprar una inversión con el dinero', 'Esperar un año', 'Cerrar la cuenta'], a: 1, why: 'Abrir una cuenta no invierte nada. Hasta que compres una inversión, tu dinero no está invertido.' },
+        { p: '¿Qué hábito ayuda a invertir de forma constante?', o: ['Un aporte mensual automático', 'Revisar precios cada minuto', 'Esperar el día perfecto', 'Pedir prestado para invertir'], a: 0, why: 'Un aporte automático convierte invertir en un hábito y no en una decisión que repetir.' }
       ]
     },
     'retirement-1': {
