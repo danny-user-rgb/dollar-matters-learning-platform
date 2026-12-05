@@ -340,7 +340,7 @@ html,body{overflow-x:hidden;-webkit-text-size-adjust:100%}
   .byline{font-size:14px}
 }
 @media (max-width:760px){
-  .auth .logo{height:24px}
+  .auth .logo{height:31px}
   .auth main{gap:20px;padding:16px}
   .rail .brand img{width:28px;height:28px}
 }
